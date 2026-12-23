@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】横砂園 商品の検索・比較ページ</title>
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+
+:root{--bg:#fff;--ink:#222;--line:#ccc;--ac:#222;--wm:#4f6b3a;--barbg:#c5d9b5;--barink:#222}
+body{background:#fff;color:#222;font:15px/1.8 "Times New Roman","游明朝","Yu Mincho",YuMincho,"ヒラギノ明朝 Pro W3","Hiragino Mincho ProN","Noto Serif CJK JP","Noto Serif JP",serif}
+.note{padding:8px 32px;font-size:12px;text-align:right}.note span{margin-left:1em}
+header{background:#c5d9b5;padding:34px 32px 30px}.in{max-width:1216px;margin:0 auto;display:grid;grid-template-columns:1fr 340px;gap:32px;align-items:end}
+.shop{font-size:16px;font-weight:700}h1{font-size:34px;line-height:1.55;font-weight:700;margin-top:6px}h1 span{background:#fff;padding:0 .3em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sf{display:grid;gap:10px}#q{width:100%;background:none;border:0;border-bottom:1px solid #222;padding:8px 2px;font-size:16px;border-radius:0}#q::placeholder{color:#47553c}
+#sort{width:100%;background:#fff;border:1px solid #222;padding:9px 10px;border-radius:0}
+.fl{max-width:1216px;margin:0 auto;padding:18px 0 14px;display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}.fw{padding:0 32px}.fl h2{font-size:14px;font-weight:700}
+#f-land{display:flex;flex-wrap:wrap;gap:2px 20px;flex:1}.chip{background:none;border:0;padding:6px 3px;font-size:15px}.chip b{font-weight:400;font-size:13px;margin-left:5px}.chip[aria-pressed=true]{background:#c5d9b5;font-weight:700}.chip.zero{color:#777}
+.cnt{font-size:14px}
+main{padding:0 32px 60px;max-width:1280px;margin:0 auto}
+.co{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #222}
+.cl4{padding:16px 18px 0;border-left:1px solid #ccc;min-width:0}.cl4:first-child{border-left:0;padding-left:0}.cl4:last-child{padding-right:0}
+.cl4>h2{font-size:20px;line-height:1.4;margin-bottom:6px;display:flex;justify-content:space-between;align-items:baseline}.cl4>h2 small{font-weight:400;font-size:13px}
+.it{padding:16px 0 18px;border-bottom:1px solid #ccc}.it h3{font-size:16.5px;line-height:1.6;font-weight:700}.it .o{font-size:13px;color:#4a4a4a}.it p.x{font-size:14px;line-height:1.75;margin:6px 0 10px}
+.pr{display:flex;justify-content:space-between;align-items:baseline;font-size:14px}.pr strong{font-size:18px}
+.ten{font-size:13px;margin:8px 0 10px}.ten i{display:block;height:7px;background:#c5d9b5;margin-top:3px;min-width:2px}
+.cmp{background:#fff;border:1px solid #222;border-radius:0;font-size:13px;padding:7px 12px;width:100%}.cmp[aria-pressed=true]{background:#222;color:#fff}
+.it.on h3{background:#c5d9b5}.nil{font-size:13px;color:#666;padding:18px 0}
+.co.dummy{border-top:0}footer{background:#c5d9b5;padding:20px 32px 36px;font-size:13px;text-align:center}
+@media(max-width:1000px){.co{grid-template-columns:1fr 1fr}.cl4:nth-child(3){border-left:0;padding-left:0}.cl4:nth-child(2){padding-right:0}}
+@media(max-width:640px){.note{padding:8px 16px;text-align:left}.note span{display:block;margin:0}header{padding:22px 16px 20px}.in{grid-template-columns:1fr;gap:16px}h1{font-size:25px}.fw{padding:0 16px}.fl{gap:4px 14px}.fl h2,#f-land{flex-basis:100%}#f-land{gap:2px 14px}main{padding:0 16px 44px}
+.co{grid-template-columns:1fr}.cl4,.cl4:last-child{border-left:0;padding:18px 0 0}.cl4>h2{border-bottom:1px solid #222;padding-bottom:6px;margin:0}.co.dummy .cl4:nth-child(n+3){display:none}.cmp{padding:9px}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報は横砂園様の公式オンラインショップの掲載内容から転記・要約（2026年12月24日時点）。</span></div>
+<header><div class="in"><div><p class="shop">横砂園</p><h1><span>お茶とコーヒー豆を</span><br><span>10gの値段で見比べる</span></h1></div><div class="sf"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="商品名・産地・香り" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">店の並び</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option><option value="ten">10gあたりの安い順</option></select></div></div></header>
+<div class="fw"><div class="fl"><h2>生産国</h2><div id="f-land"></div><p class="cnt"><span id="hit"></span>点を表示（全24点のうち見本は8点）</p></div></div>
+<main><div id="list"></div><div class="lock"><div class="co dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main>
+<footer>10gあたりの値段は、税込価格を内容量で割って四捨五入した見本用の計算です。コーヒーは焙煎前の生豆です。</footer>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=24,CATLABEL="種類";
+const OPEN=[{"name": "蒸製玉緑茶 つゆひかり 50g", "price": 864, "category": "日本茶", "feature": "渋みが少なく、すっきりした甘さと独特の香りをもつ品種のお茶。水色は明るい緑。", "attrs": {"国": "日本", "産地": "", "内容量": "50g"}}, {"name": "特撰 凍頂烏龍茶 清香 20g", "price": 1512, "category": "中国・台湾茶", "feature": "清涼感とまろやかな甘さの春茶。新品種「迎香」の甘い香りが持ち味。", "attrs": {"国": "台湾", "産地": "鹿谷郷", "内容量": "20g"}}, {"name": "2026セカンドフラッシュアッサム ルクワ茶園産 50g", "price": 1250, "category": "紅茶", "feature": "金色の新芽を多く含み、マロンやモルトを思わせるコクと甘み。", "attrs": {"国": "インド", "産地": "アッサム", "内容量": "50g"}}, {"name": "ケニア アダロニアAA 生豆500g", "price": 2760, "category": "コーヒー生豆", "feature": "繊細で華やかな香味。果実感、苦味、ボディーのバランスがよい豆。", "attrs": {"国": "ケニア", "産地": "", "内容量": "500g"}}, {"name": "有機煎茶いさがわ 80g", "price": 1188, "category": "日本茶", "feature": "標高400mを越える山の茶園で育った有機煎茶。山のお茶らしい香りと自然な味わい。", "attrs": {"国": "日本", "産地": "静岡県浜松市天竜区春野町", "内容量": "80g"}}, {"name": "安渓鉄観音 清香 50g", "price": 1188, "category": "中国・台湾茶", "feature": "焙煎を軽くして、鉄観音ならではの華やかな香りと余韻を引き出したお茶。", "attrs": {"国": "中国", "産地": "福建省安渓県", "内容量": "50g"}}, {"name": "2025ヴィンテージ・ウバ ケリーベッダ茶園産 BOP 50g", "price": 700, "category": "紅茶", "feature": "引き締まった渋みとシャープな飲み口。クロワッサンやバタークッキーに。", "attrs": {"国": "スリランカ", "産地": "ウバ", "内容量": "50g"}}, {"name": "エチオピア ゲイシャ ナチュラル 生豆500g", "price": 2760, "category": "コーヒー生豆", "feature": "レモンティーやジャスミンを思わせる風味。程よい酸味で後味はすっきり。", "attrs": {"国": "エチオピア", "産地": "", "内容量": "500g"}}];
+const KIND=['日本茶','中国・台湾茶','紅茶','コーヒー生豆'];
+const ten=p=>p.price/parseFloat(p.attrs['内容量'])*10,TMAX=Math.max(...OPEN.map(ten));
+const FACETS=[{key:'land',get:p=>p.attrs['国']}];
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price,ten:(a,b)=>ten(a)-ten(b)};
+const draw=a=>`<div class="co">${KIND.map(k=>{const g=a.filter(p=>p.category===k);return `<section class="cl4"><h2>${k}<small>${g.length}点</small></h2>${g.map(p=>`<article class="it${st.sel.includes(p.i)?' on':''}"><h3>${p.name}</h3><p class="o">${p.attrs['国']}${p.attrs['産地']?'　'+p.attrs['産地']:''}</p><p class="x">${p.feature}</p><p class="pr"><span>${p.attrs['内容量']}</span><strong class="pv">${yen(p.price)}</strong></p><p class="ten">10gあたり ${yen(Math.round(ten(p)))}<i style="width:${ten(p)/TMAX*100}%"></i></p>${cmpBtn(p)}</article>`).join('')||'<p class="nil">この棚に当てはまる商品はありません</p>'}</section>`}).join('')}</div>`;
+document.querySelector('#dm').innerHTML='<section class="cl4"><article class="it"><h3>商品名が入ります</h3><p class="o">生産国　産地</p><p class="x">商品の説明が入ります。商品の説明が入ります。</p><p class="pr"><span>00g</span><strong>0,000円</strong></p></article></section>'.repeat(4);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',yen(p.price),'0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+</script></body></html>

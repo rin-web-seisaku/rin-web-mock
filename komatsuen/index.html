@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】小松園 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+
+:root{--bg:#1a1a1a;--ink:#f3efe6;--line:#4a4843;--ac:#9ccf83;--wm:#f3efe6;--barbg:#f3efe6;--barink:#1a1a1a}
+body{background:#1a1a1a;color:#f3efe6;font:400 15px/1.9 "Noto Serif JP","Noto Serif CJK JP",serif}
+.note{padding:9px 32px;font-size:12px;border-bottom:1px solid #3a3834}.note span{margin-left:1em;color:#c4c0b8}
+.w{max-width:1240px;margin:0 auto;padding:44px 32px 60px;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:56px;align-items:start}
+.L{position:sticky;top:20px}.shop{color:#9ccf83;font-size:16px;font-weight:600}h1{font-size:32px;line-height:1.55;font-weight:600;margin-bottom:20px}
+.pl{position:relative;height:430px;margin:20px 12px 46px 54px;border-left:1px solid #8a867d;border-bottom:1px solid #8a867d}
+.gy,.gx{position:absolute;font-size:12px;color:#c4c0b8;line-height:1}.gy{right:100%;margin-right:8px;transform:translateY(50%);white-space:nowrap}.gx{top:100%;margin-top:9px;transform:translateX(-50%);white-space:nowrap}
+.gl{position:absolute;left:0;right:0;height:1px;background:#33312d}
+.pt{position:absolute;width:44px;height:44px;margin:0 0 -22px -22px;background:none;border:0;padding:0;color:#f3efe6;z-index:1}.pt i{position:absolute;left:15px;top:15px;width:14px;height:14px;border-radius:50%;background:#9ccf83}
+.pt span{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:13.5px;line-height:1.2}.pt.up span{bottom:33px}.pt.dn span{top:33px}
+.pt.off{opacity:.22}.pt.cur i,.pt:hover i{background:#f3efe6;box-shadow:0 0 0 3px #1a1a1a,0 0 0 4px #f3efe6}
+dialog{border:1px solid #8a867d}.ax{font-size:13px;color:#c4c0b8;margin-bottom:2px}
+.fc{display:grid;grid-template-columns:4em 1fr;gap:4px 14px;margin-top:6px}.fc h2{font-size:14px;font-weight:600;padding-top:5px}.fc>div{display:flex;flex-wrap:wrap;gap:2px 6px}
+.chip{background:none;border:0;border-bottom:1px solid transparent;padding:5px 8px;font-size:14.5px}.chip b{font-weight:400;font-size:12.5px;margin-left:5px;color:#c4c0b8}.chip[aria-pressed=true]{background:#9ccf83;color:#141414;font-weight:600}.chip[aria-pressed=true] b{color:#141414}.chip.zero{color:#8a867d}
+.tp{display:grid;grid-template-columns:1fr 168px;gap:12px}#q,#sort{background:#141414;color:#f3efe6;border:1px solid #6b675f;border-radius:0;padding:9px 11px;width:100%;height:44px}#q::placeholder{color:#a8a39a}
+.cnt{font-size:13px;color:#c4c0b8;margin:12px 0 4px}
+.it{display:grid;grid-template-columns:1fr auto;gap:2px 20px;padding:18px 0;border-top:1px solid #3a3834}.it.cur{border-top-color:#9ccf83}.it.cur h3{color:#9ccf83}
+.it h3{font-size:18px;line-height:1.6;font-weight:600}.it .pv{font-size:19px;font-weight:600;text-align:right;white-space:nowrap}.it p{font-size:14.5px;line-height:1.85;color:#ddd8cd}.it .m{grid-column:1;font-size:13px;color:#c4c0b8}
+.cmp{align-self:end;background:none;border:1px solid #9ccf83;color:#9ccf83;border-radius:0;padding:6px 12px;font-size:13px}.cmp[aria-pressed=true]{background:#9ccf83;color:#141414}
+footer{border-top:1px solid #3a3834;padding:20px 32px 44px;font-size:12.5px;color:#c4c0b8;text-align:center}
+@media(max-width:900px){.note{padding:9px 16px}.note span{display:block;margin:0}.w{grid-template-columns:1fr;padding:26px 16px 44px;gap:28px}.L{position:static}h1{font-size:25px;margin-bottom:14px}.pl{height:350px;margin:18px 14px 40px 46px}.pt span{font-size:12px}.gy{margin-right:6px;font-size:11px}.tp{grid-template-columns:1fr 150px}.it{gap:4px 14px}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報は小松園様のBASE店の掲載内容から転記・要約（2026年12月24日時点）。</span></div>
+<div class="w"><div class="L"><p class="shop">静岡茶 小松園</p><h1>量と値段でえらぶお茶</h1>
+<p class="ax">縦が税込の値段、横が内容量。点を押すと商品の説明へ移ります。</p><div class="pl" id="pl"></div>
+<div class="fc"><h2>種類</h2><div id="f-cat"></div><h2>味わい</h2><div id="f-aji"></div></div></div>
+<main><div class="tp"><div><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="お茶の名前・産地・香り" autocomplete="off"></div><div><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">店の並び</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option><option value="g">量の多い順</option></select></div></div>
+<p class="cnt"><span id="hit"></span>点を表示（全24点のうち見本は8点）</p><div id="list"></div><div class="lock"><div class="dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main></div>
+<footer>味わいの区分は、販売ページの紹介文をもとに見本用に分けたものです。</footer>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=24,CATLABEL="種類";
+const OPEN=[{"name": "本山産 上煎茶 90g", "price": 1200, "category": "煎茶", "feature": "上品な香りとまろやかな甘み。安倍川の源流域で育った茶葉を使う、当店一番人気の煎茶。", "attrs": {"内容量": "90g", "産地": "静岡・本山", "味わい": "まろやか"}}, {"name": "抹茶 つかさ 30g", "price": 2000, "category": "抹茶", "feature": "ふくよかな香りで、やわらかな渋みの奥から旨味が出る。茶席にも、ラテやお菓子づくりにも。", "attrs": {"内容量": "30g", "産地": "京都・宇治", "味わい": "旨み"}}, {"name": "茶農家の呑み茶 170g", "price": 1700, "category": "煎茶", "feature": "火入れを強めにした、香ばしさが際立つ家庭用のお茶。", "attrs": {"内容量": "170g", "産地": "", "味わい": "香ばしい"}}, {"name": "清水和紅茶 リーフ 50g", "price": 1300, "category": "和紅茶", "feature": "清水区両河内の茶葉でつくる、深い香りとまろやかな味わいの和紅茶。冷水でも淹れられる。", "attrs": {"内容量": "50g", "産地": "静岡市清水区両河内", "味わい": "まろやか"}}, {"name": "お徳用 深蒸し棒茶 200g", "price": 1200, "category": "棒茶", "feature": "渋みを抑えたまろやかな飲み口。濃い緑色の、家庭用の棒茶。", "attrs": {"内容量": "200g", "産地": "静岡", "味わい": "まろやか"}}, {"name": "ほうじ茶 80g", "price": 900, "category": "ほうじ茶", "feature": "ほっとする焙じ香と、すっきりした味わい。水出しもできる。", "attrs": {"内容量": "80g", "産地": "", "味わい": "すっきり"}}, {"name": "もち米入り玄米茶 リーフ 150g", "price": 720, "category": "玄米茶", "feature": "国産もち米の香ばしい香りと、まろやかな風味。", "attrs": {"内容量": "150g", "産地": "", "味わい": "香ばしい"}}, {"name": "お徳用煎茶 260g", "price": 1200, "category": "煎茶", "feature": "すっきりした飲み口で、お茶の渋みもしっかり感じられる。", "attrs": {"内容量": "260g", "産地": "", "味わい": "すっきり"}}];
+const gr=p=>parseFloat(p.attrs['内容量']);
+const FACETS=[{key:'cat',get:p=>p.category},{key:'aji',get:p=>p.attrs['味わい']}];
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price,g:(a,b)=>gr(b)-gr(a)};
+const LB=[['上煎茶','dn'],['つかさ','up'],['呑み茶','up'],['和紅茶','up'],['深蒸し棒茶','up'],['ほうじ茶','dn'],['玄米茶','dn'],['お徳用煎茶','dn']];
+let cur=-1;
+const draw=a=>a.map(p=>`<article class="it${p.i===cur?' cur':''}" id="i${p.i}"><h3>${p.name}</h3><span class="pv">${yen(p.price)}</span><p>${p.feature}</p>${cmpBtn(p)}<p class="m">${p.category}${p.attrs['産地']?'　'+p.attrs['産地']:''}</p></article>`).join('');
+const X=300,Y=2500,pl=document.querySelector('#pl');
+pl.innerHTML=[500,1000,1500,2000,2500].map(v=>`<i class="gl" style="bottom:${v/Y*100}%"></i><span class="gy" style="bottom:${v/Y*100}%">${v.toLocaleString()}円</span>`).join('')+[50,100,150,200,250,300].map(v=>`<span class="gx" style="left:${v/X*100}%">${v}g</span>`).join('')+OPEN.map((p,i)=>`<button type="button" class="pt ${LB[i][1]}" data-pt="${i}" aria-label="${p.name} ${p.price}円" style="left:${gr(p)/X*100}%;bottom:${p.price/Y*100}%"><i></i><span>${LB[i][0]}</span></button>`).join('');
+window.after=a=>document.querySelectorAll('.pt').forEach((b,i)=>{const on=a.some(p=>p.i===i);b.classList.toggle('off',!on);b.disabled=!on;b.classList.toggle('cur',i===cur)});
+pl.onclick=e=>{const b=e.target.closest('.pt');if(!b)return;cur=+b.dataset.pt;update();document.querySelector('#i'+cur).scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.querySelector('#dm').innerHTML='<article class="it"><h3>商品名が入ります</h3><span class="pv">0,000円</span><p>商品の説明が入ります。商品の説明が入ります。</p><p class="m">種類　産地</p></article>'.repeat(3);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',yen(p.price),'0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+</script></body></html>
