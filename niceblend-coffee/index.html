@@ -4,52 +4,30 @@
 <meta name="robots" content="noindex, nofollow">
 <title>【提案用見本・鍵付き】自家焙煎コーヒー豆専門店 検索・比較ページ（ナイスブレンド珈琲様向け）</title>
 <style>
-:root{--ink:#1c1c1c;--sub:#5f5f5f;--mute:#8a8a8a;--line:#d6d6d6;--strong:#1c1c1c;--accent:#1f3550;--weak:#eef1f5}
+:root{--ink:#1c1c1c;--sub:#5f5f5f;--mute:#8a8a8a;--line:#d6d6d6;--strong:#1c1c1c;--accent:#1f3550;--weak:#eef1f5;--bg:#fff}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font-family:"Hiragino Sans","Noto Sans JP","Noto Sans CJK JP","Yu Gothic",Meiryo,sans-serif;font-size:15px;line-height:1.7}
-h1,h2,h3{font-family:"Hiragino Mincho ProN","Noto Serif JP","Noto Serif CJK JP","Yu Mincho",serif;font-weight:600;letter-spacing:.04em}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.7}
 button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
- background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='200'%3E%3Ctext x='130' y='110' text-anchor='middle' transform='rotate(-24 130 100)' font-family='Noto Serif CJK JP,serif' font-size='44' font-weight='600' letter-spacing='8' fill='%231c1c1c' fill-opacity='0.05'%3E%E8%A6%8B%E6%9C%AC%3C/text%3E%3C/svg%3E")}
-.notice{border-bottom:1px solid var(--strong);padding:10px 16px;text-align:center;font-size:13.5px;font-weight:700}
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='200'%3E%3Ctext x='130' y='110' text-anchor='middle' transform='rotate(-24 130 100)' font-family='serif' font-size='44' font-weight='600' letter-spacing='8' fill='%231c1c1c' fill-opacity='0.05'%3E%E8%A6%8B%E6%9C%AC%3C/text%3E%3C/svg%3E")}
+.notice{border-bottom:1px solid var(--strong);padding:10px 16px;text-align:center;font-size:13.5px;font-weight:700;background:var(--bg)}
 .notice span{font-weight:400;color:var(--sub)}
 .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
-header.site{border-bottom:1px solid var(--line);padding:28px 0 22px}
-.eyebrow{margin:0 0 6px;font-size:12.5px;color:var(--sub);letter-spacing:.08em}
-header.site h1{margin:0;font-size:28px;line-height:1.35}
+.eyebrow{margin:0 0 6px;font-size:12.5px;color:var(--accent);letter-spacing:.1em;font-weight:700}
 .lead{margin:10px 0 0;color:var(--sub);font-size:14px}
 .searchbar{display:flex;margin-top:20px;max-width:640px}
 .searchbar input{flex:1;min-width:0;border:1px solid var(--strong);border-radius:0;padding:11px 12px;font-size:16px;background:#fff;outline:none}
 .searchbar button{border:1px solid var(--strong);border-left:none;border-radius:0;background:#fff;padding:0 16px;font-size:14px}
-main.wrap{display:grid;grid-template-columns:250px 1fr;gap:36px;padding-top:28px;padding-bottom:120px;align-items:start}
-aside.filters{position:sticky;top:16px}
-.filters h2{font-size:17px;margin:0 0 4px;padding-bottom:8px;border-bottom:1px solid var(--strong)}
-fieldset{border:none;border-bottom:1px solid var(--line);margin:0;padding:14px 0 12px}
-legend{font-size:13px;font-weight:700;padding:0;margin-bottom:6px;float:left;width:100%}
-.opts{clear:both}
-.opt{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:14px;cursor:pointer}
-.opt input{width:16px;height:16px;margin:0;accent-color:var(--accent);flex:none}
-.opt .n{margin-left:auto;color:var(--mute);font-size:12.5px}
-.filters .note{font-size:12px;color:var(--sub);margin:8px 0 0}
-.reset{margin-top:14px;width:100%;border:1px solid var(--strong);border-radius:0;background:#fff;padding:8px;font-size:13.5px}
-.toolbar{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid var(--strong)}
-.toolbar .result{margin:0;font-size:14px}
-.toolbar .result strong{font-size:22px;margin:0 2px}
+main{padding-top:26px;padding-bottom:120px}
+.toolbar{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid var(--strong);margin-bottom:6px}
+.toolbar .result{margin:0;font-size:14px}.toolbar .result strong{font-size:22px;margin:0 2px}
 .toolbar select{border:1px solid var(--line);border-radius:0;background:#fff;padding:5px 8px;font-size:13.5px}
 ul.list{list-style:none;margin:0;padding:0}
-li.item{display:grid;grid-template-columns:3.2em 1fr auto;gap:4px 18px;padding:18px 4px 18px 0;border-bottom:1px solid var(--line);align-items:start}
-li.item .no{color:var(--mute);font-size:13px;padding-top:3px}
-li.item .brand{font-size:12px;color:var(--sub);margin:0;letter-spacing:.05em}
-li.item h3{margin:0;font-size:18px;line-height:1.45}
-li.item .desc{margin:6px 0 0;font-size:14px;color:#333}
-li.item .meta{margin:8px 0 0;font-size:12.5px;color:var(--sub);display:flex;flex-wrap:wrap;gap:4px 14px}
-li.item .side{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:10px;min-width:128px}
-li.item .price{font-size:20px;white-space:nowrap}
+.empty{padding:40px 0;text-align:center;color:var(--sub)}
 .cmp-btn{border:1px solid var(--strong);border-radius:0;background:#fff;padding:6px 12px;font-size:13px;white-space:nowrap}
 .cmp-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
-li.item.picked{background:#f7f8fa}
-.empty{padding:40px 0;text-align:center;color:var(--sub)}
-.locked-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin:28px 0 0;padding-bottom:8px;border-bottom:1px solid var(--strong)}
+.picked{outline:2px solid var(--accent);outline-offset:-2px}
+.locked-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin:34px 0 0;padding-bottom:8px;border-bottom:1px solid var(--strong)}
 .locked-head h2{margin:0;font-size:17px}.locked-head span{font-size:12.5px;color:var(--sub)}
 .lock-area{position:relative}
 .lock-area .blurred{filter:blur(7px);opacity:.75;user-select:none;pointer-events:none}
@@ -57,7 +35,7 @@ li.item.picked{background:#f7f8fa}
 .lock-badge{background:#fff;border:1px solid var(--strong);padding:16px 22px;text-align:center}
 .lock-badge svg{width:28px;height:28px;display:block;margin:0 auto 6px}
 .lock-badge .t{font-weight:700;font-size:15px}.lock-badge .s{font-size:12.5px;color:var(--sub)}
-table.cmp{border-collapse:collapse;width:100%;margin-top:14px;font-size:14px}
+table.cmp{border-collapse:collapse;width:100%;margin-top:14px;font-size:14px;background:#fff}
 table.cmp th,table.cmp td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
 table.cmp th{background:var(--weak);font-weight:700;width:8em}
 .cmp .lockcell{filter:blur(5px);opacity:.7;user-select:none}
@@ -67,25 +45,68 @@ table.cmp th{background:var(--weak);font-weight:700;width:8em}
 dialog{border:1px solid var(--strong);padding:0;max-width:860px;width:calc(100% - 32px)}
 dialog::backdrop{background:rgba(0,0,0,.4)}
 .dlg-head{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line)}
-.dlg-head h2{margin:0;font-size:18px}.dlg-body{padding:6px 18px 20px}
+.dlg-head h2{margin:0;font-size:18px}.dlg-body{padding:6px 18px 20px;overflow-x:auto}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--sub);font-size:13px}
-@media(max-width:760px){main.wrap{grid-template-columns:1fr;gap:18px}aside.filters{position:static}
- header.site h1{font-size:23px}li.item{grid-template-columns:2.2em 1fr}li.item .side{grid-column:2;flex-direction:row;align-items:center;justify-content:space-between}}
-:root{--accent:#682e04;--ink:#333333}body{background:#ffffff}header.site{border-bottom:3px solid #682e04}.eyebrow{color:#682e04}li.item .price{color:#682e04}body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",Meiryo,sans-serif}h1,h2,h3{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",Meiryo,sans-serif}</style></head><body>
+.filters .note{font-size:12px;color:var(--sub);margin:8px 0 0}
+.reset{border:1px solid var(--strong);border-radius:0;background:#fff;padding:8px 14px;font-size:13.5px}
+/* filter presentations */
+.f-side{display:grid;grid-template-columns:240px 1fr;gap:36px;align-items:start}
+.f-side aside{position:sticky;top:16px}
+.f-side aside h2{font-size:17px;margin:0 0 4px;padding-bottom:8px;border-bottom:1px solid var(--strong)}
+.f-side fieldset{border:none;border-bottom:1px solid var(--line);margin:0;padding:14px 0 12px}
+.f-side legend{font-size:13px;font-weight:700;padding:0;margin-bottom:6px;float:left;width:100%}
+.f-side .opts{clear:both}
+.f-side .opt{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:14px;cursor:pointer}
+.f-side .opt input{width:16px;height:16px;margin:0;accent-color:var(--accent);flex:none}
+.f-side .opt>span{display:flex;flex:1;align-items:center}.f-side .opt .n{margin-left:auto;color:var(--mute);font-size:12.5px}
+.f-side .reset{margin-top:14px;width:100%}
+.f-top .filters{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:flex-start;border:1px solid var(--line);padding:14px 16px;margin-bottom:20px;background:#fff}
+.f-top fieldset{border:none;margin:0;padding:0}
+.f-top legend{font-size:12px;font-weight:700;color:var(--sub);padding:0;margin-bottom:6px;float:left;width:100%}
+.f-top .opts{clear:both;display:flex;flex-wrap:wrap;gap:6px}
+.f-top .opt{cursor:pointer}
+.f-top .opt input{position:absolute;opacity:0;width:1px;height:1px}
+.f-top .opt span{display:inline-block;border:1px solid var(--strong);border-radius:999px;padding:4px 12px;font-size:13px;background:#fff}
+.f-top .opt .n{border:none;padding:0 0 0 4px;color:var(--mute);font-size:11.5px}
+.f-top .opt input:checked+span{background:var(--accent);color:#fff;border-color:var(--accent)}
+.f-top .opt input:checked+span .n{color:#fff}
+.f-top .opt input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+.f-top .filters .note{flex-basis:100%}
+@media(max-width:760px){.f-side{grid-template-columns:1fr;gap:18px}.f-side aside{position:static}}
+:root{--accent:#682e04;--ink:#333333;--bg:#ffffff;--strong:#333333}body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",Meiryo,sans-serif}h1,h2,h3{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",Meiryo,sans-serif}
+header.site{padding:36px 0 26px;background:var(--accent);color:#fff;margin:0 -20px;padding-left:20px;padding-right:20px}
+header.site .eyebrow{color:#e8c9a8}
+header.site h1{font-size:30px;margin:0;line-height:1.4}
+header.site .lead{color:#f3e2cf}
+header.site .searchbar input{border-color:#fff}
+header.site .searchbar button{background:transparent;color:#fff;border-color:#fff}
+ul.list{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+li.taste{border:1px solid var(--line);background:#fff;padding:22px;display:flex;flex-direction:column;gap:10px}
+li.taste .no{font-size:12px;letter-spacing:.25em;color:var(--accent);font-weight:700}
+li.taste h3{margin:0;font-size:23px}
+li.taste .desc{margin:0;font-size:15px;line-height:1.8;color:#3a2c20}
+li.taste .keys{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+li.taste .keys span{background:#f6ead9;color:var(--accent);font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+li.taste .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:14px}
+li.taste .cat{font-size:12.5px;color:var(--sub)}
+li.taste .price{font-size:15px;color:var(--sub)}
+@media(max-width:760px){ul.list{grid-template-columns:1fr}header.site h1{font-size:23px}}
+</style></head><body>
 <p class="notice" role="note">提案用の見本です。公式サイトではありません <span>／ 商品名・価格・説明はナイスブレンド珈琲様の公式サイトの掲載内容から転記</span></p>
 <header class="site"><div class="wrap">
 <p class="eyebrow">ナイスブレンド珈琲様向け ご提案見本</p>
-<h1>自家焙煎コーヒー豆専門店を、条件で絞って比べる</h1>
-<p class="lead">全24点のうち、見本では最初の8点だけを表示しています。残りは購入後に全商品を表示します。</p>
-<div class="searchbar"><input id="q" type="search" placeholder="商品名・特徴で検索" aria-label="商品名・特徴で検索"><button type="button">検索</button></div>
+<h1>今日の気分で選ぶ、ブレンドとストレート</h1>
+<p class="lead">味わいの言葉から選べる一覧です。24点のうち見本では最初の8点だけを表示し、残りは購入後に全商品を表示します。</p>
+<div class="searchbar"><input id="q" type="search" placeholder="豆の名前・味わいで検索（例：コク）" aria-label="検索"><button type="button">検索</button></div>
+
 </div></header>
-<main class="wrap">
-<aside class="filters"><h2>絞り込み</h2><fieldset><legend>分類</legend><div class="opts"><label class="opt"><input type="checkbox" data-axis="分類" value="ブレンド／カップオンコーヒー"><span>ブレンド／カップオンコーヒー</span><span class="n">4</span></label><label class="opt"><input type="checkbox" data-axis="分類" value="ブレンド"><span>ブレンド</span><span class="n">2</span></label><label class="opt"><input type="checkbox" data-axis="分類" value="ストレート"><span>ストレート</span><span class="n">2</span></label></div></fieldset><fieldset><legend>種類</legend><div class="opts"><label class="opt"><input type="checkbox" data-axis="種類" value="ブレンド"><span>ブレンド</span><span class="n">6</span></label><label class="opt"><input type="checkbox" data-axis="種類" value="ストレート"><span>ストレート</span><span class="n">2</span></label></div></fieldset>
+<main class="wrap"><div class="f-top"><aside class="filters" aria-label="絞り込み">
+<fieldset><legend>種類</legend><div class="opts"><label class="opt"><input type="checkbox" data-axis="種類" value="ブレンド"><span>ブレンド<span class="n">6</span></span></label><label class="opt"><input type="checkbox" data-axis="種類" value="ストレート"><span>ストレート<span class="n">2</span></span></label></div></fieldset>
 <p class="note">同じ項目内は「いずれか」、項目どうしは「すべて満たす」で絞り込みます。見本では、表示中の8点の中で絞り込みます。</p>
-<button class="reset" id="reset" type="button">条件をすべて外す</button></aside>
-<section>
+<button class="reset" id="reset" type="button">条件をすべて外す</button></aside><section>
 <div class="toolbar"><p class="result"><strong id="count">8</strong>件 <span style="color:var(--sub)">／ 見本で表示中の8件（全24件）</span></p>
 <label>並び替え <select id="sort"><option value="std">標準</option><option value="low">価格の安い順</option><option value="high">価格の高い順</option></select></label></div>
+
 <ul class="list" id="list"></ul>
 <div class="locked-head"><h2>ほかの商品</h2><span id="lockedNote"></span></div>
 <div class="lock-area"><ul class="list blurred" id="lockedList" aria-hidden="true"></ul>
@@ -94,7 +115,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--sub);fon
 <div class="locked-head"><h2>並べて比較</h2><span>選んだ2〜3点を表で比べる機能です</span></div>
 <div class="lock-area"><div id="cmpPreview"></div><div class="lock-cover" data-lock></div></div>
 </section>
-</section></main>
+</section></div></main>
 <footer><div class="wrap">
 <p>価格は公式サイトの表示価格を転記したものです（在庫・送料は本見本には載せていません）。</p>
 <p>本ページはナイスブレンド珈琲様へのご提案用に作成した見本で、実際の販売・お問い合わせ窓口ではありません。</p>
@@ -108,8 +129,20 @@ const state={q:"",filters:{},sort:"std",compare:[]};
 const $=s=>document.querySelector(s);
 const yen=p=>p==null?"価格は公式サイトでご確認ください":"¥"+p.toLocaleString("ja-JP");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const picked=p=>state.compare.includes(p.id)?" picked":"";
+const cmpBtn=p=>`<button class="cmp-btn" data-cmp="${p.id}" aria-pressed="${state.compare.includes(p.id)}">${state.compare.includes(p.id)?"比較から外す":"比較に入れる"}</button>`;
 const LOCK_SVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg>';
 function lockBadge(t,s){return `<div class="lock-badge">${LOCK_SVG}<div class="t">${esc(t)}</div><div class="s">${esc(s||"購入後に全商品を表示")}</div></div>`}
+
+function keys(p){const t=p.feature||"";const words=["香り","酸味","苦味","苦み","コク","甘味","甘み","まろやか","スッキリ","軽い","深煎り","バランス","ナッツ","フローラル"];
+ return words.filter(w=>t.includes(w)).slice(0,4);}
+function card(p){const a=p.attrs||{};return `<li class="taste${picked(p)}">
+ <span class="no">No.${String(p.id).padStart(2,"0")} ／ ${esc(a["種類"]||p.category)}</span>
+ <h3>${esc(p.name)}</h3>
+ ${p.feature?`<p class="desc">${esc(p.feature.replace(/（公式[^）]*）/g,""))}</p>`:""}
+ <p class="keys">${keys(p).map(w=>`<span>${esc(w)}</span>`).join("")}${a["焙煎度"]?`<span>${esc(a["焙煎度"])}</span>`:""}${a["産地"]?`<span>${esc(a["産地"])}</span>`:""}</p>
+ <div class="foot"><span class="price">${p.price==null?"価格は公式サイトで":yen(p.price)}</span>${cmpBtn(p)}</div></li>`;}
+
 function matches(p){
   if(state.q){const hay=(p.name+" "+(p.category||"")+" "+(p.feature||"")+" "+Object.values(p.attrs||{}).join(" ")).toLowerCase();
     if(!hay.includes(state.q.toLowerCase()))return false;}
@@ -124,15 +157,8 @@ function render(){
   if(state.sort==="low")list=[...list].sort((a,b)=>(a.price??1e12)-(b.price??1e12));
   if(state.sort==="high")list=[...list].sort((a,b)=>(b.price??-1)-(a.price??-1));
   $("#count").textContent=list.length;
-  $("#list").innerHTML=list.length?list.map(p=>`
-   <li class="item${state.compare.includes(p.id)?" picked":""}">
-    <span class="no">${String(p.id).padStart(2,"0")}</span>
-    <div>${p.category?`<p class="brand">${esc(p.category)}</p>`:""}<h3>${esc(p.name)}</h3>
-    ${p.feature?`<p class="desc">${esc(p.feature)}</p>`:""}
-    <p class="meta">${Object.entries(p.attrs||{}).map(([k,v])=>`<span>${esc(k)}: ${esc(v)}</span>`).join("")}</p></div>
-    <div class="side"><span class="price">${yen(p.price)}</span>
-    <button class="cmp-btn" data-cmp="${p.id}" aria-pressed="${state.compare.includes(p.id)}">${state.compare.includes(p.id)?"比較から外す":"比較に入れる"}</button></div>
-   </li>`).join(""):'<li class="empty">条件に合う商品が、表示中の見本の中にありません。</li>';
+  $("#list").innerHTML=list.length?list.map(card).join("")
+    :'<li class="empty">条件に合う商品が、表示中の見本の中にありません。</li>';
   document.querySelectorAll("[data-cmp]").forEach(b=>b.onclick=()=>toggleCmp(+b.dataset.cmp));
   const tray=$("#tray");
   tray.classList.toggle("show",state.compare.length>0);
@@ -149,7 +175,7 @@ function cmpTable(first,n){
   const axes=[...new Set(OPEN.flatMap(p=>Object.keys(p.attrs||{})))];
   const rows=[["商品名",first.name],["分類",first.category||""],["価格",yen(first.price)],["特徴",first.feature||""],
     ...axes.map(a=>[a,(first.attrs||{})[a]||""])];
-  return `<table class="cmp"><tbody>${rows.map(([k,v])=>`<tr><th>${esc(k)}</th><td>${esc(v)}</td>${"<td class=\"lockcell\" aria-hidden=\"true\">見本では非表示の項目です</td>".repeat(Math.max(0,n-1))}</tr>`).join("")}</tbody></table>`;
+  return `<table class="cmp"><tbody>${rows.map(([k,v])=>`<tr><th>${esc(k)}</th><td>${esc(v)}</td>${'<td class="lockcell" aria-hidden="true">見本では非表示の項目です</td>'.repeat(Math.max(0,n-1))}</tr>`).join("")}</tbody></table>`;
 }
 $("#q").addEventListener("input",e=>{state.q=e.target.value.trim();render();});
 $("#sort").addEventListener("change",e=>{state.sort=e.target.value;render();});
@@ -164,12 +190,10 @@ $("#openCmp").onclick=()=>{
    <div class="lock-cover">${lockBadge("見本では1点目だけ表示しています","購入後に比較できます")}</div></div>`;
   $("#dlg").showModal();};
 $("#closeDlg").onclick=()=>$("#dlg").close();
-// locked dummy list (no real data)
 $("#lockedNote").textContent=`ほか${LOCKED_N}点（見本では非表示）`;
 $("#lockedList").innerHTML=Array.from({length:Math.min(LOCKED_N,6)},(_,k)=>`
- <li class="item"><span class="no">${String(OPEN.length+k+1).padStart(2,"0")}</span>
- <div><p class="brand">分類</p><h3>商品名は購入後に表示されます</h3><p class="desc">説明文も購入後に表示されます。</p></div>
- <div class="side"><span class="price">¥0,000</span></div></li>`).join("");
+ <li style="padding:16px 4px;border-bottom:1px solid var(--line)"><strong>商品名は購入後に表示されます</strong>
+ <div style="color:var(--sub);font-size:13.5px">説明文・価格も購入後に表示されます。</div></li>`).join("");
 $("#cmpPreview").innerHTML=cmpTable(OPEN[0],3);
 document.querySelectorAll("[data-lock]").forEach((el,i)=>el.innerHTML=i===0?lockBadge(`ほか${LOCKED_N}点の商品名・価格・説明`):lockBadge("見本では1点目だけ表示しています","購入後に比較できます"));
 render();
