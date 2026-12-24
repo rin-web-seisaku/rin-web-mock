@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】味の番頭 田蔵 TAKURA 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+.chip{background:none;border:0;padding:0;text-align:left;border-radius:0}.chip b{font-weight:400}input,select{border-radius:0}h1,h2,h3{font-weight:700}p{text-wrap:pretty}
+:root{--bg:#fff;--ink:#0f5282;--sub:#3b6d91;--line:rgba(23,115,176,.3);--ac:#1773b0;--wm:#1773b0;--barbg:#1773b0;--barink:#fff}
+body{background:#fff;color:#0f5282;font:500 16px/1.75 "Zen Maru Gothic",sans-serif}
+.note{padding:9px 28px;font-size:13px;background:#e8f1f7}.note span{margin-left:1em}
+.w{max-width:1240px;margin:0 auto;padding:0 28px}header{padding:52px 0 30px;display:flex;flex-wrap:wrap;gap:20px 60px;align-items:end;justify-content:space-between}h1{font-size:54px;line-height:1.25;color:#1773b0}header p{max-width:27em}
+.ct{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-bottom:22px}#q,#sort{border:2px solid #1773b0;background:#fff;padding:9px 12px;font-size:16px;color:#0f5282}#q{flex:1 1 240px;min-width:0}#f-cat{display:flex}#f-cat .chip{border:2px solid #1773b0;margin-right:-2px;padding:9px 14px}#f-cat .chip b{margin-left:5px}#f-cat .chip[aria-pressed=true]{background:#1773b0;color:#fff}
+.gr{display:grid;grid-template-columns:minmax(0,1fr) 560px}
+.hh{position:sticky;top:0;background:#fff;z-index:5;border-bottom:3px solid #1773b0;align-items:end}.hh>p{padding:0 0 10px}#f-how{display:grid;grid-template-columns:repeat(8,70px)}#f-how .chip{padding:8px 2px 10px;text-align:center;font-size:14px;line-height:1.35;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-height:74px;white-space:pre-line}#f-how .chip b{font-size:19px;font-weight:700}#f-how .chip[aria-pressed=true]{background:#1773b0;color:#fff}#f-how .zero{color:#6b7f8c}
+.r{border-bottom:1px solid rgba(23,115,176,.3)}.i{padding:18px 26px 18px 0;min-width:0}.i h2{font-size:21px;line-height:1.45}.i .k{font-size:14px;color:#3b6d91}.i .d{font-size:15px;margin:4px 0}.bt{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}.pr{font-size:23px;font-weight:700}
+.o{display:grid;grid-template-columns:repeat(7,70px);padding-left:70px}.o span{display:flex;align-items:center;justify-content:center;border-left:1px solid rgba(23,115,176,.12)}.o i{width:34px;height:34px;border-radius:50%;background:#58c969;display:block}.o em{width:7px;height:7px;border-radius:50%;background:rgba(23,115,176,.22)}.o u{display:none}
+.cmp{border:0;background:none;border-bottom:2px solid #58c969;padding:6px 0 2px;font-size:14px;font-weight:700}.cmp[aria-pressed=true]{background:#1773b0;color:#fff;border-color:#1773b0;padding:6px 8px 2px}
+footer{font-size:13px;color:#3b6d91;padding:22px 0 60px}
+@media(max-width:1080px){.gr{grid-template-columns:minmax(0,1fr)}.hh{position:static;border:0}#f-how{grid-template-columns:repeat(4,1fr);border-top:3px solid #1773b0}#f-how .chip{min-height:66px;border-bottom:1px solid rgba(23,115,176,.3)}.i{padding:18px 0 8px}.o{grid-template-columns:repeat(7,1fr);padding:0 0 16px}.o span{flex-direction:column;gap:4px;border:0;justify-content:flex-start;font-size:11px;line-height:1.25;text-align:center}.o i{width:28px;height:28px}.o em{margin:10.5px 0}.o u{display:block;text-decoration:none}}
+@media(max-width:640px){.w{padding:0 16px}.note{padding:9px 16px}.note span{display:block;margin:0}header{padding:28px 0 20px}h1{font-size:36px}#f-cat{flex:1 1 100%}#sort{flex:0 1 auto;min-width:0}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報は味の番頭 田蔵 TAKURA様のオンラインストアの掲載内容から転記・要約（2026年12月24日時点）。</span></div><div class="w"><header><h1>今夜は冷やす？<br>それとも燗？</h1><p>店の紹介文にある「おすすめの飲み方」を、一本ずつ印にしました。上の飲み方を押すと、その飲み方に合うお酒だけが残ります。</p></header>
+<div class="ct"><div id="f-cat"></div><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="山田錦、紅はるか、生酛 など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">おすすめ順</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select><p><span id="hit"></span>点を表示（全24点のうち見本は8点）</p></div>
+<div class="gr hh"><p>お酒の名前と価格（税込）</p><div id="f-how"></div></div>
+<main><div id="list"></div><div class="lock"><div class="dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main><footer>緑の丸は、店の紹介文にすすめ方が書かれている飲み方です。丸のない飲み方が合わないという意味ではありません。お酒は20歳になってから。</footer></div>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=24,CATLABEL="種類";
+const OPEN=[{"name": "久米桜 芽依 生酛造り R7BY 火入れ", "price": 7700, "category": "日本酒", "feature": "無農薬無肥料の米を、酵母を使わず生酛で仕込んだお酒。野性味と熟成感があります。", "attrs": {"飲み方": "常温、燗", "度数": "18度", "原料": "鳥取県産 鳥取旭", "精米歩合": "81%", "容量": "1.8L", "蔵元": "久米桜酒造"}}, {"name": "東鶴 純米吟醸 ほほほ", "price": 3740, "category": "日本酒", "feature": "米の甘みと旨味のあと、さわやかに切れます。度数は少し低めです。", "attrs": {"飲み方": "冷やして", "度数": "14度", "原料": "さがの華", "精米歩合": "55%", "容量": "1.8L", "蔵元": "東鶴酒造"}}, {"name": "旭菊 綾花 特別純米", "price": 1870, "category": "日本酒", "feature": "米の旨みと、やわらかなコクのあるお酒です。", "attrs": {"飲み方": "常温、燗", "度数": "15度", "原料": "福岡県産 山田錦", "精米歩合": "60%", "容量": "720ml", "蔵元": "旭菊"}}, {"name": "旭菊 純米酒 六号", "price": 1430, "category": "日本酒", "feature": "協会六号酵母を使った純米酒。香りはおだやかで、切れのよい味です。", "attrs": {"飲み方": "常温、燗", "度数": "15度", "原料": "国産米", "精米歩合": "65%", "容量": "720ml", "蔵元": "旭菊"}}, {"name": "千本桜 熟成紅はるか", "price": 1980, "category": "焼酎", "feature": "貯蔵庫で熟成させた芋を使い、蜜のような甘みがあります。", "attrs": {"飲み方": "ロック、水割り、ソーダ割り、お湯割り", "度数": "25度", "原料": "都城産 熟成紅はるか", "精米歩合": "", "容量": "720ml", "蔵元": "柳田酒造"}}, {"name": "八幡 ろかせず 35度", "price": 3800, "category": "焼酎", "feature": "無濾過で瓶詰めした芋焼酎。香ばしく、骨太な味わいです。", "attrs": {"飲み方": "お湯割り", "度数": "35度", "原料": "さつまいも", "精米歩合": "", "容量": "1.8L", "蔵元": "高良酒造"}}, {"name": "天狗櫻 原酒 2025年製 36度 島内地区", "price": 3600, "category": "焼酎", "feature": "砂地で育てたコガネセンガンの原酒。芋らしい甘みと、やわらかさがあります。", "attrs": {"飲み方": "ロック、水割り、お湯割り", "度数": "36度", "原料": "コガネセンガン", "精米歩合": "", "容量": "720ml", "蔵元": "白石酒造"}}, {"name": "天狗櫻 紫芋混植 原酒 2025年製 31度 中原地区", "price": 2750, "category": "焼酎", "feature": "紫芋3種の原酒。しっかりした酸味と、ぶどうのような果実味があります。", "attrs": {"飲み方": "ソーダ割り、お湯割り", "度数": "31度", "原料": "アヤムラサキ ほか2種", "精米歩合": "", "容量": "500ml", "蔵元": "白石酒造"}}];
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price};
+const HOW=['冷やして','ロック','水割り','ソーダ割り','常温','燗','お湯割り'],how=p=>p.attrs['飲み方'].split('、');
+const FACETS=[{key:'cat',get:p=>p.category},{key:'how',get:how,vals:HOW}];
+const row=(p,s,b)=>`<article class="gr r"><div class="i"><h2>${p.name}</h2><p class="k">${p.k}</p><p class="d">${p.feature}</p><div class="bt"><span class="pr">${p.pr}</span>${b}</div></div><div class="o">${HOW.map(h=>`<span title="${h}">${s.includes(h)?'<i></i>':'<em></em>'}<u>${h.replace('ソーダ','ソーダ<br>').replace('お湯','お湯<br>')}</u></span>`).join('')}</div></article>`;
+const draw=a=>a.map(p=>row({...p,k:[p.category,p.attrs['度数'],p.attrs['容量'],p.attrs['蔵元']].join('　'),pr:yen(p.price)},how(p),cmpBtn(p))).join('');
+document.querySelector('#dm').innerHTML=row({name:'お酒の名前が入ります',k:'種類　度数',feature:'商品の説明が入ります',pr:'0,000円'},['ロック','燗'],'').repeat(2);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',yen(p.price),'0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+</script></body></html>

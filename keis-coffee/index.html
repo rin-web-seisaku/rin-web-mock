@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】ケイズコーヒー 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+.chip{background:none;border:0;padding:0;text-align:left;border-radius:0}.chip b{font-weight:400}input,select{border-radius:0}h1,h2,h3{font-weight:700}p{text-wrap:pretty}
+:root{--bg:#fff;--ink:#333;--sub:#5d5d5d;--line:#e5e7eb;--ac:#880e4f;--wm:#424242;--barbg:#880e4f;--barink:#fff}
+body{background:#fff;color:#424242;font:400 15px/1.75 "Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif}
+.note{background:#880e4f;color:#fff;font-size:13px;padding:9px 28px}.note span{margin-left:1em}.w{max-width:1200px;margin:0 auto;padding:0 28px}
+.hd{background:#efebe9}.hd .w{padding-top:44px;padding-bottom:0}h1{font-size:46px;line-height:1.3;font-weight:900;color:#333}.hd p{margin-top:10px}
+#f-sc{display:flex;margin-top:30px;overflow-x:auto}#f-sc .chip{flex:1 0 auto;padding:12px 16px 14px;font-weight:700;border-top:5px solid transparent}#f-sc .chip b{display:block;font-size:13px}#f-sc .chip[aria-pressed=true]{background:#fff;border-color:#880e4f;color:#880e4f}#f-sc .zero{color:#767676}
+.ct{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;padding:22px 0}#q,#sort{border:1px solid #757575;background:#fff;padding:9px 12px;font-size:16px}#q{flex:1 1 220px;min-width:0}#f-cat{display:flex;gap:16px}#f-cat .chip{padding:5px 0;border-bottom:3px solid transparent}#f-cat .chip b{margin-left:4px;font-size:13px}#f-cat .chip[aria-pressed=true]{border-color:#880e4f;font-weight:700}
+.g{border:0;margin:0;padding:0;display:flex;align-items:center}.g legend{float:left;padding:0;margin-right:12px;font-weight:700}.g label{position:relative}.g input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}.g span{display:block;border:1px solid #757575;padding:9px 13px;margin-right:-1px}.g input:checked+span{background:#880e4f;color:#fff;border-color:#880e4f}.g input:focus-visible+span{outline:2px solid #880e4f;outline-offset:2px}
+table.l{width:100%;border-collapse:collapse}.l th{font-size:13px;font-weight:400;color:#5d5d5d;text-align:left;padding:6px 14px 6px 0;border-bottom:2px solid #424242}.l td{padding:18px 14px 18px 0;border-bottom:1px solid #d5d7db;vertical-align:top}.l h2{font-size:20px;line-height:1.45;color:#333}.l .d{font-size:14px;max-width:34em;margin-top:3px}.l .n{white-space:nowrap}.l .p{font-size:24px;font-weight:700;color:#880e4f;white-space:nowrap;line-height:1.35}.l .s{font-weight:700;width:130px}.l .o{color:#5d5d5d;font-size:13px}.l .r{text-align:right;padding-right:0}
+.cmp{border:1px solid #424242;background:#fff;padding:6px 11px;font-size:14px;white-space:nowrap}.cmp[aria-pressed=true]{background:#424242;color:#fff}footer{font-size:13px;color:#5d5d5d;padding:22px 0 60px}
+@media(max-width:820px){.w{padding:0 16px}.note{padding:9px 16px}.note span{display:block;margin:0}.hd .w{padding-top:28px}h1{font-size:32px}#f-sc{flex-wrap:wrap;overflow:visible;margin-top:20px}#f-sc .chip{flex:0 0 auto;padding:7px 10px;border-top-width:3px;font-size:14px}#f-sc .chip b{display:inline;margin-left:4px}.g{flex:1 1 100%;flex-wrap:wrap}.g legend{width:100%;margin-bottom:4px}.g span{padding:9px 12px}.l thead{display:none}.l,.l tbody{display:block}.l tr{display:grid;grid-template-columns:minmax(0,1fr) auto;border-bottom:1px solid #bbb;padding:16px 0;gap:4px 12px}.l td{border:0;padding:0}.l .s{grid-column:1/3;color:#880e4f;font-size:14px;width:auto}.l .m{grid-column:1/3}.l .a:empty{display:none}.l .a{grid-column:1/3;font-size:14px}.l .r{align-self:end}#sort{flex:0 1 auto}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報はケイズコーヒー様のネットショップの掲載内容から転記・要約（2026年12月24日時点）。</span></div><div class="hd"><div class="w"><h1>どんなときの一杯ですか</h1><p>朝、食後、ミルクを入れて、冷やして。飲む場面で豆を分け、量を変えると価格も変わります。</p><div id="f-sc"></div></div></div>
+<div class="w"><div class="ct"><fieldset class="g" id="gr"><legend>買う量</legend><label><input type="radio" name="g" value="1" checked><span>100g</span></label><label><input type="radio" name="g" value="2"><span>200g</span></label><label><input type="radio" name="g" value="3"><span>300g</span></label><label><input type="radio" name="g" value="5"><span>500g</span></label></fieldset><div id="f-cat"></div><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="マンデリン、深い、エスプレッソ など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">おすすめ順</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select><p><span id="hit"></span>点を表示（全24点のうち見本は8点）</p></div>
+<main><div id="list"></div><div class="lock"><table class="l dummy" aria-hidden="true"><tbody id="dm"></tbody></table><div class="lockmsg"></div></div></main><footer>価格は店の「数量1＝100g」の税込価格に、選んだ量をかけた計算値です（送料は別）。焙煎や酸味は、店の紹介文に記載があるものだけを載せています。</footer></div>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=24,CATLABEL="種類";
+const OPEN=[{"name": "マイルドモカ", "price": 691, "category": "ブレンド豆", "feature": "イルガチャフェとマタリを合わせた、すっきりした朝向きのブレンドです。", "attrs": {"販売単位": "100g", "飲むとき": "朝", "焙煎": "", "酸味": "", "苦味・コク": "すっきり", "配合・産地": "モカ2種"}}, {"name": "ブラジル サントスNo.2 17/18", "price": 669, "category": "ストレート豆", "feature": "大粒の豆。良質なコクと香ばしさがあり、ストレートですすめています。", "attrs": {"販売単位": "100g", "飲むとき": "ストレートで", "焙煎": "", "酸味": "", "苦味・コク": "良質なコク", "配合・産地": "ブラジル"}}, {"name": "かろやかBlend", "price": 702, "category": "ブレンド豆", "feature": "香ばしい香りと軽い口当たり。食後やスイーツのあとに合います。", "attrs": {"販売単位": "100g", "飲むとき": "食後", "焙煎": "", "酸味": "かなり少なめ", "苦味・コク": "ほどほどのコク", "配合・産地": "有機メキシコほか計4種"}}, {"name": "クラッシックジャーマンBlend", "price": 691, "category": "ブレンド豆", "feature": "香ばしさのあるコクに、マンデリンのほろ苦さを加えて余韻を残します。", "attrs": {"販売単位": "100g", "飲むとき": "食後", "焙煎": "深すぎない", "酸味": "", "苦味・コク": "適度なコク、ほろ苦い", "配合・産地": "マンデリン配合"}}, {"name": "フレンチロースト", "price": 734, "category": "ブレンド豆", "feature": "2番目に深い焙煎。カフェオレやカフェラテに合います。", "attrs": {"販売単位": "100g", "飲むとき": "ミルクを入れて", "焙煎": "2番目に深い", "酸味": "", "苦味・コク": "コクと苦味", "配合・産地": ""}}, {"name": "イタリアンロースト", "price": 734, "category": "ブレンド豆", "feature": "店でいちばん深い焙煎。エスプレッソにも使えます。", "attrs": {"販売単位": "100g", "飲むとき": "ミルクを入れて", "焙煎": "最も深い", "酸味": "", "苦味・コク": "深い味わい", "配合・産地": ""}}, {"name": "アイスBlend（アイス専用豆）", "price": 669, "category": "ブレンド豆", "feature": "氷で冷やしても、コクと香ばしさが残るように配合しています。", "attrs": {"販売単位": "100g", "飲むとき": "冷やして", "焙煎": "", "酸味": "", "苦味・コク": "すっきりしたコク", "配合・産地": "生豆4種"}}, {"name": "スメル スイートブレンド", "price": 691, "category": "ブレンド豆", "feature": "とても浅い焙煎で香りが立ちます。ほかの豆にスプーン1杯混ぜるのもおすすめです。", "attrs": {"販売単位": "100g", "飲むとき": "香りを足す", "焙煎": "超浅煎り", "酸味": "なし", "苦味・コク": "薄め", "配合・産地": ""}}];
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price};
+const FACETS=[{key:'sc',get:p=>p.attrs['飲むとき']},{key:'cat',get:p=>p.category}];let G=1;
+const draw=a=>`<table class="l"><thead><tr><th>飲むとき</th><th>豆</th><th>味の目安</th><th>${G}00gの価格</th><th></th></tr></thead><tbody>`+a.map(p=>`<tr><td class="s">${p.attrs['飲むとき']}</td><td class="m"><h2>${p.name}</h2><p class="d">${p.feature}</p></td><td class="a">${['焙煎','酸味','苦味・コク'].filter(k=>p.attrs[k]).map(k=>`${k==='苦味・コク'?'':k+'は'}${p.attrs[k]}`).join('<br>')}</td><td class="n"><p class="p">${yen(p.price*G)}</p><p class="o">${p.category}</p></td><td class="r">${cmpBtn(p)}</td></tr>`).join('')+'</tbody></table>';
+document.querySelector('#gr').onchange=e=>{G=+e.target.value;update()};
+document.querySelector('#dm').innerHTML='<tr><td class="s">場面</td><td class="m"><h2>豆の名前が入ります</h2><p class="d">商品の説明が入ります</p></td><td class="n"><p class="p">000円</p></td></tr>'.repeat(3);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',yen(p.price),'0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+</script></body></html>
