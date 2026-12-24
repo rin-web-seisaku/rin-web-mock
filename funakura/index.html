@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】珈琲倶楽部船倉 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+.chip{background:none;border:0;padding:0;text-align:left;border-radius:0}.chip b{font-weight:400}input,select{border-radius:0}h1,h2,h3{font-weight:700}p{text-wrap:pretty}h1{text-wrap:balance}
+:root{--bg:#fff;--ink:#111;--sub:#666;--line:#ccc;--ac:#1e3470;--wm:#1e3470;--barbg:#1e3470;--barink:#fff}
+body{background:#fff;color:#111;font:400 15px/1.8 YuGothic,"Yu Gothic","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+.note{font-size:13px;padding:9px 28px;border-bottom:1px solid #ccc}.note span{margin-left:1em;color:#666}
+.w{max-width:1120px;margin:0 auto;padding:0 28px}
+header{padding:48px 0 30px}h1{font-size:40px;line-height:1.4;color:#1e3470}header p{margin-top:10px;max-width:36em}
+.map{background:#aae1eb;padding:22px 28px 26px}.map .in{max-width:1064px;margin:0 auto}.map h2{font-size:17px;margin-bottom:10px;color:#1e3470}
+#f-co{display:grid;grid-template-columns:repeat(7,1fr);background:#fff}.chip{padding:14px 12px 12px;border-right:1px solid #aae1eb;font-weight:700;line-height:1.4;display:flex;flex-direction:column;gap:2px}.chip b{font-size:26px;color:#1e3470;font-weight:700;line-height:1.2}.chip[aria-pressed=true]{background:#1e3470;color:#fff}.chip[aria-pressed=true] b{color:#fff}.chip.zero{color:#767676}
+.ct{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;padding:22px 0 6px}#q,#sort{border:1px solid #666;padding:10px 12px;font-size:16px;background:#fff}#q{flex:1 1 220px;min-width:0}#f-cat{display:flex;gap:4px}#f-cat .chip{border:0;flex-direction:row;padding:9px 12px;font-weight:700;gap:6px;align-items:baseline}#f-cat .chip b{font-size:15px}
+.r{display:grid;grid-template-columns:250px minmax(0,1fr) 150px;gap:8px 32px;padding:24px 0;border-bottom:1px solid #ccc;align-items:start}.r h3{font-size:23px;line-height:1.4}.r .k{font-size:14px;color:#666}
+.mx{display:flex}.mx span{flex:1;background:#e9f6f9;border-right:2px solid #fff;padding:10px 12px;font-weight:700;min-width:0}.mx .on{background:#aae1eb;color:#1e3470}.d{margin-top:8px}
+.pr{font-size:24px;font-weight:700;line-height:1.3}.pr small{font-size:13px;font-weight:400;color:#666;display:block}
+.cmp{border:1px solid #1e3470;background:#fff;color:#1e3470;padding:7px 12px;font-size:14px;margin-top:8px}.cmp[aria-pressed=true]{background:#1e3470;color:#fff}
+.lock{margin-top:14px}footer{font-size:13px;color:#666;padding:26px 0 60px}
+@media(max-width:760px){.w{padding:0 16px}.note{padding:9px 16px}.note span{display:block;margin:0}header{padding:28px 0 22px}h1{font-size:27px}.map{padding:18px 16px}#f-co{grid-template-columns:repeat(2,1fr)}#f-co .chip{border-bottom:1px solid #aae1eb;flex-direction:row;justify-content:space-between;align-items:baseline;padding:10px 12px}#f-co .chip b{font-size:18px}.r{grid-template-columns:1fr auto;gap:10px 14px}.r .m{grid-column:1/3;grid-row:2}.r .b{grid-row:1;grid-column:2;text-align:right}.mx span{padding:8px;font-size:13px}.r h3{font-size:20px}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報は珈琲倶楽部船倉様の公式通販サイトの掲載内容から転記・要約（2026年12月24日時点）。</span></div><div class="w"><header><h1>どこの豆が入っているかで選ぶ</h1><p>ブレンドの中身を国ごとに並べました。ガテマラが気に入ったら、ガテマラを使ったブレンドもすぐに見つかります。</p></header></div>
+<div class="map"><div class="in"><h2>生産国を選ぶ</h2><div id="f-co"></div></div></div>
+<div class="w"><div class="ct"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="モカ、有機栽培、深煎り など" autocomplete="off"><div id="f-cat"></div><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">おすすめ順</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select><p><span id="hit"></span>点を表示（全31点のうち見本は8点）</p></div>
+<main><div id="list"></div><div class="lock"><div class="dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main>
+<footer>国名の枠の幅は同じにしてあり、配合の割合ではありません。価格は100gあたり、税込です。</footer></div>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=31,CATLABEL="種類";
+const OPEN=[{"name": "ソフトブレンド", "price": 800, "category": "ブレンド", "feature": "コロンビア・ガテマラ・モカを合わせたブレンド。", "attrs": {"味の特長": "まろやかな味と香り", "生産国": "コロンビア、ガテマラ、エチオピア", "内容量": "100g"}}, {"name": "アロマブレンド", "price": 800, "category": "ブレンド", "feature": "ストレートで人気のガテマラに、キリマンジャロとコロンビアを合わせたブレンド。", "attrs": {"味の特長": "豊かな香りとコク", "生産国": "タンザニア、コロンビア、ガテマラ", "内容量": "100g"}}, {"name": "モカブレンド", "price": 900, "category": "ブレンド", "feature": "エチオピア・ブラジル・ガテマラの3種を合わせたブレンド。", "attrs": {"味の特長": "素朴な香りとコク", "生産国": "エチオピア、ブラジル、ガテマラ", "内容量": "100g"}}, {"name": "フレンチブレンド", "price": 900, "category": "ブレンド", "feature": "コロンビア・マンデリン・ガテマラを合わせた深煎り。", "attrs": {"味の特長": "深煎りのコクと豊かな香り", "生産国": "ガテマラ、コロンビア、インドネシア", "内容量": "100g"}}, {"name": "ガテマラ", "price": 900, "category": "ストレート", "feature": "有機栽培・フェアトレードの豆。標高1300〜1800mで育ち、天日で乾燥させている。", "attrs": {"味の特長": "甘い香りと上品なコク", "生産国": "ガテマラ", "内容量": "100g"}}, {"name": "サントス", "price": 900, "category": "ストレート", "feature": "標高1,100mにあるトミオ・フクダ氏のバウー農園で収穫した豆。", "attrs": {"味の特長": "口当たりが柔らかい爽やかな味", "生産国": "ブラジル", "内容量": "100g"}}, {"name": "コロンビア", "price": 900, "category": "ストレート", "feature": "サン・アグスチン村の豆。熟した実だけを手摘みし、天日で乾燥させている。", "attrs": {"味の特長": "コク・甘さがマイルド", "生産国": "コロンビア", "内容量": "100g"}}, {"name": "キリマンジャロ", "price": 900, "category": "ストレート", "feature": "メルー山麓、標高1400mのブルカ農園の豆。等級はAA。", "attrs": {"味の特長": "芳醇な香りと酸味", "生産国": "タンザニア", "内容量": "100g"}}];
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price};
+const FACETS=[{key:'co',get:p=>p.attrs['生産国'].split('、')},{key:'cat',get:p=>p.category}];
+const row=(n,k,c,d,p,b)=>`<article class="r"><div class="a"><h3>${n}</h3><p class="k">${k}</p></div><div class="m"><div class="mx">${c}</div><p class="d">${d}</p></div><div class="b"><p class="pr">${p}<small>100gあたり 税込</small></p>${b}</div></article>`;
+const draw=a=>a.map(p=>row(p.name,p.attrs['味の特長'],p.attrs['生産国'].split('、').map(c=>`<span${st.f.co===c?' class="on"':''}>${c}</span>`).join(''),p.feature,yp(p),cmpBtn(p))).join('');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const yp=p=>p.pt||(p.price==null?'公式サイトに掲載なし':yen(p.price));
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',p.price==null?yp(p):yp(p)+'（税込）','0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+$('#dm').innerHTML=row('商品名','味の特長','<span>生産国</span><span>生産国</span>','商品の説明が入ります','0,000円','').repeat(3);
+</script></body></html>
