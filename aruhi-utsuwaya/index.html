@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】ある日。うつわ家 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;500&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+p{text-wrap:pretty}
+:root{--bg:#fff;--ink:#252525;--sub:#5e5a57;--line:#ccc;--ac:#b71c03;--wm:#252525;--barbg:#252525;--barink:#fff}
+body{background:#fff;color:#252525;font:400 15px/1.8 Inter,"Noto Sans JP",sans-serif;letter-spacing:.8px}
+.note{padding:9px 24px;font-size:12px;text-align:center;border-bottom:1px solid #ccc}.note span{margin-left:1em}
+.w{max-width:1180px;margin:0 auto;padding:0 30px;display:grid;grid-template-columns:430px minmax(0,1fr);gap:0 70px}
+.side{position:sticky;top:0;align-self:start;padding:44px 0 30px}
+h1{font:500 32px/1.55 "Noto Serif JP","Noto Serif CJK JP",serif;letter-spacing:.12em}.side>p{margin:8px 0 24px;color:#5e5a57;font-size:14px}
+.tray{position:relative;background:#ae8b77;height:316px;border:9px solid #987a65}
+#f-cat .chip{position:absolute;border:0;border-radius:50%;background:#fff;color:#252525;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:14px;line-height:1.4;letter-spacing:.04em;padding:0;box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 6px #987a65}
+#f-cat .chip b{font-weight:400;font-size:13px}#f-cat .chip b::after{content:"点"}
+#f-cat .chip[data-v="飯碗"]{left:26px;bottom:44px;width:116px;height:116px}#f-cat .chip[data-v="湯のみ・カップ"]{right:22px;bottom:40px;width:104px;height:104px;padding:0 20px;font-size:13px}
+#f-cat .chip[data-v="鉢"]{left:52px;top:16px;width:104px;height:104px}#f-cat .chip[data-v="皿"]{right:76px;top:12px;width:136px;height:136px}
+#f-cat .chip[data-v="箸置き"]{left:22px;bottom:9px;width:100px;height:27px;border-radius:4px;flex-direction:row;gap:5px;font-size:13px;box-shadow:none}
+#f-cat .chip[data-v=""]{left:160px;bottom:80px;width:84px;height:44px;border-radius:0;background:none;color:#252525;box-shadow:none;border-bottom:2px solid transparent}#f-cat .chip[data-v=""][aria-pressed=true]{background:none;color:#252525;border-color:#252525;box-shadow:none}
+.tray::after{content:"";position:absolute;left:136px;right:26px;bottom:20px;height:5px;background:#252525}
+#f-cat .chip[aria-pressed=true]{background:#b71c03;color:#fff;box-shadow:inset 0 0 0 5px #b71c03,inset 0 0 0 6px #fff}#f-cat .chip[data-v="箸置き"][aria-pressed=true]{box-shadow:none}#f-cat .zero{color:#767676}
+.side h2{font-size:14px;margin:22px 0 4px}#f-area{display:flex;flex-wrap:wrap;gap:2px 18px}#f-area .chip{border:0;background:none;padding:5px 0;font-size:14px;border-bottom:2px solid transparent}#f-area .chip b{font-weight:400;font-size:12px;margin-left:4px}#f-area .chip[aria-pressed=true]{color:#b71c03;border-color:#b71c03;font-weight:700}#f-area .zero{color:#767676}
+.main{padding:48px 0 40px}.tl{display:flex;gap:12px;align-items:stretch}#q{flex:1;min-width:0;border:1px solid #c2c8d2;padding:11px 14px;font-size:16px;border-radius:0}#sort{border:1px solid #c2c8d2;background:#fff;padding:0 10px;border-radius:0}.cnt{font-size:13px;color:#5e5a57;margin:12px 0 6px}
+.it{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:0 28px;padding:26px 0 24px;border-bottom:1px solid #ccc}
+.it h3{font-size:20px;line-height:1.6;font-weight:700;letter-spacing:.04em}.it h3 span{display:inline-block;margin-right:.4em}.it .f{margin-top:4px;max-width:36em}.it dl{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:13px;margin-top:10px;color:#5e5a57}.it dl div{display:flex;gap:7px}.it dt::after{content:"："}.it dt{margin-right:-7px}
+.it .r{text-align:right;display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between}.it .pv{font-size:21px;font-weight:700}.it.on h3{color:#b71c03}
+.cmp{background:#252525;color:#fff;border:0;padding:9px 12px;font-size:13px;white-space:nowrap}.cmp[aria-pressed=true]{background:#b71c03}
+.lock .it{padding:20px 0}footer{grid-column:1/-1;font-size:12px;color:#5e5a57;padding:22px 0 60px}
+@media(max-width:1000px){.w{grid-template-columns:minmax(0,1fr)}.side{position:static}.tray{max-width:430px}.main{padding-top:10px}}
+@media(max-width:640px){.w{padding:0 16px}.note{text-align:left;padding:9px 16px}.note span{display:block;margin:0}.side{padding:28px 0 18px}h1{font-size:26px}.tray{height:300px}#f-cat .chip[data-v="飯碗"]{left:14px;width:104px;height:104px}#f-cat .chip[data-v="湯のみ・カップ"]{right:12px;width:100px;height:100px}#f-cat .chip[data-v="鉢"]{left:32px}#f-cat .chip[data-v="皿"]{right:60px;width:124px;height:124px}#f-cat .chip[data-v="箸置き"]{left:14px}#f-cat .chip[data-v=""]{left:50%;margin-left:-34px;width:60px;bottom:78px}.tray::after{left:124px;right:14px}
+.it{grid-template-columns:1fr;padding:22px 0}.it .r{flex-direction:row;align-items:center;margin-top:12px}.it h3{font-size:18px}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報はある日。うつわ家様のネットショップ（BASE）の掲載内容から転記・要約（2026年12月24日時点）。</span></div><div class="w"><div class="side"><h1>お膳から選ぶ<br>ある日。のうつわ</h1><p>お膳の上のうつわを押すと、その種類だけになります。</p><div class="tray" id="f-cat"></div><h2>産地</h2><div id="f-area"></div></div>
+<main class="main"><div class="tl"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="作り手、柄、素材など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">おすすめ順</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select></div><p class="cnt"><span id="hit"></span>点を表示（全24点のうち見本は8点）</p><div id="list"></div><div class="lock"><div class="dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main>
+<footer>寸法や容量は店の表記をそろえて転記しています。記載が確認できなかった項目は、空欄または「—」です。手作りのため個体差があります。</footer></div>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=24,CATLABEL="種類";
+const OPEN=[{"name": "小石原焼 ご飯碗（中）トビカンナ", "price": 2310, "category": "飯碗", "feature": "東峰村の圭秀窯の作。トビカンナの模様に、白と飴の釉薬を掛けています。", "attrs": {"産地": "小石原焼", "作り手": "圭秀窯", "素材": "陶器", "寸法": "径12×高さ5.5cm", "容量": "", "電子レンジ": ""}}, {"name": "伊万里焼 二又小鉢 だるま", "price": 2090, "category": "鉢", "feature": "だるまの表情を一つずつ手描きした、二つに仕切られた小鉢です。", "attrs": {"産地": "伊万里焼", "作り手": "", "素材": "磁器", "寸法": "幅10.3×奥行5.9cm", "容量": "", "電子レンジ": ""}}, {"name": "日比野正明 リム平皿（大） 安南渕黄花つなぎ", "price": 4180, "category": "皿", "feature": "黄色い小花を絵付けした平皿。パスタやカレー、ワンプレートに向く大きさです。", "attrs": {"産地": "美濃焼", "作り手": "日比野正明", "素材": "陶器", "寸法": "径25×高さ2.5cm", "容量": "", "電子レンジ": ""}}, {"name": "波佐見焼 ソリカップ フルーツ", "price": 1650, "category": "湯のみ・カップ", "feature": "果物の柄のフリーカップです。", "attrs": {"産地": "波佐見焼", "作り手": "", "素材": "磁器", "寸法": "径7.8×高さ6.8cm", "容量": "約150cc", "電子レンジ": ""}}, {"name": "波佐見焼 箸置き a.シンクロ b.クロール c.飛び込み", "price": 990, "category": "箸置き", "feature": "水泳の姿をかたどった箸置き。シンクロ、クロール、飛び込みの3種類です。", "attrs": {"産地": "波佐見焼", "作り手": "京千", "素材": "磁器", "寸法": "シンクロ 幅3×奥行2.7×高さ4cm ほか", "容量": "", "電子レンジ": ""}}, {"name": "波佐見焼 飯碗 ミモザ", "price": 1980, "category": "飯碗", "feature": "ミモザの絵柄の飯碗です。", "attrs": {"産地": "波佐見焼", "作り手": "勲山窯", "素材": "磁器", "寸法": "径12×高さ7cm", "容量": "", "電子レンジ": ""}}, {"name": "兵山窯 盛り鉢 しのぎ", "price": 2970, "category": "鉢", "feature": "しのぎ模様の深鉢。サラダなどの盛り鉢に使えます。", "attrs": {"産地": "美濃焼", "作り手": "兵山窯", "素材": "陶器", "寸法": "径20×高さ6cm", "容量": "", "電子レンジ": ""}}, {"name": "小林哲也 マグカップ 白磁十草", "price": 2750, "category": "湯のみ・カップ", "feature": "伝統の十草模様を現代風に仕上げたマグカップです。", "attrs": {"産地": "笠間焼", "作り手": "小林哲也", "素材": "磁器", "寸法": "径9×高さ7cm", "容量": "260ml", "電子レンジ": ""}}];
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price};
+const FACETS=[{key:'cat',get:p=>p.category,vals:['飯碗','鉢','皿','湯のみ・カップ','箸置き']},{key:'area',get:p=>p.attrs['産地']}];
+const draw=a=>a.map(p=>`<article class="it${st.sel.includes(p.i)?' on':''}"><div><h3>${p.name.split(' ').map(x=>`<span>${x}</span>`).join('')}</h3><p class="f">${p.feature}</p><dl>${Object.entries(p.attrs).filter(([k,v])=>v).map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></div><div class="r"><p class="pv">${yen(p.price)}</p>${cmpBtn(p)}</div></article>`).join('');
+document.querySelector('#dm').innerHTML='<article class="it"><div><h3>商品名が入ります</h3><p class="f">商品の説明が入ります。商品の説明が入ります。</p><dl><div>産地　作り手　素材　寸法</div></dl></div><div class="r"><p>0,000円</p></div></article>'.repeat(3);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',yen(p.price),'0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+</script></body></html>

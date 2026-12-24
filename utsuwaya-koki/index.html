@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】うつわや古季 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Libre+Bodoni:wght@700&family=Shippori+Mincho+B1:wght@700&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+p{text-wrap:pretty}
+:root{--bg:#fff;--ink:#000;--sub:#4a4d5c;--line:#ccc;--ac:#1b255a;--wm:#1b255a;--barbg:#383d3d;--barink:#fff}
+body{background:#fff;color:#000;font:400 15px/1.8 "Libre Caslon Text","Noto Serif JP",serif;letter-spacing:.8px}
+.note{padding:9px 24px;font-size:12px;text-align:center;color:#1b255a}.note span{margin-left:1em}
+.w{display:grid;grid-template-columns:minmax(0,1fr) 42%;min-height:100vh}
+.L{padding:46px 44px 40px max(30px,calc((100vw - 1280px)/2))}
+h1,.R h2,.dh h2{font-family:"Libre Bodoni","Shippori Mincho B1",serif;font-weight:700;letter-spacing:.1em}h1{font-size:29px;line-height:1.6;color:#1b255a}h1 span{display:inline-block}.ld{margin:8px 0 22px;font-size:14px;max-width:38em}
+.sf{display:flex;border:1px solid #383d3d}#q{flex:1;min-width:0;border:0;padding:11px 14px;font-size:16px;background:#fff;border-radius:0}#sort{border:0;border-left:1px solid #383d3d;background:#fff;padding:0 10px;font-size:14px;border-radius:0}
+.fr{display:flex;gap:16px;align-items:baseline;margin-top:8px;font-size:14px}.fr>span{flex:0 0 2.4em;color:#4a4d5c}.fr>div{display:flex;flex-wrap:wrap;gap:0 16px}.chip{border:0;background:none;padding:5px 0}.chip b{font-weight:400;font-size:12px;margin-left:4px}.chip[aria-pressed=true]{color:#1b255a;font-weight:700;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}.chip.zero{color:#767676}
+.cnt{font-size:13px;color:#4a4d5c;margin:16px 0 8px}
+.i{display:grid;grid-template-columns:minmax(0,1fr) 112px 104px;gap:0 14px;align-items:center;border-top:1px solid #ccc}#list .i:last-child{border-bottom:1px solid #ccc}
+.o{grid-column:1/3;display:grid;grid-template-columns:subgrid;align-items:center;text-align:left;background:none;border:0;padding:13px 0 13px 12px;letter-spacing:inherit;border-left:5px solid transparent}
+.o .n{line-height:1.6;font-size:15px}.o .n small{display:block;font-size:12px;color:#4a4d5c}.o .y{text-align:right;font-size:17px;white-space:nowrap;letter-spacing:.02em}.o .y small{display:block;font-size:11px;color:#4a4d5c;line-height:1.5}
+.i.cur .o{border-color:#1b255a}.i.cur .n{color:#1b255a;font-weight:700}.o:hover .n{text-decoration:underline;text-underline-offset:4px}
+.cmp{background:none;border:1px solid #383d3d;padding:7px 4px;font-size:12px;letter-spacing:.02em}.cmp[aria-pressed=true]{background:#383d3d;color:#fff}
+.R{background:#1b255a;color:#fff}.R>div{position:sticky;top:0;padding:54px max(44px,calc((100vw - 1280px)/2)) 40px 52px}.R h2{font-size:28px;line-height:1.65}.R h2 span{display:inline-block;margin-right:.35em}.R .f{margin:14px 0 26px;max-width:32em}
+.one{font-size:60px;line-height:1.15;letter-spacing:0;white-space:nowrap}.one small{font-size:17px;margin-left:5px}.one+p{font-size:14px;margin-bottom:26px}.R .k{font-size:14px}
+.R dl{display:grid;grid-template-columns:6em 1fr;font-size:14px}.R dt,.R dd{padding:8px 0;border-top:1px solid #59618a}.R dt{color:#d5d8e6}
+.wm div{color:#8b93bd;opacity:.22}.lock .i{padding:14px 0 14px 17px}footer{font-size:12px;color:#4a4d5c;margin-top:24px}
+dialog{font-family:"Libre Caslon Text","Noto Serif JP",serif}
+@media(max-width:960px){.w{grid-template-columns:minmax(0,1fr)}.R{order:0}.L{padding:30px 16px}.R>div{position:static;padding:26px 20px 30px}.w>.R{display:none}.L .R{margin:0 0 16px;grid-column:1/-1}}
+@media(max-width:640px){.note{text-align:left;padding:9px 16px}.note span{display:block;margin:0}h1{font-size:24px}.i{grid-template-columns:minmax(0,1fr) 96px;gap:0 10px}.o{grid-column:1/-1;padding:13px 0 4px 10px}.o .n{font-size:15px}.i .cmp{grid-column:2;margin-bottom:13px}.R h2{font-size:22px}.one{font-size:46px}#q{padding:11px 10px}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報はうつわや古季様のネットショップ（BASE）の掲載内容から転記・要約（2026年12月24日時点）。</span></div><div class="w"><div class="L"><h1><span>骨董の器を、</span><span>一客の値段から</span></h1><p class="ld">客数の違う揃いも、1客あたりに直すと比べやすくなります。品名を押すと、寸法と状態を確かめられます。</p>
+<div class="sf"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="古伊万里、輪島塗など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">おすすめ順</option><option value="o1">1客の安い順</option><option value="o2">1客の高い順</option><option value="lo">揃いの安い順</option></select></div>
+<div class="fr"><span>時代</span><div id="f-era"></div></div><div class="fr"><span>種類</span><div id="f-cat"></div></div><p class="cnt"><span id="hit"></span>点を表示（全24点のうち見本は8点）</p>
+<main><div id="list"></div><div class="lock"><div class="dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main>
+<footer>1客あたりの値段は「揃いの価格÷客数」の計算値です。「1客から可」は、店がばら売りできると案内している品です。時代や客数の記載が確認できなかった項目は「—」にしています。</footer></div><aside class="R" aria-live="polite"><div id="dt"></div></aside></div>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=24,CATLABEL="種類";
+const OPEN=[{"name": "古伊万里 染錦唐華松竹梅文蓋茶碗", "price": 31680, "category": "碗", "feature": "赤地に金彩の唐草。窓絵に松竹梅と鳥を描いた、ふたつきの茶碗です。", "attrs": {"産地・作者": "古伊万里", "時代": "明治時代", "客数": "6客", "寸法": "径12×高さ9cm", "状態": "良好", "ばら売り": "1客から可", "箱": ""}}, {"name": "古伊万里 染付牡丹唐草文六寸皿", "price": 74800, "category": "皿", "feature": "牡丹唐草の染付の六寸皿です。", "attrs": {"産地・作者": "古伊万里", "時代": "江戸後期", "客数": "10客", "寸法": "径18.8×高さ3cm", "状態": "良好", "ばら売り": "1客から可", "箱": ""}}, {"name": "輪島塗 溜塗 見返し雲錦高蒔絵 吸物椀", "price": 38500, "category": "漆器", "feature": "ふたの裏に、桜と紅葉の雲錦文様を高蒔絵で描いた椀です。", "attrs": {"産地・作者": "輪島塗", "時代": "", "客数": "5客", "寸法": "径10.8×高さ10.8cm", "状態": "良好", "ばら売り": "", "箱": "共箱"}}, {"name": "古伊万里 染錦唐華三友文なます皿", "price": 40480, "category": "皿", "feature": "染錦の唐華と三友文を描いた、深さのあるなます皿です。", "attrs": {"産地・作者": "古伊万里", "時代": "明治時代", "客数": "8客", "寸法": "径16×高さ5cm", "状態": "良好", "ばら売り": "1客から可", "箱": ""}}, {"name": "九谷焼 青粒手桐葉菊花文猪口", "price": 16500, "category": "猪口・カップ", "feature": "青粒と金彩の地に、桐の葉と菊を描いた猪口です。", "attrs": {"産地・作者": "九谷焼", "時代": "昭和初期", "客数": "10客", "寸法": "径4.5×高さ4.1cm", "状態": "良好", "ばら売り": "1客から可", "箱": ""}}, {"name": "古伊万里 染付蛸唐草牡丹文長皿", "price": 99000, "category": "皿", "feature": "蛸唐草と牡丹を組み合わせた長角皿。焼き魚や前菜に使いやすい大きさです。", "attrs": {"産地・作者": "古伊万里", "時代": "江戸後期", "客数": "10客", "寸法": "11.3×20.5×高さ3.8cm", "状態": "良好", "ばら売り": "1客から可", "箱": ""}}, {"name": "古伊万里 染付楼閣山水文七寸皿", "price": 15400, "category": "皿", "feature": "楼閣山水を描いた染付の七寸皿です。", "attrs": {"産地・作者": "古伊万里", "時代": "明治時代", "客数": "5客", "寸法": "径21.8×高さ3.4cm", "状態": "良好", "ばら売り": "1客から可", "箱": ""}}, {"name": "ニューホール シノワズリ カップ＆ソーサー", "price": 27500, "category": "猪口・カップ", "feature": "シノワズリのカップとソーサーの組です。", "attrs": {"産地・作者": "ニューホール", "時代": "1810年頃", "客数": "", "寸法": "カップ 口径7×高さ6.3cm／ソーサー 径13.3×高さ3.1cm", "状態": "ソーサーに鳥足あり", "ばら売り": "", "箱": ""}}];
+
+const cnt=p=>parseInt(p.attrs['客数'])||0,one=p=>cnt(p)?p.price/cnt(p):p.price;
+const SORTS={lo:(a,b)=>a.price-b.price,o1:(a,b)=>one(a)-one(b),o2:(a,b)=>one(b)-one(a)};
+const NOERA='時代の記載なし',FACETS=[{key:'era',get:p=>p.attrs['時代']||NOERA,vals:['1810年頃','江戸後期','明治時代','昭和初期',NOERA]},{key:'cat',get:p=>p.category}];
+let cur=0;const narrow=()=>innerWidth<=960;
+const det=p=>`<h2>${p.name.split(' ').map(x=>`<span>${x}</span>`).join('')}</h2><p class="f">${p.feature}</p>${cnt(p)?`<p class="k">1客あたり</p><p class="one">${Math.round(one(p)).toLocaleString('ja-JP')}<small>円</small></p><p>${yen(p.price)}（${cnt(p)}客）</p>`:`<p class="k">価格</p><p class="one">${p.price.toLocaleString('ja-JP')}<small>円</small></p><p>客数の記載なし</p>`}<dl>${Object.entries(p.attrs).filter(([k])=>k!=='客数').map(([k,v])=>`<dt>${k}</dt><dd>${v||'—'}</dd>`).join('')}</dl>`;
+const draw=a=>{if(!a.some(p=>p.i===cur))cur=a[0].i;return a.map(p=>`<article class="i${p.i===cur?' cur':''}"><button type="button" class="o" data-o="${p.i}" aria-expanded="${p.i===cur}"><span class="n">${p.name}<small>${p.attrs['時代']||'時代の記載なし'}　${p.attrs['客数']||'客数の記載なし'}</small></span><span class="y">${Math.round(one(p)).toLocaleString('ja-JP')}円<small>${cnt(p)?'1客あたり':'価格'}</small></span></button>${cmpBtn(p)}${narrow()&&p.i===cur?`<div class="R"><div>${det(p)}</div></div>`:''}</article>`).join('')};
+window.after=a=>{document.querySelector('#dt').innerHTML=a.length&&!narrow()?det(OPEN[cur]):''};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(!b)return;cur=+b.dataset.o;update();const n=document.querySelector(`[data-o="${cur}"]`);n.focus({preventScroll:true});if(narrow())n.scrollIntoView({block:'start'})});
+document.querySelector('#dm').innerHTML='<div class="i"><span>商品名が入ります　商品名が入ります</span><span>00,000円</span><span>比較</span></div>'.repeat(5);
+let _n=narrow();addEventListener('resize',()=>{if(narrow()!==_n){_n=narrow();update()}});
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',yen(p.price),'0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+</script></body></html>

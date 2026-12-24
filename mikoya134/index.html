@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】珈琲豆専門店 mikoya134 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+p{text-wrap:pretty}:root{--bg:#fff;--ink:#2f2424;--sub:#5f5252;--line:#dacc91;--ac:#714a12;--wm:#2f2424;--barbg:#714a12;--barink:#fff}
+body{background:#fff;color:var(--ink);font:400 15px/1.75 Roboto,"Noto Sans JP",メイリオ,sans-serif}
+.note{padding:8px 28px;font-size:13px;background:#714a12;color:#fff}.note span{margin-left:1em}
+.sc{background:#fbac29;padding:40px max(28px,calc(50vw - 580px)) 40px;display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px 56px}
+h1{font:800 46px/1.25 "M PLUS Rounded 1c",sans-serif;color:#2f2424}.sc p{margin-top:16px;font-size:15px}
+#f-sc{display:flex;flex-direction:column;align-items:flex-start}#f-sc .chip{border:0;background:none;padding:3px 14px;font:800 31px/1.4 "M PLUS Rounded 1c",sans-serif;color:#2f2424;text-align:left;border-radius:6px;display:flex;align-items:baseline;gap:14px}#f-sc .chip b{font:500 16px/1 "M PLUS Rounded 1c",sans-serif}
+#f-sc .chip:hover{background:#ffc766}#f-sc .chip[aria-pressed=true]{background:#714a12;color:#fff}#f-sc .chip.zero{opacity:.55}
+.w{max-width:1160px;margin:0 auto;padding:0 0 60px}.ctl{display:flex;flex-wrap:wrap;gap:12px 22px;padding:26px 0 8px;align-items:center}
+#f-ta{display:flex;flex-wrap:wrap;gap:2px}#f-ta .chip{background:none;border:0;border-bottom:3px solid transparent;padding:6px 9px}#f-ta .chip b{font-weight:400;margin-left:5px;color:var(--sub)}#f-ta .chip[aria-pressed=true]{border-color:#ff4d5a;font-weight:700}#f-ta .zero{opacity:.55}
+.un{display:flex;margin:0;border:2px solid #714a12;border-radius:6px;overflow:hidden}.un button{border:0;background:#fff;padding:8px 16px;color:#714a12;font-weight:700}.un button[aria-pressed=true]{background:#714a12;color:#fff}
+#q{flex:1 1 220px;min-width:0;border:2px solid #714a12;border-radius:6px;padding:9px 12px;font-size:16px}#sort{border:2px solid #714a12;border-radius:6px;background:#fff;padding:10px 8px}
+.cnt{font-size:14px;color:var(--sub);padding-bottom:16px}
+#list,.dummy{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 26px}.none{grid-column:1/-1}
+.b{display:grid;grid-template-rows:subgrid;grid-row:span 5;gap:0;border-top:8px solid #714a12;padding-top:14px}.b .c{font:800 27px/1.2 "M PLUS Rounded 1c",sans-serif;color:#714a12}.b h2{font-size:16px;line-height:1.5;font-weight:700;margin:4px 0 8px}.b .f{font-size:14px;line-height:1.7}.b .s{font-size:13px;color:var(--sub);margin:8px 0 12px;line-height:1.6}
+.b .e{display:flex;align-items:center;justify-content:space-between;gap:6px}.b .e strong{font:800 25px/1 "M PLUS Rounded 1c",sans-serif;color:#d3202f;white-space:nowrap}.b .cmp{border:0;background:#dacc91;color:#2f2424;padding:9px 10px;font-size:13px;border-radius:6px;white-space:nowrap}.b .cmp[aria-pressed=true]{background:#2f2424;color:#fff}
+.lock{margin-top:40px}.ft{font-size:13px;color:var(--sub);padding-top:26px}
+@media(max-width:1200px){.w{padding:0 28px 60px}}@media(max-width:1000px){#list,.dummy{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.note{padding:8px 16px}.note span{margin:0;display:block}.sc{grid-template-columns:1fr;padding:26px 16px}h1{font-size:34px}h1 br{display:none}.sc p{margin-top:8px}#f-sc{margin-left:-10px}#f-sc .chip{font-size:22px;padding:5px 10px;gap:10px}.w{padding:0 16px 40px}.ctl{gap:12px}#q{flex-basis:100%}#list,.dummy{gap:30px 16px}.b .c{font-size:22px}.b h2{font-size:15px}.b .e{display:block}.b .e strong{display:block;margin-bottom:10px;font-size:23px}.b .cmp{width:100%;padding:11px 4px}}</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報は珈琲豆専門店 mikoya134様の公式サイトとオンラインショップの掲載内容から転記・要約（2026年12月24日時点）。</span></div>
+<section class="sc"><div><h1>その一杯、<br>いつ飲む？</h1><p>mikoya134が豆ごとに付けている「おすすめの場面」から選べます。</p></div><div id="f-sc" role="group" aria-label="おすすめの場面"></div></section>
+<main class="w"><div class="ctl"><div class="un" role="group" aria-label="価格を見る量"><button type="button" data-u="100g" aria-pressed="true">100g</button><button type="button" data-u="50g" aria-pressed="false">50g</button></div><div id="f-ta" role="group" aria-label="味わい"></div><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="カカオ、エチオピア、後味など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">おすすめ順</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select></div><p class="cnt"><span id="hit"></span>点を表示（全24点のうち見本は8点）</p>
+<div id="list"></div><div class="lock"><div class="dummy" aria-hidden="true"><div class="b"><div class="c">産地の名</div><h2>珈琲豆の名前</h2><p class="f">豆の説明がここに入ります。香りや味わいの話です。</p><p class="s">おすすめの場面</p><div class="e"><strong>0,000円</strong></div></div><div class="b"><div class="c">産地の名</div><h2>珈琲豆の名前</h2><p class="f">豆の説明がここに入ります。香りや味わいの話です。</p><p class="s">おすすめの場面</p><div class="e"><strong>0,000円</strong></div></div><div class="b"><div class="c">産地の名</div><h2>珈琲豆の名前</h2><p class="f">豆の説明がここに入ります。香りや味わいの話です。</p><p class="s">おすすめの場面</p><div class="e"><strong>0,000円</strong></div></div><div class="b"><div class="c">産地の名</div><h2>珈琲豆の名前</h2><p class="f">豆の説明がここに入ります。香りや味わいの話です。</p><p class="s">おすすめの場面</p><div class="e"><strong>0,000円</strong></div></div></div><div class="lockmsg"></div></div>
+<p class="ft">価格は税込です。豆のままか粉かは、どちらも同じ値段です。味わいと場面は店の表記で、記載のない豆には付けていません。</p></main>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=24,CATLABEL="種類";
+const OPEN=[{"name": "スカイヒル コブロカWS", "price": 1100, "category": "珈琲豆", "feature": "深煎りでも果実感があり、ビターチョコのような甘み。", "attrs": {"産地": "ルワンダ", "50g": "560円", "おすすめの場面": "朝の目覚まし", "味わい": "酸味がない"}}, {"name": "ゴールデン パレンシア リオ コロラド農園", "price": 1100, "category": "珈琲豆", "feature": "不思議な香りと優しい飲み口。甘みが後味に残ります。", "attrs": {"産地": "グアテマラ", "50g": "560円", "おすすめの場面": "朝の目覚まし、空を見上げながら", "味わい": "酸味がない、優しい口当たり"}}, {"name": "ケニアWA", "price": 1080, "category": "珈琲豆", "feature": "しっかりしたコクに、ふくよかな甘みもある豆です。", "attrs": {"産地": "ケニア", "50g": "550円", "おすすめの場面": "空を見上げながら", "味わい": "酸味がない"}}, {"name": "カウェリエステート ナチュラル", "price": 1020, "category": "珈琲豆", "feature": "ねっとりした質感で、ビターチョコやカラメルのような甘み。", "attrs": {"産地": "ウガンダ", "50g": "520円", "おすすめの場面": "香りに癒やされたい時", "味わい": "酸味がない"}}, {"name": "フローラルブルボン", "price": 1100, "category": "珈琲豆", "feature": "甘みとカカオの風味。アーモンドのような甘さと爽やかな後味。", "attrs": {"産地": "ブラジル", "50g": "560円", "おすすめの場面": "音楽を聴きながら", "味わい": "酸味がない、優しい口当たり"}}, {"name": "カウカ", "price": 1100, "category": "珈琲豆", "feature": "明るいキレがありつつ、カカオのような甘さを感じます。", "attrs": {"産地": "コロンビア", "50g": "560円", "おすすめの場面": "おやすみの一杯", "味わい": "酸味がない、優しい口当たり"}}, {"name": "グリーンダラット", "price": 1100, "category": "珈琲豆", "feature": "まろやかで飲みやすく、甘みを含んだ万人向けの味。", "attrs": {"産地": "ベトナム", "50g": "560円", "おすすめの場面": "おやすみの一杯", "味わい": "酸味がない、優しい口当たり"}}, {"name": "ミチュ", "price": 1200, "category": "珈琲豆", "feature": "洋酒のような香りと華やかさ。後味はすっと澄んでいます。", "attrs": {"産地": "エチオピア", "50g": "650円", "おすすめの場面": "おやすみの一杯、香りに癒やされたい時", "味わい": "優しい口当たり"}}];
+const FACETS=[{key:'sc',vals:['朝の目覚まし','空を見上げながら','音楽を聴きながら','香りに癒やされたい時','おやすみの一杯'],get:p=>p.attrs['おすすめの場面'].split('、')},{key:'ta',vals:['酸味がない','優しい口当たり'],get:p=>p.attrs['味わい'].split('、')}];
+let U='100g';const pu=p=>U==='50g'?parseInt(p.attrs['50g']):p.price;
+const SORTS={lo:(a,b)=>pu(a)-pu(b),hi:(a,b)=>pu(b)-pu(a)};
+const draw=a=>a.map(p=>`<article class="b"><div class="c">${p.attrs['産地']}</div><h2>${p.name}</h2><p class="f">${p.feature}</p><p class="s">${p.attrs['おすすめの場面'].split('、').join('<br>')}</p><div class="e"><strong>${yen(pu(p))}</strong>${cmpBtn(p)}</div></article>`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-u]');if(!b)return;U=b.dataset.u;$$('[data-u]').forEach(x=>x.setAttribute('aria-pressed',x===b));update()});
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',yen(p.price),'0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+</script></body></html>

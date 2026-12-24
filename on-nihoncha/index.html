@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】蘊-on-日本茶専門店 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+p{text-wrap:pretty}
+:root{--bg:#fff;--ink:#1a0800;--sub:#6a5249;--line:#dbdbdb;--ac:#6a5249;--wm:#6a5249;--barbg:#6a5249;--barink:#fff}
+body{background:#fff;color:#1a0800;font:400 16px/1.8 "Crimson Text","Yu Mincho Regular","Yu Mincho","游明朝体","Hiragino Mincho Pro","Noto Serif CJK JP",serif}
+.note{padding:9px 24px;font-size:13px;text-align:right;color:#6a5249}.note span{margin-left:1em}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+header{display:flex;flex-direction:row-reverse;gap:56px;align-items:flex-start;padding:30px 0 34px}
+h1{writing-mode:vertical-rl;font-weight:400;font-size:36px;line-height:1.7;letter-spacing:.2em;height:330px;flex:none}
+.hd{flex:1;align-self:flex-end;min-width:0}.hd>p{max-width:34em;font-size:16px;margin-bottom:20px}
+#f-aroma{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:0;border-bottom:1px solid #6a5249}
+#f-aroma .chip{writing-mode:vertical-rl;border:0;background:none;padding:14px 13px 12px;height:168px;text-align:left;font-size:18px;letter-spacing:.12em;display:flex;align-items:center;color:#1a0800}#f-aroma .chip b{writing-mode:horizontal-tb;font-weight:400;font-size:14px;letter-spacing:0;margin-top:auto}
+#f-aroma .chip[aria-pressed=true]{background:#efb39c}#f-aroma .zero{color:#767676}
+.tl{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;padding:14px 0 0}#f-cat{display:flex;flex-wrap:wrap;gap:0 18px;flex:1 1 100%}#f-cat .chip{border:0;background:none;padding:5px 0;border-bottom:2px solid transparent}#f-cat .chip b{font-weight:400;font-size:13px;margin-left:4px}#f-cat .chip[aria-pressed=true]{border-color:#efb39c}#f-cat .zero{color:#767676}
+#q{border:0;border-bottom:1px solid #6a5249;padding:8px 2px;width:260px;font-size:16px;background:#fff;border-radius:0}#sort{border:0;border-bottom:1px solid #6a5249;background:#fff;padding:9px 2px;border-radius:0}.cnt{font-size:14px;color:#6a5249}
+.sv{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));direction:rtl;border-top:1px solid #dbdbdb}
+.t{direction:ltr;border-left:1px solid #dbdbdb;border-bottom:1px solid #dbdbdb;display:flex;flex-direction:column;min-width:0}.sv .t:nth-child(8n+1),.lock .t:first-child{border-right:1px solid #dbdbdb}
+.v{writing-mode:vertical-rl;height:470px;padding:22px 0 14px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;width:100%;flex-wrap:nowrap}
+.v h2{font-weight:400;font-size:33px;line-height:1.3;letter-spacing:.16em;margin:0 16px 0 0}.v .y{font-size:13px;line-height:1.4;color:#6a5249;letter-spacing:.12em;margin-right:2px}.v .f{font-size:14px;line-height:1.75;letter-spacing:.06em;height:100%;padding-top:76px;margin-right:8px}
+.a{background:#efb39c;padding:8px 6px;text-align:center;font-size:15px;line-height:1.4;min-height:58px;display:flex;flex-direction:column;justify-content:center;word-break:keep-all}.a small{font-size:12px}
+.m{padding:10px 8px 12px;text-align:center;font-size:13px;line-height:1.6;display:flex;flex-direction:column;flex:1}.m .pv{font-size:20px;line-height:1.5}.m .o{color:#6a5249}.m p{text-wrap:balance}
+.cmp{border:0;background:none;color:#6a5249;border-bottom:1px solid #6a5249;padding:7px 0 2px;margin:auto auto 0;font-size:14px}.cmp[aria-pressed=true]{background:#6a5249;color:#fff;padding:7px 6px 2px}
+.lock .v{height:300px}footer{font-size:13px;color:#6a5249;padding:22px 0 60px}
+@media(max-width:1080px){.sv{grid-template-columns:repeat(4,minmax(0,1fr))}.sv .t:nth-child(4n+1){border-right:1px solid #dbdbdb}}
+@media(max-width:640px){.w{padding:0 14px}.note{text-align:left;padding:9px 14px}.note span{display:block;margin:0}header{gap:14px;padding:18px 0 20px}h1{font-size:25px;height:300px;line-height:1.6}.hd>p{font-size:14px;line-height:1.75;margin-bottom:10px}#f-aroma .chip{padding:10px 5px 8px;font-size:15px;height:132px;letter-spacing:.04em;flex:1;justify-content:flex-start}#f-aroma .chip b{font-size:13px}
+#q{flex:1 1 100%;width:auto;min-width:0}.sv{grid-template-columns:repeat(2,minmax(0,1fr))}.sv .t:nth-child(2n+1){border-right:1px solid #dbdbdb}.v{height:400px}.v h2{font-size:32px;margin-right:22px}.v .f{padding-top:60px}.v .y{margin-right:4px}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報は蘊-on-日本茶専門店様の公式通販の掲載内容から転記・要約（2026年12月24日時点）。</span></div><div class="w"><header><h1>香りのたとえで<br>お茶を選ぶ</h1><div class="hd"><p>蘊のお茶を、店が書いている香りのたとえで分けました。気になる香りを押すと、そのお茶だけになります。</p><div id="f-aroma"></div>
+<div class="tl"><div id="f-cat"></div><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="品種、産地、水出しなど" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">おすすめ順</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option><option value="g">10gあたりの安い順</option></select><p class="cnt"><span id="hit"></span>点を表示（全24点のうち見本は8点）</p></div></div></header>
+<main><div id="list"></div><div class="lock"><div class="sv dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main>
+<footer>10gあたりの値段は「価格÷内容量」の計算値です。品種の記載が確認できなかった商品は「—」にしています。</footer></div>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=24,CATLABEL="種類";
+const OPEN=[{"name": "彼此の縁", "price": 1500, "category": "煎茶", "feature": "さえみどり、つゆひかり、やぶきたのブレンド。旨みと渋みのつり合いがとれた、店を代表するお茶です。", "attrs": {"読み": "かれこれのゆかり", "香りのたとえ": "マスカット", "産地": "八女市星野村を中心に", "品種": "さえみどり・つゆひかり・やぶきた", "内容量": "50g"}}, {"name": "千代の茜", "price": 800, "category": "紅茶", "feature": "春摘みの和紅茶。雪も積もる高所で育てたお茶です。", "attrs": {"読み": "ちよのあかね", "香りのたとえ": "蜜", "産地": "八女市矢部村", "品種": "やぶきた", "内容量": "15g"}}, {"name": "春陽の香", "price": 1700, "category": "煎茶", "feature": "蒸し時間を最低限にして、大きく揉んだ煎茶。しっかりした苦味と甘みがあります。", "attrs": {"読み": "しゅんようのかおり", "香りのたとえ": "桜の葉", "産地": "静岡・本山", "品種": "香駿", "内容量": "50g"}}, {"name": "居間の灯", "price": 1300, "category": "かぶせ茶", "feature": "10日前後の覆い掛けで育て、強めに焙煎。旨みとコクの強いお茶です。", "attrs": {"読み": "いまのあかり", "香りのたとえ": "枝豆", "産地": "八女市矢部村", "品種": "さえあかり", "内容量": "50g"}}, {"name": "鈴声の杪", "price": 1200, "category": "煎茶", "feature": "旨みを抑えた、爽やかな渋みの煎茶。水出しにも向きます。", "attrs": {"読み": "れいせいのすえ", "香りのたとえ": "花とぶどう", "産地": "八女市上陽町", "品種": "そうふう", "内容量": "50g"}}, {"name": "棒ほうじ茶", "price": 600, "category": "ほうじ茶", "feature": "一番茶の茎を二段階で焙煎。すっきりと甘い味わいです。", "attrs": {"読み": "ぼうほうじちゃ", "香りのたとえ": "香ばしさ", "産地": "八女", "品種": "", "内容量": "50g"}}, {"name": "光耀の季", "price": 1800, "category": "煎茶", "feature": "葉の形を残して仕上げ、ゆっくり開きます。旨みがあり、くせのない爽やかさです。", "attrs": {"読み": "こうようのとき", "香りのたとえ": "マスカット", "産地": "八女市街の平坦部", "品種": "きらり31", "内容量": "50g"}}, {"name": "朝夕の幸", "price": 800, "category": "煎茶", "feature": "覆いをせずに育てた煎茶。力強く、あと味はさっぱりしています。", "attrs": {"読み": "ちょうせきのさち", "香りのたとえ": "香ばしさ", "産地": "八女市星野村", "品種": "やぶきた", "内容量": "50g"}}];
+
+OPEN.forEach(p=>{p.g=Math.round(p.price/parseFloat(p.attrs['内容量'])*10);p.attrs['10gあたり']='約'+p.g+'円'});
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price,g:(a,b)=>a.g-b.g};
+const FACETS=[{key:'aroma',get:p=>p.attrs['香りのたとえ']},{key:'cat',get:p=>p.category}];
+const draw=a=>'<div class="sv">'+a.map(p=>`<article class="t"><div class="v"><h2>${p.name}</h2><p class="y">${p.attrs['読み']}</p><p class="f">${p.feature}</p></div><p class="a"><small>香り</small>${p.attrs['香りのたとえ']}</p><div class="m"><p>${p.category}　${p.attrs['内容量']}</p><p class="pv">${yen(p.price)}</p><p class="o">10gあたり ${p.g}円</p><p>${p.attrs['産地']}</p>${cmpBtn(p)}</div></article>`).join('')+'</div>';
+document.querySelector('#dm').innerHTML='<article class="t"><div class="v"><h2>茶の名前</h2><p class="f">商品の説明が入ります</p></div><p class="a">香り</p><div class="m"><p class="pv">0,000円</p></div></article>'.repeat(innerWidth<641?2:innerWidth<1081?4:8);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',yen(p.price),'0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+</script></body></html>

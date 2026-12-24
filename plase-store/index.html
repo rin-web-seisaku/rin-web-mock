@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】PLASE.STORE 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+p{text-wrap:pretty}
+:root{--bg:#fff;--ink:#252525;--sub:#434343;--line:#434343;--ac:#0b11c0;--wm:#252525;--barbg:#0b11c0;--barink:#fff}
+body{background:#d40f00;color:#fff;font:400 15px/1.7 Outfit,"Zen Kaku Gothic New",sans-serif;letter-spacing:.8px}
+.note{background:#fff;color:#252525;padding:9px 24px;font-size:13px}.note span{margin-left:1em}
+.w{max-width:1200px;margin:0 auto;padding:0 20px}
+header{padding:64px 0 0}h1{font-size:72px;line-height:1.12;font-weight:900;letter-spacing:.02em}h1 span{display:inline-block}header p{margin-top:18px;font-size:16px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin:40px 0 10px;align-items:stretch}
+#f-cat{display:flex;flex:1 1 640px}#f-cat .chip{flex:1;border:0;text-align:left;padding:14px 14px 12px;font-weight:700;color:#252525;background:#fff;display:flex;flex-direction:column;line-height:1.35;white-space:nowrap}
+#f-cat .chip b{font-size:26px;font-weight:700;letter-spacing:0}
+#f-cat .chip[data-v=""]{background:#d40f00;color:#fff;box-shadow:inset 0 0 0 2px #fff}#f-cat .chip[data-v="書く"]{background:#fff036}#f-cat .chip[data-v="持ち歩く"]{background:#0b11c0;color:#fff}#f-cat .chip[data-v="飾る・卓上"]{background:#252525;color:#fff}
+#f-cat .chip[aria-pressed=true]{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:6px}#f-cat .chip.zero b{opacity:.5}
+.sf{display:flex;flex:1 1 380px}#q{flex:1;min-width:0;border:0;background:#fff;color:#252525;padding:0 16px;font-size:16px;min-height:52px;border-radius:0}#q::placeholder{color:#5c5c5c}#sort{border:0;border-left:2px solid #d40f00;background:#fff;color:#252525;padding:0 10px;border-radius:0}
+.row2{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;padding:8px 0 14px;font-size:14px}#f-yen{display:flex;flex-wrap:wrap;gap:0 18px;flex:1}#f-yen .chip{background:none;border:0;padding:6px 0;border-bottom:3px solid transparent}#f-yen .chip b{font-weight:400;margin-left:5px}#f-yen .chip[aria-pressed=true]{border-color:#fff036;color:#fff036;font-weight:700}#f-yen .zero{opacity:.6}
+:focus-visible{outline:3px solid #fff036}
+.bs{display:flex;flex-wrap:wrap;gap:10px}
+.b{flex:var(--p) 1 calc(90px + var(--p)*.13px);min-width:190px;min-height:360px;padding:16px 18px 14px;display:flex;flex-direction:column;container-type:inline-size;background:#fff;color:#252525}
+.b.c1{background:#fff036}.b.c2{background:#0b11c0;color:#fff}.b.c3{background:#252525;color:#fff}
+.b h2{font-size:clamp(18px,10.5cqw,46px);line-height:1.25;font-weight:900;letter-spacing:0;word-break:auto-phrase;line-break:strict;overflow-wrap:break-word}.b h2 small{display:block;font-size:.62em;font-weight:700}
+.b .s{font-size:13px;line-height:1.6;margin-top:10px}.b .f{font-size:14px;line-height:1.7;margin-top:auto;padding-top:16px;max-width:34em}
+.b .p{font-size:clamp(30px,15cqw,64px);font-weight:700;line-height:1.1;letter-spacing:-.01em;margin-top:8px}.b .p small{font-size:15px;margin-left:3px}
+.cmp{align-self:flex-start;background:none;border:0;border-bottom:2px solid currentColor;padding:8px 0 3px;font-weight:700;font-size:14px;margin-top:6px}.cmp[aria-pressed=true]{background:#d40f00;color:#fff;border-color:#d40f00;padding:8px 8px 3px}
+.none{background:#fff;color:#252525;padding:32px 24px}
+.lock{margin-top:10px}.lock .b{min-height:260px}.lockmsg{color:#252525}.lockmsg .lk{background:#fff;padding:7px;width:42px;height:42px}.wm div{color:#8a8a8a;opacity:.2}
+footer{padding:26px 0 60px;font-size:13px}
+dialog{font-family:Outfit,"Zen Kaku Gothic New",sans-serif}.dh{background:#fff036;border:0}
+@media(max-width:640px){.w{padding:0 12px}.note span{display:block;margin:0}header{padding-top:34px}h1{font-size:43px}.ctl{margin-top:26px}#f-cat{flex-wrap:wrap;flex-basis:100%}#f-cat .chip{flex:1 0 30%;padding:10px;font-size:13px}#f-cat .chip b{font-size:22px}.sf{flex:1 1 100%;min-width:0}#f-yen{flex:1 1 100%;gap:0 14px;font-size:13px}#sort{max-width:42%}
+.bs{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:dense;gap:8px}.b{min-width:0;min-height:270px;padding:13px}.b.big{grid-column:span 2;min-height:230px}.b .f{font-size:13px}}
+</style></head><body>
+<div><div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報はPLASE.STORE様のネットショップ（BASE）の掲載内容から転記・要約（2026年12月24日時点）。</span></div></div><div class="w"><header><h1><span>書く、めくる、</span><span>持ち歩く。</span></h1><p>プレイズストアの文具と雑貨。ブロックが大きいほど、値段の高い商品です。</p></header>
+<div class="ctl"><div id="f-cat"></div><div class="sf"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="ノート、ドイツ、A6 など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">おすすめ順</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select></div></div>
+<div class="row2"><div id="f-yen"></div><p><span id="hit"></span>点を表示（全24点のうち見本は8点）</p></div>
+<main><div id="list"></div><div class="lock"><div class="bs dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main>
+<footer>ブランドやサイズの記載が確認できなかった項目は、空欄または「—」にしています。</footer></div>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=24,CATLABEL="種類";
+const OPEN=[{"name": "2027 Endroll Calendar（エンドロールカレンダー）", "price": 2970, "category": "飾る・卓上", "feature": "1か月1枚の片面印刷。飾っておき、終わった日に線を引いて使うカレンダーです。", "attrs": {"ブランド・国": "", "サイズ": "", "枚数・ページ": "12枚（1年分）"}}, {"name": "ニューファイバーチップペン", "price": 220, "category": "書く", "feature": "アメリカから届いた、軽くて発色のよいファイバーチップペンです。", "attrs": {"ブランド・国": "BAZIC（アメリカ）", "サイズ": "ペン先0.4mm", "枚数・ページ": ""}}, {"name": "土日休みのグルっとノート（A6）", "price": 1980, "category": "ノート・紙", "feature": "360度折り返せて角の丸い小さめのノート。ページ数は土日を除いた設定です。", "attrs": {"ブランド・国": "伊藤バインダリー（東京・墨田区）", "サイズ": "A6（148×105mm）", "枚数・ページ": "272ページ"}}, {"name": "NASAのコインケース（蓄光）", "price": 1100, "category": "持ち歩く", "feature": "ロゴの入った蓄光のコインケース。暗くなると光ります。", "attrs": {"ブランド・国": "", "サイズ": "", "枚数・ページ": ""}}, {"name": "マクドナルドのノック式ボールペン2", "price": 440, "category": "書く", "feature": "赤いスケルトンの軸にぐるぐる柄が見えるノック式。インクは黒です。", "attrs": {"ブランド・国": "", "サイズ": "", "枚数・ページ": ""}}, {"name": "パタンと開くフールス紙のノート(A6)", "price": 1210, "category": "ノート・紙", "feature": "ドイツ装で平らに開く5mm方眼。フールス紙を使っています。", "attrs": {"ブランド・国": "", "サイズ": "A6（105×148×14mm）", "枚数・ページ": "192ページ"}}, {"name": "スウェーデンのニューカラー（ボールペン）", "price": 1078, "category": "書く", "feature": "スウェーデンのボールペンの新色。複数本あれば軸の上下を組み替えられます。", "attrs": {"ブランド・国": "スウェーデン", "サイズ": "芯 約1.0mm", "枚数・ページ": ""}}, {"name": "リソグラフウィークリーメモ", "price": 660, "category": "ノート・紙", "feature": "1枚に7日分を書き込める、太い線のメモ。リソグラフ印刷です。", "attrs": {"ブランド・国": "PAPIER LABO.", "サイズ": "91×182mm", "枚数・ページ": "20枚"}}];
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price};
+const YEN=['500円まで','501〜1,500円','1,501円から'];
+const FACETS=[{key:'cat',get:p=>p.category,vals:['書く','ノート・紙','持ち歩く','飾る・卓上']},{key:'yen',vals:YEN,get:p=>YEN[p.price<=500?0:p.price<=1500?1:2]}];
+const CC={'書く':1,'持ち歩く':2,'飾る・卓上':3};
+const draw=a=>'<div class="bs">'+a.map(p=>`<article class="b c${CC[p.category]||0}${p.price>1500?' big':''}" style="--p:${p.price}"><h2>${p.name.replace(/\s*([（(].*[）)])$/,'<small>$1</small>')}</h2><p class="s">${Object.values(p.attrs).filter(Boolean).join('<br>')}</p><p class="f">${p.feature}</p><p class="p pv">${p.price.toLocaleString('ja-JP')}<small>円</small></p>${cmpBtn(p)}</article>`).join('')+'</div>';
+document.querySelector('#dm').innerHTML=[[1500,1],[500,0],[1900,3],[900,2]].map(([v,c])=>`<article class="b c${c}" style="--p:${v}"><h2>商品名が入ります</h2><p class="f">商品の説明が入ります</p><p class="p">0,000円</p></article>`).join('');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',yen(p.price),'0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+</script></body></html>
