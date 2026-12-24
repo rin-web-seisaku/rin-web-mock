@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】川久保酒店 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@500&family=Noto+Sans+JP:wght@400;700&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+.chip{background:none;border:0;padding:0;text-align:left;border-radius:0}.chip b{font-weight:400}input,select{border-radius:0}h1,h2,h3{font-weight:700}p{text-wrap:pretty}h1{text-wrap:balance}
+:root{--bg:#fff;--ink:#01204e;--sub:#555;--line:#ddd;--ac:#01204e;--wm:#01204e;--barbg:#01204e;--barink:#fff}
+body{background:#fff;color:#01204e;font:400 15px/1.8 Lato,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif}
+.note{background:#f1f1f1;font-size:13px;padding:9px 36px}.note span{margin-left:1em;color:#555}
+.w{max-width:1240px;margin:0 auto;padding:0 36px}header{padding:44px 0 24px;text-align:center}h1{font-size:34px;line-height:1.45}header p{margin:8px auto 0;max-width:36em;color:#555}
+.ct{display:flex;flex-wrap:wrap;gap:10px 16px;justify-content:center;align-items:center;padding-bottom:28px}#q,#sort{border:1px solid #01204e;padding:9px 12px;font-size:16px;background:#fff}#q{width:300px;max-width:100%}#f-br,#f-hn{display:flex;gap:0}.chip{padding:9px 14px;border:1px solid #01204e;margin-left:-1px}.chip b{margin-left:5px;color:#555}.chip[aria-pressed=true]{background:#01204e;color:#fff}.chip[aria-pressed=true] b{color:#fff}.chip.zero{color:#767676}.cnt{color:#555}
+.x{position:relative;display:grid;grid-template-columns:1fr 1fr}.x:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:4px;margin-left:-2px;background:#01204e}.x:after{content:"";position:absolute;}
+.qd{padding:26px 46px 34px 0;min-width:0}.qd:nth-child(even){padding:26px 0 34px 46px}.qd:nth-child(-n+2){border-bottom:4px solid #01204e}.qd h2{font-size:27px;line-height:1.3;margin-bottom:6px}.qd h2 span{font-weight:400}.em{color:#555;padding:14px 0}
+.b{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:16px 0;border-top:1px solid #ddd}.b h3{font-size:18px;line-height:1.5}.b .k{font-size:13px;color:#555}.b .d{font-size:14px;grid-column:1/3}.pr{font-size:20px;font-weight:700;text-align:right;line-height:1.4}.pr small{font-size:12px;font-weight:400}.b .z{grid-column:1/3;display:flex;justify-content:space-between;gap:14px;align-items:end}
+.cmp{border:0;border-bottom:1px solid;background:none;padding:5px 0 1px;font-size:13px;white-space:nowrap}.cmp[aria-pressed=true]{background:#01204e;color:#fff;padding:5px 8px}
+.lock{margin-top:30px}footer{color:#555;font-size:13px;padding:22px 0 60px}
+@media(max-width:800px){.w{padding:0 16px}.note{padding:9px 16px}.note span{display:block;margin:0}header{padding:26px 0 16px;text-align:left}h1{font-size:25px}.ct{justify-content:flex-start}#q{width:100%}.chip{padding:9px 9px;font-size:14px}.x{grid-template-columns:1fr}.x:before{display:none}.qd,.qd:nth-child(even){padding:20px 0 24px;border-bottom:4px solid #01204e}.qd h2{font-size:23px}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報は川久保酒店様の公式通販サイトの掲載内容から転記・要約（2026年12月24日時点）。</span></div><div class="w"><header><h1>今夜の日本酒は、華やか？穏やか？</h1><p>川久保酒店さんの味わいタグを、縦と横の軸に置き直しました。気になる窓から選べます。</p></header>
+<div class="ct"><div id="f-br"></div><div id="f-hn"></div><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="山田錦、佐渡、生 など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">標準の並び</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select><p class="cnt"><span id="hit"></span>点を表示（全62点のうち見本は8点）</p></div><main><div id="list"></div><div class="lock"><div class="x dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main>
+<footer>同じ窓の中での上下の順番に、味の強弱の意味はありません。価格は税込。在庫は確認時点で販売中のものです。お酒は20歳になってから。</footer></div>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=62,CATLABEL="種類";
+const OPEN=[{"name": "雅楽代 鳴神 720ml", "price": 1870, "category": "日本酒", "feature": "名前は雷を意味する大和言葉。鋭く、切れ味のよい食中酒を目指した酒。", "attrs": {"蔵元": "天領盃酒造", "産地": "", "味わいタグ": "モダン華やか", "アルコール分": "", "精米歩合": ""}}, {"name": "森酒造 飛鸞 Happy New Born 720ml", "price": 2200, "category": "日本酒", "feature": "山田錦100%の純米無濾過生原酒。うすにごり。", "attrs": {"蔵元": "森酒造", "産地": "", "味わいタグ": "モダン華やか", "アルコール分": "14度", "精米歩合": "60%"}}, {"name": "森酒造 飛鸞 神楽 無濾過生 720ml", "price": 2420, "category": "日本酒", "feature": "麹米・掛米とも山田錦の無濾過生。", "attrs": {"蔵元": "森酒造", "産地": "長崎", "味わいタグ": "モダン穏やか", "アルコール分": "14％", "精米歩合": "55%"}}, {"name": "金鶴 本醸造 しぼりたて生 720ml", "price": 1250, "category": "日本酒", "feature": "青リンゴや洋梨を思わせる香りと、わずかなガス感。日本酒度+5.5の切れ。", "attrs": {"蔵元": "加藤酒造店", "産地": "佐渡", "味わいタグ": "クラシック華やか", "アルコール分": "15.6度", "精米歩合": "麹米60%/掛米65%"}}, {"name": "中乗さん はっ！ 特別純米 720ml", "price": 2200, "category": "日本酒", "feature": "洗米から搾りまで、杜氏の妻が自分で計画して造った酒。", "attrs": {"蔵元": "中善酒造店", "産地": "長野県", "味わいタグ": "クラシック華やか", "アルコール分": "16％", "精米歩合": ""}}, {"name": "加藤酒造 拓 720ml", "price": 1760, "category": "日本酒", "feature": "無農薬のたかね錦だけを使った純米酒。米の旨みがあり、後味はすっきり。", "attrs": {"蔵元": "加藤酒造店", "産地": "佐渡", "味わいタグ": "クラシック穏やか", "アルコール分": "", "精米歩合": "60%"}}, {"name": "吉田酒造 永平寺白龍 土てきてき 720ml", "price": 2200, "category": "日本酒", "feature": "口当たりがやわらかく、米の旨みと甘みに奥行きがある食中酒。", "attrs": {"蔵元": "吉田酒造", "産地": "福井県", "味わいタグ": "クラシック穏やか", "アルコール分": "15.5%", "精米歩合": "60%"}}, {"name": "加藤酒造 金鶴 風和 純米 720ml", "price": 1570, "category": "日本酒", "feature": "佐渡産五百万石（減肥栽培）の純米。日本酒度+2、酸度1.7。", "attrs": {"蔵元": "加藤酒造店", "産地": "佐渡", "味わいタグ": "クラシック穏やか", "アルコール分": "16.0%", "精米歩合": "60%"}}];
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price};
+const tg=p=>p.attrs['味わいタグ'];
+const FACETS=[{key:'br',vals:['モダン','クラシック'],get:p=>tg(p).slice(0,-3)},{key:'hn',vals:['華やか','穏やか'],get:p=>tg(p).slice(-3)}];
+const it=(n,k,d,p,s,b)=>`<article class="b"><h3>${n}</h3><p class="pr">${p}<small> 税込</small></p><p class="d">${d}</p><div class="z"><p class="k">${s}</p>${b}</div></article>`;
+const sp=p=>[p.attrs['蔵元'],p.attrs['産地'],p.attrs['アルコール分']&&'アルコール '+p.attrs['アルコール分'],p.attrs['精米歩合']&&'精米 '+p.attrs['精米歩合']].filter(Boolean).join('、');
+const draw=a=>`<div class="x">${['モダン華やか','モダン穏やか','クラシック華やか','クラシック穏やか'].map(t=>{const l=a.filter(p=>tg(p)===t);return `<section class="qd"><h2>${t.slice(0,-3)}で${t.slice(-3)}</h2>${l.length?l.map(p=>it(p.name,'',p.feature,yp(p),sp(p),cmpBtn(p))).join(''):'<p class="em">いまの条件に合うお酒はありません</p>'}</section>`}).join('')}</div>`;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const yp=p=>p.pt||(p.price==null?'公式サイトに掲載なし':yen(p.price));
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',p.price==null?yp(p):yp(p)+'（税込）','0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+$('#dm').innerHTML=('<section class="qd"><h2>味わい</h2>'+it('商品名が入ります','','商品の説明が入ります','0,000円','蔵元、産地','').repeat(2)+'</section>').repeat(2);
+</script></body></html>

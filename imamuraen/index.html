@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】お茶の今村園 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Shippori+Mincho:wght@400;600&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+.chip{background:none;border:0;padding:0;text-align:left;border-radius:0}.chip b{font-weight:400}input,select{border-radius:0}h1,h2,h3{font-weight:700}p{text-wrap:pretty}h1{text-wrap:balance}
+:root{--bg:#fff;--ink:#111;--sub:#666;--line:#ccc;--ac:#c23c3c;--wm:#111;--barbg:#111;--barink:#fff}
+body{background:#fff;color:#111;font:400 16px/1.9 Lora,"ヒラギノ明朝 Pro W3","Hiragino Mincho Pro","HGS明朝E","Shippori Mincho",serif}h1,h2,h3{font-weight:600}
+.note{font-size:13px;padding:10px 40px;color:#c23c3c;border-bottom:1px solid #ddd}.note span{margin-left:1em;color:#666}
+.w{max-width:1280px;margin:0 auto;padding:0 40px}
+header{display:grid;grid-template-columns:1fr 400px;gap:20px 60px;padding:44px 0 26px;align-items:end}h1{font-size:36px;line-height:1.5}header p{color:#666;max-width:33em}
+.s{display:grid;grid-template-columns:1fr auto;gap:10px}#q,#sort{border:0;border-bottom:1px solid #111;background:#fff;padding:9px 2px;font-size:16px;min-width:0}
+.fs{display:flex;flex-wrap:wrap;gap:4px 34px;padding-bottom:18px;align-items:baseline}#f-cat,#f-tb{display:flex;flex-wrap:wrap;gap:0 20px}.chip{padding:6px 0}.chip b{font-size:13px;color:#666;margin-left:4px}.chip[aria-pressed=true]{color:#c23c3c;font-weight:600;border-bottom:1px solid}.chip.zero{color:#767676}.cnt{margin-left:auto;color:#666}
+.sh{display:flex;flex-direction:row-reverse;border-top:2px solid #111;border-bottom:2px solid #111;min-height:590px}
+.i{flex:1 1 0;max-width:33%;min-width:0;border-left:1px solid #ddd;display:flex;flex-direction:column;align-items:center;padding:20px 0 18px}.i:last-child{border-left:0}
+.n{font-size:26px;line-height:1;color:#da5858;height:42px}.v{writing-mode:vertical-rl;height:400px;display:flex;flex-direction:column;gap:6px}.v h3{font-size:25px;line-height:1.45;white-space:nowrap}.v h3 small{font-size:15px;font-weight:400;color:#666;margin-bottom:10px}.v p{font-size:14px;line-height:1.85;color:#333;height:400px}
+.pr{margin-top:auto;font-size:19px;line-height:1.4;text-align:center}.tb{font-size:12px;color:#666;height:22px;line-height:22px}
+.cmp{border:1px solid #999;background:#fff;padding:6px 7px;font-size:12px;margin-top:8px}.cmp[aria-pressed=true]{background:#da5858;border-color:#da5858;color:#000}
+.lock{margin-top:26px}.lock .sh{min-height:380px}footer{font-size:13px;color:#666;padding:22px 0 60px}
+@media(max-width:900px){.note{padding:10px 16px}.note span{display:block;margin:0}.w{padding:0 16px}header{grid-template-columns:1fr;padding:26px 0 16px}h1{font-size:26px}.cnt{margin:0}.sh{display:block;min-height:0}.i{max-width:none;border-left:0;border-bottom:1px solid #ddd;display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:4px 8px;padding:18px 0;align-items:start}.n{grid-row:1/3;height:auto;padding-top:5px}.v{writing-mode:horizontal-tb;height:auto;display:block;grid-row:1/4}.v h3{font-size:21px;white-space:normal}.v h3 small{display:block;margin:0}.v p{height:auto;margin-top:4px}.pr{margin:0;text-align:right}.tb{text-align:right}.cmp{justify-self:end;margin:0}.i .n{grid-row:1/4}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報はお茶の今村園様の公式通販サイトの掲載内容から転記・要約（2026年12月24日時点）。</span></div><div class="w"><header><div><h1>お茶の品書き、一番から八番まで</h1><p>番号は、今村園さんが商品に付けている番号です。種類や、ティーバッグにできるかどうかでも絞り込めます。</p></div><div class="s"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="星野、深蒸し、贈り物 など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">番号順</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select></div></header>
+<div class="fs"><div id="f-cat"></div><div id="f-tb"></div><p class="cnt"><span id="hit"></span>点を表示（全33点のうち見本は8点）</p></div><main><div id="list"></div><div class="lock"><div class="dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main>
+<footer>価格は税込。ティーバッグに加工する場合は、100gにつき包材代70.2円が加わります。</footer></div>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=33,CATLABEL="種類";
+const OPEN=[{"name": "八女高級煎茶 ほしのつゆ", "price": 2160, "category": "煎茶", "feature": "八女の最高級煎茶。深いコクと濃厚な味わいで、星野の山あいを思わせる香り。", "attrs": {"お茶の種類": "高級煎茶", "ティーバッグ加工": "できる（包材代 70.2円/100g）"}, "no": 1, "tb": 1}, {"name": "八女特上煎茶 ほうりょく", "price": 1512, "category": "煎茶", "feature": "店の一番人気。星野産で、味は濃厚。旨みを引き出したバランスのよいお茶で、贈り物にも。", "attrs": {"お茶の種類": "特上煎茶", "ティーバッグ加工": "できる（包材代 70.2円/100g）"}, "no": 2, "tb": 1}, {"name": "八女特上煎茶 みのう", "price": 1296, "category": "煎茶", "feature": "星野・上陽・黒木のお茶の香り、水色、形、旨みのよいところを合わせた一本。", "attrs": {"お茶の種類": "特上煎茶", "ティーバッグ加工": "できる（包材代 70.2円/100g）"}, "no": 3, "tb": 1}, {"name": "八女煎茶 りょくすい 100ｇ", "price": 918, "category": "煎茶", "feature": "深蒸しで、香りが高く、水色も味わいも濃い上煎茶。", "attrs": {"お茶の種類": "特選上煎茶", "ティーバッグ加工": ""}, "no": 4}, {"name": "八女特上煎茶白折", "price": 972, "category": "白折", "feature": "高級・特上煎茶から取れる一番茶の白折。店頭には出していない。", "attrs": {"お茶の種類": "白折", "ティーバッグ加工": ""}, "no": 5}, {"name": "八女特上ほうじ茶", "price": 1080, "category": "ほうじ茶", "feature": "八女茶の旨みと色が残るよう、火をおさえて焙じている。", "attrs": {"お茶の種類": "ほうじ茶", "ティーバッグ加工": ""}, "no": 6}, {"name": "八女伝統本玉露 わのいずみ 70ｇ", "price": 3240, "category": "玉露", "feature": "自然仕立ての茶葉を手摘みした伝統本玉露。玉露を本格的に楽しみたい人に。", "attrs": {"お茶の種類": "伝統本玉露", "ティーバッグ加工": ""}, "no": 7}, {"name": "おいしい八女玄米茶", "price": 648, "category": "玄米茶", "feature": "玄米と八女の特上煎茶の組み合わせ。香ばしさと旨みが両方ある。", "attrs": {"お茶の種類": "玄米茶", "ティーバッグ加工": ""}, "no": 8}];
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price};
+const FACETS=[{key:'cat',get:p=>p.category},{key:'tb',vals:['ティーバッグにできる'],get:p=>p.tb?['ティーバッグにできる']:[]}];
+const col=(n,k,t,d,p,x,b)=>`<article class="i"><span class="n">${n}</span><div class="v"><h3><small>${k}</small>${t}</h3><p>${d}</p></div><p class="pr">${p}</p><p class="tb">${x}</p>${b}</article>`;
+const nm=p=>{const m=p.name.match(/(ほしのつゆ|ほうりょく|みのう|りょくすい|わのいずみ)( .*)?$/);return m?[p.name.slice(0,m.index).trim(),m[1],(m[2]||'').trim()]:[p.name.slice(0,2)==='八女'?'八女':'おいしい',p.name.replace(/^(八女|おいしい)/,''),'']};
+const draw=a=>`<div class="sh">${a.map(p=>{const m=nm(p);return col(p.no,m[0],m[1],p.feature,yp(p),m[2].normalize('NFKC')||(p.tb?'ティーバッグ可':''),cmpBtn(p))}).join('')}</div>`;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const yp=p=>p.pt||(p.price==null?'公式サイトに掲載なし':yen(p.price));
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',p.price==null?yp(p):yp(p)+'（税込）','0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+$('#dm').innerHTML='<div class="sh">'+col('0','種類','商品名','商品の説明が入ります','0,000円','','').repeat(8)+'</div>';
+</script></body></html>

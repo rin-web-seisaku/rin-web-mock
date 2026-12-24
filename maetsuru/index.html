@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】地酒のまえつる 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+.chip{background:none;border:0;padding:0;text-align:left;border-radius:0}.chip b{font-weight:400}input,select{border-radius:0}h1,h2,h3{font-weight:700}p{text-wrap:pretty}h1{text-wrap:balance}
+:root{--bg:#fff;--ink:#333;--sub:#5e5e5e;--line:#ddd;--ac:#004986;--wm:#004986;--barbg:#004986;--barink:#fff}
+body{background:#fff;color:#333;font:400 16px/1.85 ten-mincho,"Zen Old Mincho","Hiragino Mincho ProN",serif}
+.note{background:#feffd9;font-size:13px;padding:9px 32px}.note span{margin-left:1em;color:#5e5e5e}
+.w{max-width:1200px;margin:0 auto;padding:0 32px}.sp{display:grid;grid-template-columns:430px minmax(0,1fr);gap:0 64px;align-items:start}
+.lf{position:sticky;top:0;padding:40px 0 20px}h1{font-size:37px;line-height:1.45;color:#004986}.lf p{margin-top:8px}.gr{display:block;width:100%;height:auto;margin-top:12px;max-height:46vh}.gr text{font:700 15px "Zen Old Mincho",serif;fill:#004986}
+.rt{padding:44px 0 0;min-width:0}.ct{display:flex;flex-wrap:wrap;gap:10px 12px}#q,#sort{border:1px solid #666;padding:9px 12px;font-size:16px;background:#fff}#q{flex:1 1 200px;min-width:0}
+#f-pl,#f-mk{display:flex;flex-wrap:wrap;gap:0 18px}#f-pl{margin-top:12px}.chip{padding:5px 0;color:#004986}.chip b{margin-left:4px;color:#5e5e5e}.chip[aria-pressed=true]{font-weight:700;background:#ffea22;padding:5px 6px}.chip.zero{color:#767676}.cnt{padding:8px 0 10px;border-bottom:2px solid #004986}
+.b{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:2px 20px;padding:20px 0;border-bottom:1px solid #ddd}.b .n{font-size:38px;line-height:1.1;color:#004986;grid-row:1/4}.b .n small{font-size:17px}.b .n.x{font-size:15px;line-height:1.5;color:#5e5e5e}.b h3{font-size:20px;line-height:1.45}.b .k{font-size:14px;color:#5e5e5e;grid-column:2/4}.b .d{grid-column:2/4;font-size:15px}.b .z{grid-column:2/4;margin-top:4px}.pr{font-size:20px;font-weight:700;white-space:nowrap}
+.cmp{border:1px solid #004986;color:#004986;background:#fff;padding:5px 12px;font-size:14px}.cmp[aria-pressed=true]{background:#004986;color:#fff}
+.lock{margin-top:12px}footer{font-size:13px;color:#5e5e5e;padding:22px 0 60px}
+@media(max-width:900px){.w{padding:0 16px}.note{padding:9px 16px}.note span{display:block;margin:0}.sp{display:block}.lf{position:static;padding:26px 0 0}h1{font-size:27px}.gr{max-height:270px}.rt{padding-top:16px}.b{grid-template-columns:70px minmax(0,1fr);gap:2px 12px}.b .n{font-size:28px;grid-row:1/6}.b .n small{font-size:14px}.b .n.x{font-size:13px}.b .k,.b .d,.b .z{grid-column:2}.pr{grid-column:2}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報は地酒のまえつる様の公式通販サイトの掲載内容から転記・要約（2026年12月24日時点）。</span></div><div class="w"><div class="sp"><div class="lf"><h1>山口の地酒を、<br>米の磨きで見くらべる</h1><p>外側の線が、磨く前の米。内側の粒が、磨いて残った大きさです。</p><svg class="gr" id="gr" viewBox="0 0 430 330" role="img" aria-label="精米歩合ごとの米粒の大きさの図"></svg></div>
+<div class="rt"><div class="ct"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="獺祭、雁木、辛口 など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">よく磨いた順</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select></div><div id="f-pl"></div><div id="f-mk"></div><p class="cnt"><span id="hit"></span>点を表示（全61点のうち見本は8点）</p><main><div id="list"></div><div class="lock"><div class="dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main></div></div>
+<footer>数字は精米歩合（米を磨いて残った割合）です。図は面積の比で描いた略図です。価格は税込。お酒は20歳になってから。</footer></div>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=61,CATLABEL="種類";
+const OPEN=[{"name": "獺祭 純米大吟醸 磨き二割三分 720ｍｌ", "price": 6380, "category": "純米大吟醸", "feature": "「磨き二割三分」の名のとおり、23%まで磨いた獺祭。", "attrs": {"蔵元": "獺祭（山口県岩国市）", "精米歩合": "23%", "容量": "720ml", "酒米": "山田錦", "店の味わい分類": "フルーティー"}, "pl": 23, "nm": "獺祭 磨き二割三分"}, {"name": "獺祭 純米大吟醸 磨き三割九分 720ｍｌ", "price": 3080, "category": "純米大吟醸", "feature": "サラサラとして食中酒にもなる。ふぐやステーキと。", "attrs": {"蔵元": "獺祭（山口県岩国市）", "精米歩合": "39%", "容量": "720ml", "酒米": "山田錦", "店の味わい分類": "フルーティー"}, "pl": 39, "nm": "獺祭 磨き三割九分"}, {"name": "獺祭 純米大吟醸45 720ｍｌ", "price": 2475, "category": "純米大吟醸", "feature": "華やかで甘みのある香り。獺祭のスタンダード。", "attrs": {"蔵元": "獺祭（山口県岩国市）", "精米歩合": "45%", "容量": "720ml", "酒米": "山田錦", "店の味わい分類": "フルーティー"}, "pl": 45, "nm": "獺祭 純米大吟醸45"}, {"name": "長陽福娘 純米吟醸酒 山田錦 720ml", "price": 2145, "category": "純米吟醸", "feature": "穏やかな吟醸香で、味わい深い。冷やして。", "attrs": {"蔵元": "岩崎酒造（山口県）", "精米歩合": "50%", "容量": "720ml", "酒米": "山田錦", "店の味わい分類": ""}, "pl": 50, "nm": "長陽福娘 純米吟醸 山田錦"}, {"name": "雁木 純米吟醸無ろ過生原酒 1800ml", "price": 3960, "category": "純米吟醸", "feature": "ジューシーさと米の旨みがあり、後口は爽やか。よく冷やして。", "attrs": {"蔵元": "八百新酒造（山口県岩国市）", "精米歩合": "50%", "容量": "1800ml", "酒米": "山田錦", "店の味わい分類": "旨味系"}, "pl": 50, "nm": "雁木 純米吟醸 無ろ過生原酒"}, {"name": "東洋美人 純米吟醸・大辛口720ml", "price": 1595, "category": "純米吟醸", "feature": "後口がスッキリした、呑み飽きしない大辛口。", "attrs": {"蔵元": "澄川酒造場（山口県）", "精米歩合": "55%", "容量": "720ml", "酒米": "山田錦", "店の味わい分類": ""}, "pl": 55, "nm": "東洋美人 大辛口"}, {"name": "天美 特別純米 火入 720ｍｌ", "price": 1815, "category": "特別純米", "feature": "白ブドウのような柔らかい甘みと酸味。下関の新しい蔵の定番酒。", "attrs": {"蔵元": "長州酒造（山口県下関市）", "精米歩合": "60%", "容量": "720ml", "酒米": "西都の雫", "店の味わい分類": "フルーティー"}, "pl": 60, "nm": "天美 特別純米"}, {"name": "五橋「五（five）純米辛口火入 レッド」720ｍｌ", "price": 1595, "category": "純米", "feature": "木桶仕込みの辛口。まろやかで、後口はさっぱり。", "attrs": {"蔵元": "酒井酒造（山口県岩国市）", "精米歩合": "", "容量": "720ml", "酒米": "", "店の味わい分類": "スッキリ系"}, "pl": 0, "nm": "五橋 five レッド"}];
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price};
+const L=['39%まで','45〜50%','55〜60%'];
+const FACETS=[{key:'pl',vals:L,get:p=>!p.pl?[]:p.pl<40?L[0]:p.pl<=50?L[1]:L[2]},{key:'mk',vals:['獺祭','雁木','東洋美人'],get:p=>['獺祭','雁木','東洋美人'].filter(m=>p.name.includes(m))}];
+const row=(n,t,k,d,p,b)=>`<article class="b">${n?`<p class="n">${n}<small>%</small></p>`:'<p class="n x">精米歩合の<br>記載なし</p>'}<h3>${t}</h3><p class="pr">${p}</p><p class="k">${k}</p><p class="d">${d}</p><div class="z">${b}</div></article>`;
+const draw=a=>a.map(p=>row(p.pl,p.nm,[p.category,p.attrs['蔵元'],p.attrs['酒米'],p.attrs['容量']].filter(Boolean).join('、'),p.feature,yp(p),cmpBtn(p))).join('');
+const grain=s=>{const X=x=>(190+x*s).toFixed(1),Y=y=>(165+y*s).toFixed(1);return `M${X(-178)} ${Y(12)}C${X(-172)} ${Y(-80)} ${X(-70)} ${Y(-122)} ${X(40)} ${Y(-112)}C${X(130)} ${Y(-104)} ${X(180)} ${Y(-50)} ${X(176)} ${Y(10)}C${X(172)} ${Y(82)} ${X(90)} ${Y(118)} ${X(-10)} ${Y(118)}C${X(-110)} ${Y(118)} ${X(-180)} ${Y(82)} ${X(-178)} ${Y(12)}Z`};
+window.after=a=>{const v=[...new Set(OPEN.map(p=>p.pl).filter(Boolean))].sort((x,y)=>y-x),on=new Set(a.map(p=>p.pl)),h=v.filter(x=>on.has(x)),F=['#e3edf5','#c7dbea','#a5c5dd','#7eaacc','#4c86b5','#004986'];
+$('#gr').innerHTML=`<path d="${grain(1)}" fill="none" stroke="#666" stroke-width="1.5"/><text x="375" y="60">100</text>`+h.map((x,i)=>`<path d="${grain(Math.sqrt(x/100))}" fill="${F[F.length-h.length+i]}"/>`).join('')+h.map((x,i)=>{const y=100+i*36,e=190+170*Math.sqrt(x/100)*.93;return `<path d="M${e.toFixed(0)} 165L372 ${y-5}" stroke="#666" stroke-width="1" fill="none"/><text x="377" y="${y}">${x}%</text>`}).join('')};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const yp=p=>p.pt||(p.price==null?'公式サイトに掲載なし':yen(p.price));
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',p.price==null?yp(p):yp(p)+'（税込）','0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+$('#dm').innerHTML=row('00','商品名が入ります','種類、蔵元、容量','商品の説明が入ります','0,000円','').repeat(3);
+</script></body></html>
