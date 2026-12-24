@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】みなとや 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+JP:wght@400;700;900&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+.chip{background:none;border:0;padding:0;text-align:left;border-radius:0}.chip b{font-weight:400}input,select{border-radius:0}h1,h2,h3{font-weight:700}p{text-wrap:pretty}h1{text-wrap:balance}.nb{display:inline-block}.note{font-size:13px;line-height:1.6;padding:9px var(--p)}.note span{margin-left:1em}:root{--p:32px}.in{max-width:1240px;margin:0 auto;padding:0 var(--p)}
+.ct{display:flex;gap:12px;flex-wrap:wrap;position:relative}.ct .sr{left:0;top:0}#q,#sort{padding:10px 12px;font-size:16px;min-height:46px;background:#fff;border:1px solid var(--bd)}#q{flex:1 1 240px;min-width:0}
+.fs{display:flex;flex-wrap:wrap;gap:2px 38px;align-items:baseline}.fs>div{display:flex;flex-wrap:wrap;gap:0 18px}.chip{padding:8px 0;min-height:40px}.chip b{margin-left:5px;font-size:.86em}.cnt{margin-left:auto}
+.cmp{background:none;border:1px solid currentColor;padding:7px 12px;min-height:40px;font-size:14px}.lock{margin-top:30px}footer{font-size:13px;line-height:1.8;padding:26px 0 60px}
+@media(max-width:800px){:root{--p:16px}.note span{display:block;margin:0}.cnt{margin:0;width:100%}}
+
+:root{--bg:#fff;--ink:#252525;--sub:#4e4e4e;--line:#ccc;--ac:#c4213f;--bd:#8a8a8a;--wm:#252525;--barbg:#252525;--barink:#fff}
+body{background:#eee;color:#252525;font:400 15px/1.75 Inter,"Noto Sans JP",sans-serif}.note{background:#fff;border-bottom:4px solid #fa5171}
+header{padding:40px 0 20px}h1{font-size:42px;font-weight:900;line-height:1.35}header p.l{max-width:36em;margin-top:8px}.ct{margin-top:22px}.fs{margin-top:8px}.chip b{color:#4e4e4e}.chip[aria-pressed=true]{background:#252525;color:#fff;padding:8px 12px}.chip[aria-pressed=true] b{color:#fff}.chip.zero{color:#6b6b6b}
+#list,.dummy{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.i{display:grid;grid-template-rows:250px auto}.none{grid-column:1/-1}
+.sh{display:flex;align-items:flex-end;justify-content:center;border-bottom:14px solid #4e4e4e;background:#e0e0e0;padding:0 14px}
+.lb{width:172px;height:206px;background:#fff;border:1px solid #8a8a8a;border-bottom:0;display:flex;flex-direction:column;text-align:center}.lb .m{background:#fa5171;color:#000;font-weight:700;font-size:15px;padding:5px 4px}.lb .b{font-size:14px;font-weight:700;padding:10px 6px 0;line-height:1.4}.lb .n{font:700 62px/1 Inter;margin:auto 0;letter-spacing:-.03em}.lb .n.l{font-size:52px}.lb .c{font-size:12px;padding-bottom:8px;color:#4e4e4e}
+.sh svg{display:block;height:190px;width:100%;max-width:200px}
+.x{padding:14px 16px 30px 0;display:flex;flex-direction:column}.x h3{font-size:16px;line-height:1.5}.x .d{font-size:14px;color:#4e4e4e}.pr{font-size:21px;font-weight:700;margin-top:auto;padding-top:8px}.cmp{align-self:flex-start;margin-top:6px;background:#fff;border-color:#8a8a8a}.cmp[aria-pressed=true]{background:#fa5171;border-color:#fa5171;color:#000}
+.lockmsg strong,.lockmsg span{background:#fff}
+@media(max-width:1000px){#list,.dummy{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){header{padding:24px 0 14px}h1{font-size:28px}.i{grid-template-rows:200px auto}.lb{width:132px;height:172px}.lb .n{font-size:46px}.lb .n.l{font-size:42px}.lb .b{font-size:13px;padding-top:6px}.lb .m{font-size:13px}.sh{padding:0 8px}.sh svg{height:150px}.x{padding:12px 10px 24px 0}.x h3{font-size:15px}.cmp{padding:7px 8px;font-size:13px}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報はみなとや様の公式オンラインショップの掲載内容から転記・要約（2026年12月24日時点）。</span></div><div class="in"><header><h1><span class="nb">昭和からの在庫を、</span><span class="nb">棚から探す</span></h1><p class="l">色番と型番を大きく出しました。編みかけの糸の続きを探している人が、番号からすぐ見つけられます。</p><div class="ct"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="色番13、カネボウ、バックル など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">標準の並び</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select></div><div class="fs"><div id="f-cat"></div><div id="f-mk"></div><p class="cnt"><span id="hit"></span>点を表示（全177点のうち見本は8点）</p></div></header><main><div id="list"></div><div class="lock"><div class="dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main><footer>糸の色は、番号だけではわからないため描いていません。バックルとポシェットの絵は形の目印です。在庫数は変わるため、購入前にお店のページで確認してください。価格は税込。</footer></div>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=177,CATLABEL="種類";
+const OPEN=[{"name": "オリムパス ジェームス・ディーン Ｇ 色番１ ロットＭ", "price": 550, "category": "毛糸・手芸糸", "feature": "’93年ころに発売された糸。同系色の濃淡が混ざる。", "attrs": {"メーカー": "オリムパス", "色番": "1", "ロット": "M"}, "mk": "オリムパス", "br": "ジェームス・ディーン G", "no": "1"}, {"name": "カネボウ サンレオ 色番13", "price": 550, "category": "毛糸・手芸糸", "feature": "少し太めの糸。ラベルに傷みがある場合あり。", "attrs": {"メーカー": "カネボウ", "色番": "13", "ロット": ""}, "mk": "カネボウ", "br": "サンレオ", "no": "13"}, {"name": "カネボウ ハローメッセ 型番1059", "price": 550, "category": "毛糸・手芸糸", "feature": "在庫限り。巻きの乱れがある場合あり。", "attrs": {"メーカー": "カネボウ", "色番": "1059", "ロット": ""}, "mk": "カネボウ", "br": "ハローメッセ", "no": "1059"}, {"name": "カネボウ シャンベル 型番95A", "price": 550, "category": "毛糸・手芸糸", "feature": "店の記載では在庫数1。", "attrs": {"メーカー": "カネボウ", "色番": "95A", "ロット": ""}, "mk": "カネボウ", "br": "シャンベル", "no": "95A"}, {"name": "ハマナカ 手芸糸 イタリアン 色58", "price": 480, "category": "毛糸・手芸糸", "feature": "レーヨン95%、ナイロン5%の50g。スマホ用ポシェットが一玉で編める。", "attrs": {"メーカー": "ハマナカ", "色番": "58", "ロット": ""}, "mk": "ハマナカ", "br": "イタリアン", "no": "58"}, {"name": "昭和レトロ：木製バックル 丸型 色＝ライトブラウン", "price": 990, "category": "昭和のバックル", "feature": "50年以上前に職人が手作りした在庫。ベルトを自作する人に。", "attrs": {"メーカー": "", "色番": "", "ロット": ""}, "mk": "", "br": "木製バックル 丸型", "no": "", "sw": "round", "col": "ライトブラウン"}, {"name": "昭和レトロ：バタフライタイプ 色＝ゴールド", "price": 990, "category": "昭和のバックル", "feature": "針金製で軽い、蝶の形のバックル。", "attrs": {"メーカー": "", "色番": "", "ロット": ""}, "mk": "", "br": "バタフライ バックル", "no": "", "sw": "fly", "col": "ゴールド"}, {"name": "手編みポシェット スマホ持ち運び（ゆったり）サイズ 毛糸 縄編み 青系", "price": 4500, "category": "手編みの品", "feature": "約20×13cm、紐は約130cm。セーターに使う縄編みで。", "attrs": {"メーカー": "", "色番": "", "ロット": ""}, "mk": "", "br": "縄編みポシェット", "no": "", "sw": "bag", "col": "青系"}];
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price};
+const FACETS=[{key:'cat',get:p=>p.category},{key:'mk',get:p=>p.mk}];
+const lab=(m,b,n,c)=>`<div class="lb"><p class="m">${m}</p><p class="b">${b}</p><p class="n ${n.length>3?'l':''}">${n}</p><p class="c">${c}</p></div>`;
+const S={round:'<svg viewBox="0 0 200 190" aria-hidden="true"><circle cx="100" cy="102" r="70" fill="none" stroke="#a87b50" stroke-width="28"/><path d="M100 46v112" stroke="#a87b50" stroke-width="13"/></svg>',fly:'<svg viewBox="0 0 200 190" aria-hidden="true"><g fill="none" stroke="#a5831f" stroke-width="5" stroke-linejoin="round"><path d="M100 104C80 40 20 30 18 70c-2 30 40 44 82 34M100 104c20-64 80-74 82-34 2 30-40 44-82 34M100 104c-40 4-62 22-54 50 8 24 46 12 54-50M100 104c40 4 62 22 54 50-8 24-46 12-54-50"/><path d="M100 78v70"/></g></svg>',bag:'<svg viewBox="0 0 200 190" aria-hidden="true"><path d="M62 74C50-10 150-10 138 74" fill="none" stroke="#4d6d99" stroke-width="5"/><path d="M56 72h88v118H56z" fill="#4d6d99"/><path d="M78 72c18 20-18 20 0 40s-18 20 0 40 0 20 0 38M100 72c18 20-18 20 0 40s-18 20 0 40 0 20 0 38M122 72c18 20-18 20 0 40s-18 20 0 40 0 20 0 38" fill="none" stroke="#fff" stroke-width="3"/></svg>'};
+const row=(v,n,d,p,b)=>`<article class="i"><div class="sh">${v}</div><div class="x"><h3>${n}</h3><p class="d">${d}</p><p class="pr">${p}</p>${b}</div></article>`;
+const draw=a=>a.map(p=>row(p.no?lab(p.mk,p.br,p.no,p.name.includes('型番')?'型番':'色番'):S[p.sw],p.no?p.mk+' '+p.br:p.br+(p.col?'　'+p.col:''),p.feature,yp(p),cmpBtn(p))).join('');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const yp=p=>p.pt||(p.price==null?'公式サイトに掲載なし':yen(p.price));
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',p.price==null?yp(p):yp(p)+'（税込）','0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+$('#dm').innerHTML=[1,2,3,4].map(()=>row(lab('メーカー','糸の名前','00','色番'),'商品名','商品の説明が入ります','0,000円','')).join('');
+</script></body></html>

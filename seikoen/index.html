@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】清香園茶店 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+.chip{background:none;border:0;padding:0;text-align:left;border-radius:0}.chip b{font-weight:400}input,select{border-radius:0}h1,h2,h3{font-weight:700}p{text-wrap:pretty}h1{text-wrap:balance}.nb{display:inline-block}.note{font-size:13px;line-height:1.6;padding:9px var(--p)}.note span{margin-left:1em}:root{--p:32px}.in{max-width:1240px;margin:0 auto;padding:0 var(--p)}
+.ct{display:flex;gap:12px;flex-wrap:wrap;position:relative}.ct .sr{left:0;top:0}#q,#sort{padding:10px 12px;font-size:16px;min-height:46px;background:#fff;border:1px solid var(--bd)}#q{flex:1 1 240px;min-width:0}
+.fs{display:flex;flex-wrap:wrap;gap:2px 38px;align-items:baseline}.fs>div{display:flex;flex-wrap:wrap;gap:0 18px}.chip{padding:8px 0;min-height:40px}.chip b{margin-left:5px;font-size:.86em}.cnt{margin-left:auto}
+.cmp{background:none;border:1px solid currentColor;padding:7px 12px;min-height:40px;font-size:14px}.lock{margin-top:30px}footer{font-size:13px;line-height:1.8;padding:26px 0 60px}
+@media(max-width:800px){:root{--p:16px}.note span{display:block;margin:0}.cnt{margin:0;width:100%}}
+
+:root{--bg:#fff;--ink:#222;--sub:#4e5a4b;--line:#c9d3bd;--ac:#293d62;--bd:#8b977f;--wm:#293d62;--barbg:#293d62;--barink:#fff}
+body{background:#fff;color:#222;font:400 16px/1.85 "Times New Roman","游明朝",YuMincho,"ヒラギノ明朝 ProN W3","Hiragino Mincho ProN","Shippori Mincho",serif}h1,h2,h3{font-weight:500}
+.note{background:#293d62;color:#fff}header{background:#dfde81;color:#293d62;padding:48px 0 18px}h1{font-size:46px;line-height:1.4}.hd{display:flex;justify-content:space-between;gap:20px 60px;align-items:end;flex-wrap:wrap}.hd p{max-width:27em}
+.ct{margin-top:24px}.fs{margin-top:8px}.chip b{color:inherit}.chip[aria-pressed=true]{background:#293d62;color:#fff;padding:8px 12px}.chip.zero{opacity:.75}
+.b{display:grid;grid-template-columns:380px minmax(0,1fr);border-bottom:1px solid #c9d3bd}.b+.b{margin:0}.h{background:var(--c);color:var(--k);padding:34px 32px 30px calc(max(0px,(100vw - 1240px)/2) + var(--p))}.b{grid-template-columns:calc(max(0px,(100vw - 1240px)/2) + 390px) minmax(0,1fr)}
+.h h2{font-size:20px}.h .c{font-size:74px;line-height:1.1;white-space:nowrap}.h .c small{font-size:24px}.h dl{display:grid;grid-template-columns:auto 1fr;gap:0 16px;margin-top:12px;font-size:15px}
+.l{padding:14px calc(max(0px,(100vw - 1240px)/2) + var(--p)) 14px 44px}.i{display:grid;grid-template-columns:minmax(0,1fr) 150px 120px 116px;gap:4px 22px;align-items:center;padding:18px 0;border-bottom:1px solid #dfe6d6}.i:last-child{border:0}
+.i h3{font-size:23px;line-height:1.4}.i .d{font-size:14px;color:#4e5a4b}.per{font-size:14px;color:#4e5a4b;line-height:1.5}.per b{display:block;font-weight:400;font-size:18px;color:#222}.pr{font-size:25px;text-align:right}
+.cmp{border-color:#8b977f;padding:7px 8px}.cmp[aria-pressed=true]{background:#dfde81;border-color:#dfde81}.none{padding:44px var(--p);max-width:1240px;margin:auto}.lock{margin:0}
+@media(max-width:900px){header{padding:26px 0 12px}h1{font-size:31px}.b{display:block}.h{padding:18px 16px}.h .c{font-size:46px}.h .c small{font-size:18px}.h dl{font-size:14px;margin-top:4px}.l{padding:4px 16px}.i{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}.i h3{font-size:20px}.per{grid-row:2;grid-column:1}.per b{display:inline;font-size:16px;margin-left:6px}.pr{font-size:21px}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報は清香園茶店様の公式通販サイトの掲載内容から転記・要約（2026年12月24日時点）。</span></div><header><div class="in"><div class="hd"><h1><span class="nb">お湯の温度から、</span><span class="nb">お茶をえらぶ</span></h1><p>お店の「美味しいお茶の淹れ方」にある温度と時間で、玉露、煎茶、ほうじ茶を分けました。袋の大きさが違っても比べやすいよう、100gあたりの価格も添えています。</p></div><div class="ct"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="深むし、特上、50℃ など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">標準の並び</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option><option value="per">100gあたりの安い順</option></select></div><div class="fs"><div id="f-cat"></div><div id="f-g"></div><p class="cnt"><span id="hit"></span>点を表示（全42点のうち見本は8点）</p></div></div></header>
+<main><div id="list"></div><div class="lock"><div class="dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main><footer><div class="in">温度と時間は、お店が紹介している種類ごとの目安です。100gあたりの価格は税込価格を内容量で割り、四捨五入しました。</div></footer>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=42,CATLABEL="種類";
+const OPEN=[{"name": "玉露 祥雲 100グラム", "price": 6480, "category": "玉露", "feature": "店の玉露のなかで、いちばん高い。", "attrs": {"内容量": "100g", "100gあたり": "6,480円", "お湯の温度": "50℃前後", "待つ時間": "約2分半", "茶葉の量": "約3〜4g"}, "g": 100, "per": 6480, "tp": "玉露"}, {"name": "玉露 瑞春 １００グラム", "price": 3780, "category": "玉露", "feature": "玉露のなかでは2番目の価格。", "attrs": {"内容量": "100g", "100gあたり": "3,780円", "お湯の温度": "50℃前後", "待つ時間": "約2分半", "茶葉の量": "約3〜4g"}, "g": 100, "per": 3780, "tp": "玉露"}, {"name": "煎茶 老松 １００ｇ", "price": 2160, "category": "煎茶", "feature": "100g入りの煎茶。", "attrs": {"内容量": "100g", "100gあたり": "2,160円", "お湯の温度": "70℃前後", "待つ時間": "約1〜2分", "茶葉の量": "約2〜3g"}, "g": 100, "per": 2160, "tp": "煎茶"}, {"name": "特上煎茶 富士 100グラム", "price": 1740, "category": "煎茶", "feature": "100g入りの特上煎茶。", "attrs": {"内容量": "100g", "100gあたり": "1,740円", "お湯の温度": "70℃前後", "待つ時間": "約1〜2分", "茶葉の量": "約2〜3g"}, "g": 100, "per": 1740, "tp": "煎茶"}, {"name": "煎茶 特上深むし茶 100グラム", "price": 1620, "category": "煎茶", "feature": "深むしの特上。200g入りもある。", "attrs": {"内容量": "100g", "100gあたり": "1,620円", "お湯の温度": "70℃前後", "待つ時間": "約1〜2分", "茶葉の量": "約2〜3g"}, "g": 100, "per": 1620, "tp": "煎茶"}, {"name": "煎茶 深むし茶 100グラム", "price": 1250, "category": "煎茶", "feature": "深むし茶。200g入りもある。", "attrs": {"内容量": "100g", "100gあたり": "1,250円", "お湯の温度": "70℃前後", "待つ時間": "約1〜2分", "茶葉の量": "約2〜3g"}, "g": 100, "per": 1250, "tp": "煎茶"}, {"name": "特上ほうじ茶 80グラム", "price": 980, "category": "ほうじ茶", "feature": "特上ほうじ茶のいちばん小さい袋。", "attrs": {"内容量": "80g", "100gあたり": "1,225円", "お湯の温度": "沸騰したお湯", "待つ時間": "約30秒", "茶葉の量": "約3g"}, "g": 80, "per": 1225, "tp": "ほうじ茶"}, {"name": "特上ほうじ茶 160グラム", "price": 1780, "category": "ほうじ茶", "feature": "同じ特上ほうじ茶の中袋。320g入りもある。", "attrs": {"内容量": "160g", "100gあたり": "1,113円", "お湯の温度": "沸騰したお湯", "待つ時間": "約30秒", "茶葉の量": "約3g"}, "g": 160, "per": 1113, "tp": "ほうじ茶"}];
+
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price,per:(a,b)=>a.per-b.per};
+const FACETS=[{key:'cat',get:p=>p.category},{key:'g',get:p=>p.g+'g',vals:['80g','100g','160g']}];
+const T={'玉露':['50','℃前後','約2分半','約3〜4g','#f1f8e8','#293d62'],'煎茶':['70','℃前後','約1〜2分','約2〜3g','#dfde81','#293d62'],'ほうじ茶':['沸騰','したお湯','約30秒','約3g','#293d62','#fff']};
+const item=(n,d,per,p,b)=>`<article class="i"><div><h3>${n}</h3><p class="d">${d}</p></div><p class="per">100gあたり<b>${per}</b></p><p class="pr">${p}</p><div>${b}</div></article>`;
+const band=(k,t,x)=>`<section class="b"><div class="h" style="--c:${t[4]};--k:${t[5]}"><h2>${k}</h2><p class="c">${t[0]}<small>${t[1]}</small></p><dl><dt>待つ時間</dt><dd>${t[2]}</dd><dt>茶葉</dt><dd>${t[3]}</dd><dt>お湯</dt><dd>約130ml</dd></dl></div><div class="l">${x}</div></section>`;
+const draw=a=>[...new Set(a.map(p=>p.category))].map(k=>band(k,T[k],a.filter(p=>p.category===k).map(p=>item(p.name.normalize('NFKC').replace(/^煎茶 /,'').replace(/グラム/,'g'),p.feature,yen(p.per),yp(p),cmpBtn(p))).join(''))).join('');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const yp=p=>p.pt||(p.price==null?'公式サイトに掲載なし':yen(p.price));
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',p.price==null?yp(p):yp(p)+'（税込）','0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+$('#dm').innerHTML=band('種類',['00','℃','約0分','約0g','#f1f8e8','#293d62'],[1,2,3].map(()=>item('商品名','商品の説明が入ります','0,000円','0,000円','')).join(''));
+</script></body></html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】キューピー毛糸店 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;800&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+.chip{background:none;border:0;padding:0;text-align:left;border-radius:0}.chip b{font-weight:400}input,select{border-radius:0}h1,h2,h3{font-weight:700}p{text-wrap:pretty}h1{text-wrap:balance}.nb{display:inline-block}.note{font-size:13px;line-height:1.6;padding:9px var(--p)}.note span{margin-left:1em}:root{--p:32px}.in{max-width:1240px;margin:0 auto;padding:0 var(--p)}
+.ct{display:flex;gap:12px;flex-wrap:wrap;position:relative}.ct .sr{left:0;top:0}#q,#sort{padding:10px 12px;font-size:16px;min-height:46px;background:#fff;border:1px solid var(--bd)}#q{flex:1 1 240px;min-width:0}
+.fs{display:flex;flex-wrap:wrap;gap:2px 38px;align-items:baseline}.fs>div{display:flex;flex-wrap:wrap;gap:0 18px}.chip{padding:8px 0;min-height:40px}.chip b{margin-left:5px;font-size:.86em}.cnt{margin-left:auto}
+.cmp{background:none;border:1px solid currentColor;padding:7px 12px;min-height:40px;font-size:14px}.lock{margin-top:30px}footer{font-size:13px;line-height:1.8;padding:26px 0 60px}
+@media(max-width:800px){:root{--p:16px}.note span{display:block;margin:0}.cnt{margin:0;width:100%}}
+
+:root{--bg:#fff;--ink:#222;--sub:#5c5c5c;--line:#d5d5d5;--ac:#0265f6;--bd:#868686;--wm:#222;--barbg:#222;--barink:#fff}
+body{background:#fff;color:#222;font:400 15px/1.8 "Hiragino Kaku Gothic ProN","M PLUS 1p",Meiryo,sans-serif}.note{background:#ebebeb}
+header{padding:46px 0 20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 60px}h1{font-size:40px;font-weight:800;line-height:1.4}.l{margin-top:12px}
+.ct{align-content:start;align-self:end}.fs{grid-column:1/3}.chip b{color:#5c5c5c}.chip[aria-pressed=true]{color:#cb3a34;font-weight:500;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}.chip[aria-pressed=true] b{color:#cb3a34}.chip.zero{color:#767676}
+#list,.dummy{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 60px}.none{grid-column:1/-1}
+.i{display:grid;grid-template-columns:236px minmax(0,1fr);gap:0 26px;padding:28px 0;border-top:1px solid #868686}.sw svg{display:block;width:236px;height:236px}.sw p{font-size:12px;color:#5c5c5c;text-align:center;border-top:1px solid #222;margin-top:7px;padding-top:3px;line-height:1.5;position:relative}.sw p:before,.sw p:after{content:"";position:absolute;top:-5px;height:9px;border-left:1px solid #222;left:0}.sw p:after{left:auto;right:0}
+.nog{width:236px;height:236px;border:1px dashed #868686;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;color:#5c5c5c}
+.t{display:flex;flex-direction:column;min-width:0}.t h3{font-size:22px;font-weight:800;line-height:1.4}.t .m{font-size:13px;color:#5c5c5c}.t .d{margin-top:4px;font-size:14px}.t dl{display:grid;grid-template-columns:auto 1fr;gap:0 12px;font-size:13px;margin-top:8px}.t dt{color:#5c5c5c}.b{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 10px;margin-top:auto;padding-top:10px}.pr{font-size:21px;font-weight:800}
+.cmp{border-color:#868686;padding:7px 9px;font-size:13px}.cmp[aria-pressed=true]{background:#cb3a34;border-color:#cb3a34;color:#fff}
+@media(max-width:1080px){#list,.dummy{grid-template-columns:1fr}}
+@media(max-width:800px){header{display:block;padding:26px 0 12px}h1{font-size:28px}.ct{margin-top:16px}.fs{margin-top:8px}.i{grid-template-columns:130px minmax(0,1fr);gap:0 16px;padding:22px 0}.sw svg,.nog{width:130px;height:130px}.t h3{font-size:19px}.pr{font-size:19px}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報はキューピー毛糸店様のYahoo!店の掲載内容から転記・要約（2026年12月24日時点）。</span></div><div class="in"><header><div><h1><span class="nb">10cm角に、</span><span class="nb">編み目はいくつ？</span></h1><p class="l">糸の太さは名前だけではわかりにくいもの。標準ゲージどおりの目数と段数で、10cm角の編み地を描きました。</p></div><div class="ct"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="アルパカ、毛玉に強い、かぎ針 など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">標準の並び</option><option value="lo">1玉の安い順</option><option value="hi">1玉の高い順</option><option value="st">目の大きい順</option></select></div><div class="fs"><div id="f-cat"></div><div id="f-mt"></div><p class="cnt"><span id="hit"></span>点を表示（全198点のうち見本は8点）</p></div></header><main><div id="list"></div><div class="lock"><div class="dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div></main><footer>目数に幅がある糸は真ん中の値で描いています。編み地の赤は目を見やすくするための色で、糸の色ではありません。価格は税込、1玉の価格です。</footer></div>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=198,CATLABEL="メーカー";
+const OPEN=[{"name": "ハマナカ アメリー", "price": 693, "category": "ハマナカ", "feature": "糸割れが少なく編みやすい。編み込みや配色を楽しめる24色。", "attrs": {"1玉": "40g・約110m", "針": "棒針6〜7号", "ゲージ": "19〜20目・27〜28段", "素材": "ウール70%、アクリル30%"}, "sh": "アメリー", "mt": "ウール混", "g": 40, "m": 110, "st": 19.5, "ro": 27.5, "gg": "19〜20目・27〜28段", "hari": "棒針6〜7号", "mat": "ウール70%、アクリル30%"}, {"name": "パピー プーリー", "price": 748, "category": "パピー", "feature": "ロープのように太く、しっかりした超極太。元気な色が中心。", "attrs": {"1玉": "50g・約25m", "針": "棒針8〜10mm", "ゲージ": "8〜9目・11〜12段", "素材": "ウール100%"}, "sh": "プーリー", "mt": "ウール100%", "g": 50, "m": 25, "st": 8.5, "ro": 11.5, "gg": "8〜9目・11〜12段", "hari": "棒針8〜10mm", "mat": "ウール100%"}, {"name": "パピー プリンセスアニー", "price": 990, "category": "パピー", "feature": "毛玉に強い、ベーシックなまっすぐの糸。", "attrs": {"1玉": "40g・約112m", "針": "棒針5〜7号", "ゲージ": "21〜22目・28〜29段", "素材": "ウール100%（防縮加工）"}, "sh": "プリンセスアニー", "mt": "ウール100%", "g": 40, "m": 112, "st": 21.5, "ro": 28.5, "gg": "21〜22目・28〜29段", "hari": "棒針5〜7号", "mat": "ウール100%（防縮加工）"}, {"name": "パピー リベルラ", "price": 1980, "category": "パピー", "feature": "名前はトンボの意味。形を活かした、シンプルな編み地に。", "attrs": {"1玉": "50g・約35m", "針": "棒針14号〜7mm", "ゲージ": "8〜9目・15〜16段", "素材": "ウール87%、ナイロン13%"}, "sh": "リベルラ", "mt": "ウール混", "g": 50, "m": 35, "st": 8.5, "ro": 15.5, "gg": "8〜9目・15〜16段", "hari": "棒針14号〜7mm", "mat": "ウール87%、ナイロン13%"}, {"name": "ダイヤ アルパカトリノ", "price": 1980, "category": "ダイヤ", "feature": "アルパカとキッドモヘヤの起毛糸。とても軽くてやさしい。", "attrs": {"1玉": "50g・約195m", "針": "棒針8〜10号", "ゲージ": "17〜19目・23〜25段", "素材": "モヘヤ27%、アルパカ22%、ナイロン27%ほか"}, "sh": "アルパカトリノ", "mt": "アルパカ入り", "g": 50, "m": 195, "st": 18.0, "ro": 24.0, "gg": "17〜19目・23〜25段", "hari": "棒針8〜10号", "mat": "モヘヤ27%、アルパカ22%、ナイロン27%ほか"}, {"name": "ハマナカ ソノモノ（合太）", "price": 770, "category": "ハマナカ", "feature": "棒針にも、かぎ針にも向く、まっすぐの合太。", "attrs": {"1玉": "40g・約120m", "針": "棒針4〜5号", "ゲージ": "23〜24目・31〜32段", "素材": "ウール100%"}, "sh": "ソノモノ（合太）", "mt": "ウール100%", "g": 40, "m": 120, "st": 23.5, "ro": 31.5, "gg": "23〜24目・31〜32段", "hari": "棒針4〜5号", "mat": "ウール100%"}, {"name": "ハマナカ ソノモノヘアリー", "price": 836, "category": "ハマナカ", "feature": "軽くて温かい。ウエアや羽織りものに。", "attrs": {"1玉": "25g・約125m", "針": "棒針7〜8号", "ゲージ": "18〜19目・27〜28段", "素材": "アルパカ75%、ウール25%"}, "sh": "ソノモノヘアリー", "mt": "アルパカ入り", "g": 25, "m": 125, "st": 18.5, "ro": 27.5, "gg": "18〜19目・27〜28段", "hari": "棒針7〜8号", "mat": "アルパカ75%、ウール25%"}, {"name": "ハマナカ ボニー", "price": 429, "category": "ハマナカ", "feature": "アクリル100%。かぎ針で編む糸。", "attrs": {"1玉": "50g・約60m", "針": "かぎ針8〜10号", "ゲージ": "", "素材": "アクリル100%"}, "sh": "ボニー", "mt": "アクリル100%", "g": 50, "m": 60, "st": null, "ro": null, "gg": "", "hari": "かぎ針8〜10号", "mat": "アクリル100%"}];
+
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price,st:(a,b)=>(a.st||999)-(b.st||999)};
+const FACETS=[{key:'cat',get:p=>p.category},{key:'mt',get:p=>p.mt}];
+const sw=(s,r)=>{const w=236/s,h=236/r,t=Math.min(w,h)*.42,id='k'+String(s).replace('.','_')+'_'+String(r).replace('.','_');return `<svg viewBox="0 0 236 236" role="img" aria-label="10cm角の編み目"><defs><pattern id="${id}" width="${w}" height="${h}" patternUnits="userSpaceOnUse"><path d="M${w*.12} ${-h*.35}L${w/2} ${h*.65}L${w*.88} ${-h*.35}M${w*.12} ${h*.65}L${w/2} ${h*1.65}L${w*.88} ${h*.65}" fill="none" stroke="#cb3a34" stroke-width="${t}" stroke-linejoin="round"/></pattern></defs><rect width="236" height="236" fill="#f3d9d7"/><rect width="236" height="236" fill="url(#${id})"/></svg><p>10cm</p>`};
+const row=(v,n,m,d,l,p,b)=>`<article class="i"><div class="sw">${v}</div><div class="t"><h3>${n}</h3><p class="m">${m}</p><p class="d">${d}</p><dl>${l.map(x=>`<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl><div class="b"><p class="pr">${p}</p>${b}</div></div></article>`;
+const draw=a=>a.map(p=>row(p.st?sw(p.st,p.ro):'<div class="nog">棒針のゲージは<br>記載なし</div>',p.sh,p.category,p.feature,[['ゲージ',p.gg||'—'],['1玉',p.g+'g、約'+p.m+'m'],['針',p.hari],['素材',p.mat]],yp(p),cmpBtn(p))).join('');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const yp=p=>p.pt||(p.price==null?'公式サイトに掲載なし':yen(p.price));
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',p.price==null?yp(p):yp(p)+'（税込）','0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+$('#dm').innerHTML=[[14,20],[20,26]].map(x=>row(sw(...x),'商品名','メーカー','商品の説明が入ります',[['ゲージ','00目'],['1玉','00g']],'0,000円','')).join('');
+</script></body></html>

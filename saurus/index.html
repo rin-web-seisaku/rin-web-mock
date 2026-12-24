@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】ザウルスキング 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+.chip{background:none;border:0;padding:0;text-align:left;border-radius:0}.chip b{font-weight:400}input,select{border-radius:0}h1,h2,h3{font-weight:700}p{text-wrap:pretty}h1{text-wrap:balance}.nb{display:inline-block}.note{font-size:13px;line-height:1.6;padding:9px var(--p)}.note span{margin-left:1em}:root{--p:32px}.in{max-width:1240px;margin:0 auto;padding:0 var(--p)}
+.ct{display:flex;gap:12px;flex-wrap:wrap;position:relative}.ct .sr{left:0;top:0}#q,#sort{padding:10px 12px;font-size:16px;min-height:46px;background:#fff;border:1px solid var(--bd)}#q{flex:1 1 240px;min-width:0}
+.fs{display:flex;flex-wrap:wrap;gap:2px 38px;align-items:baseline}.fs>div{display:flex;flex-wrap:wrap;gap:0 18px}.chip{padding:8px 0;min-height:40px}.chip b{margin-left:5px;font-size:.86em}.cnt{margin-left:auto}
+.cmp{background:none;border:1px solid currentColor;padding:7px 12px;min-height:40px;font-size:14px}.lock{margin-top:30px}footer{font-size:13px;line-height:1.8;padding:26px 0 60px}
+@media(max-width:800px){:root{--p:16px}.note span{display:block;margin:0}.cnt{margin:0;width:100%}}
+
+:root{--bg:#fff;--ink:#000;--sub:#555;--line:#c9c9c9;--ac:#000099;--bd:#808080;--wm:#000099;--barbg:#000099;--barink:#fff}
+body{background:#fff;color:#000;font:400 15px/1.75 Tahoma,"Noto Sans JP",sans-serif}
+.note{background:#000099;color:#fff}header{background:#f5f5f5;border-bottom:3px solid #000099;padding:38px 0 14px}h1{font-size:44px;font-weight:900;line-height:1.25;color:#000099}header p.l{margin-top:8px;max-width:38em}
+.ct{margin-top:20px}.fs{margin-top:8px}.chip{padding:8px 0}.chip b{color:#555}.chip[aria-pressed=true]{color:#000099;font-weight:700;border-bottom:3px solid #f00}.chip[aria-pressed=true] b{color:#000099}.chip.zero{color:#767676}
+.r{display:grid;grid-template-columns:330px minmax(0,1fr) 128px;gap:0 28px;align-items:center;border-bottom:1px solid #c9c9c9}
+.ax{position:sticky;top:0;background:#fff;z-index:5;border-bottom:1px solid #808080}.sc{position:relative;height:34px;margin-right:40px}.sc span{position:absolute;bottom:4px;transform:translateX(-50%);font-size:13px;color:#555;white-space:nowrap}
+.t{padding:16px 0}.t h3{font-size:18px;line-height:1.4}.t .m{color:#555;font-size:13px}.t p{font-size:14px;line-height:1.7}
+.tr{position:relative;align-self:stretch;min-height:112px;margin-right:40px;background:linear-gradient(90deg,transparent calc(100% - 1px),#dcdcdc 0) 0 0/25% 100%}.tr i{position:absolute;left:0;top:50%;height:1px;background:#808080}
+.tr svg{position:absolute;top:50%;transform:translate(-100%,-50%);overflow:visible}.g{position:absolute;top:calc(50% - 42px);transform:translateX(-100%);font-weight:900;font-size:22px;line-height:1;white-space:nowrap}
+.p{text-align:right}.pr{font-size:21px;font-weight:700}.cmp{margin-top:6px;border-color:#808080;padding:7px 9px;font-size:13px}.cmp[aria-pressed=true]{background:#000099;color:#fff;border-color:#000099}
+@media(max-width:900px){header{padding:24px 0 10px}h1{font-size:30px}.r{grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:14px 0 6px}.t{padding:0}.tr{grid-column:1/3;grid-row:2;min-height:88px;margin:6px 12px 0 0}.ax{padding:0}.ax>:first-child,.ax>:last-child{display:none}.ax .sc{grid-column:1/3;margin-right:12px}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報はザウルスキング様のYahoo!店の掲載内容から転記・要約（2026年12月24日時点）。</span></div><header><div class="in"><h1>メタルジグ、重さ順。</h1><p class="l">65gから400gまでを同じ目盛りに並べました。ジグの絵は、長さの記載があるものだけ実寸の比率で描いています。</p><div class="ct"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="グロー、青物、ホログラム など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">軽い順</option><option value="gd">重い順</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select></div><div class="fs"><div id="f-cat"></div><div id="f-band"></div><p class="cnt"><span id="hit"></span>点を表示（全57点のうち見本は8点）</p></div></div></header>
+<main class="in"><div class="r ax" aria-hidden="true"><span></span><div class="sc"><span style="left:0;transform:none">0g</span><span style="left:25%">100g</span><span style="left:50%">200g</span><span style="left:75%">300g</span><span style="left:100%;transform:translateX(-100%)">400g</span></div><span></span></div><div id="list"></div><div class="lock"><div class="dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div><footer>点線のジグは、商品ページに長さの記載がなかったものです。色や形は実物と異なります。価格は税込。</footer></main>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=57,CATLABEL="メーカー";
+const OPEN=[{"name": "撃投ジグ ストライク 65g", "price": 1210, "category": "オーナーばり", "feature": "横に引いたときの滑りと、浮くような落ち方。水平に細かく揺れながら沈む。", "attrs": {"重さ": "65g", "長さ": "", "動き": "横スライド、水平フォール"}, "g": 65, "mm": null, "band": "100g未満"}, {"name": "MB1 100g", "price": 1540, "category": "シービーワン", "feature": "イワシ、ピンク、キンアカなど。光るグロー系の色もある。", "attrs": {"重さ": "100g", "長さ": "103mm", "動き": ""}, "g": 100, "mm": 103, "band": "100g台"}, {"name": "T-DNA クイックZERO1 130g", "price": 1760, "category": "シービーワン", "feature": "イワシ、ブルーピンク、チャートバックなどの色から選べる。", "attrs": {"重さ": "130g", "長さ": "106mm", "動き": ""}, "g": 130, "mm": 106, "band": "100g台"}, {"name": "スミス ウォブリン 160g フルピンク", "price": 1925, "category": "スミス", "feature": "中村豪氏監修。ただゆっくり巻くだけで、ミノーのように揺れて泳ぐ。", "attrs": {"重さ": "160g", "長さ": "120mm", "動き": "ただ巻きで揺れる"}, "g": 160, "mm": 120, "band": "100g台"}, {"name": "MB1 セミロング 180g", "price": 2310, "category": "シービーワン", "feature": "MB1の長いタイプ。イワシ、ゴールドピンク、ナチュラルブルーなど。", "attrs": {"重さ": "180g", "長さ": "168mm", "動き": ""}, "g": 180, "mm": 168, "band": "100g台"}, {"name": "撃投ジグ ストライク 250g", "price": 2255, "category": "オーナーばり", "feature": "大型の青物向け。沈む速さはこのシリーズで一番。", "attrs": {"重さ": "250g", "長さ": "", "動き": "横スライド、水平フォール"}, "g": 250, "mm": null, "band": "200g以上"}, {"name": "オクタゴン 300g", "price": 3520, "category": "シービーワン", "feature": "全面ホログラムの多面体。まっすぐ落ちながら光を散らし、マグロ類を誘う。", "attrs": {"重さ": "300g", "長さ": "230mm", "動き": "直線的なフォール"}, "g": 300, "mm": 230, "band": "200g以上"}, {"name": "C1 ロングライド 400g オリジナル", "price": 3685, "category": "シービーワン", "feature": "小さな力で大きく横へ滑る。100mを超える深場でも目立つ、平らな側面。", "attrs": {"重さ": "400g", "長さ": "", "動き": "幅の広いスライド"}, "g": 400, "mm": null, "band": "200g以上"}];
+
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price,gd:(a,b)=>b.g-a.g};
+const FACETS=[{key:'cat',get:p=>p.category},{key:'band',get:p=>p.band}];
+const jig=(mm)=>{const L=(mm||120)*.42,h=mm?9:9;return `<svg width="${L}" height="22" viewBox="0 0 ${L} 22" aria-hidden="true"><path d="M0 11Q${L*.35} ${11-h} ${L*.72} ${11-h*.7}L${L} 11L${L*.72} ${11+h*.7}Q${L*.35} ${11+h} 0 11z" fill="${mm?'#000099':'#fff'}" stroke="#000099" ${mm?'':'stroke-dasharray="4 3"'}/>${mm?`<circle cx="${L*.84}" cy="10" r="1.8" fill="#fff"/>`:''}</svg>`};
+const row=(n,m,d,g,mm,gt,p,b)=>`<article class="r"><div class="t"><h3>${n}</h3><p class="m">${m}</p><p>${d}</p></div><div class="tr"><i style="width:${g/4}%"></i><span class="g" style="left:max(${g/4}%,64px)">${gt}</span><span style="position:absolute;left:max(${g/4}%,64px);top:50%">${jig(mm).replace('<svg','<svg style="top:0"')}</span></div><div class="p"><p class="pr">${p}</p>${b}</div></article>`;
+const draw=a=>a.map(p=>row(p.name,p.category+(p.mm?'　全長'+p.mm+'mm':''),p.feature,p.g,p.mm,p.g+'g',yp(p),cmpBtn(p))).join('');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const yp=p=>p.pt||(p.price==null?'公式サイトに掲載なし':yen(p.price));
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',p.price==null?yp(p):yp(p)+'（税込）','0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+$('#dm').innerHTML=[150,220,350].map(g=>row('商品名','メーカー','商品の説明が入ります',g,120,'000g','0,000円','')).join('');
+</script></body></html>

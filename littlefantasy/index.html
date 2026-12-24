@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】リトルファンタジー 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+.chip{background:none;border:0;padding:0;text-align:left;border-radius:0}.chip b{font-weight:400}input,select{border-radius:0}h1,h2,h3{font-weight:700}p{text-wrap:pretty}h1{text-wrap:balance}.nb{display:inline-block}.note{font-size:13px;line-height:1.6;padding:9px var(--p)}.note span{margin-left:1em}:root{--p:32px}.in{max-width:1240px;margin:0 auto;padding:0 var(--p)}
+.ct{display:flex;gap:12px;flex-wrap:wrap;position:relative}.ct .sr{left:0;top:0}#q,#sort{padding:10px 12px;font-size:16px;min-height:46px;background:#fff;border:1px solid var(--bd)}#q{flex:1 1 240px;min-width:0}
+.fs{display:flex;flex-wrap:wrap;gap:2px 38px;align-items:baseline}.fs>div{display:flex;flex-wrap:wrap;gap:0 18px}.chip{padding:8px 0;min-height:40px}.chip b{margin-left:5px;font-size:.86em}.cnt{margin-left:auto}
+.cmp{background:none;border:1px solid currentColor;padding:7px 12px;min-height:40px;font-size:14px}.lock{margin-top:30px}footer{font-size:13px;line-height:1.8;padding:26px 0 60px}
+@media(max-width:800px){:root{--p:16px}.note span{display:block;margin:0}.cnt{margin:0;width:100%}}
+
+:root{--bg:#fff;--ink:#292929;--sub:#55604c;--line:#ccc;--ac:#365f17;--bd:#8d9683;--wm:#365f17;--barbg:#365f17;--barink:#fff}
+body{background:#f4f5f0;color:#292929;font:400 15px/1.8 "ヒラギノ角ゴ Pro W3","Hiragino Kaku Gothic Pro","Zen Kaku Gothic New",Meiryo,sans-serif}.note{background:#fff;border-bottom:1px solid #ccc}
+header{padding:44px 0 16px}h1{font-size:42px;line-height:1.4;color:#365f17}header p.l{max-width:40em;margin-top:6px}.ct{margin-top:20px}.fs{margin-top:8px}.chip b{color:#55604c}.chip[aria-pressed=true]{color:#365f17;font-weight:700;box-shadow:inset 0 -3px #5b743c}.chip[aria-pressed=true] b{color:#365f17}.chip.zero{color:#6e6e6e}
+main{background:#fff;padding:24px 0 0}#list,.dummy{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0}.none{grid-column:1/-1}
+.i{display:flex;flex-direction:column;min-width:0}.v{height:362px;position:relative;border-bottom:9px solid #b9a98a;background:repeating-linear-gradient(0deg,transparent 0 83px,#dfe3d8 83px 84px)}.v svg{position:absolute;bottom:0;left:50%;transform:translateX(-50%);overflow:visible}
+.v b{position:absolute;left:0;right:0;text-align:center;font-size:14px;font-weight:700;color:#365f17;line-height:1.2}.x{padding:12px 10px 26px 0;display:flex;flex-direction:column;flex:1}.x h3{font-size:16px;line-height:1.45}.x .d{font-size:13px;line-height:1.65;margin-top:4px}.x .o{font-size:13px;color:#55604c;line-height:1.6;margin-top:6px}
+.pr{font-size:19px;font-weight:700;margin-top:auto;padding-top:8px;white-space:nowrap}.cmp{padding:7px 6px;font-size:13px;margin-top:6px;border-color:#8d9683;align-self:flex-start;white-space:nowrap}.cmp[aria-pressed=true]{background:#365f17;color:#fff;border-color:#365f17}
+@media(max-width:1100px){#list,.dummy{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:800px){header{padding:26px 0 12px}h1{font-size:28px}#list,.dummy{grid-template-columns:repeat(2,minmax(0,1fr))}.x{padding:10px 10px 24px 0}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報はリトルファンタジー様の公式サイトの掲載内容から転記・要約（2026年12月24日時点）。</span></div><header><div class="in"><h1><span class="nb">部屋に置いたときの、</span><span class="nb">高さで見くらべる</span></h1><p class="l">8鉢を同じ縮尺で壁の前に並べました。横線は床から50cmごと。掲載の高さと幅に合わせて描いています。</p><div class="ct"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="ゴム、陶器鉢、195cm など" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">標準の並び</option><option value="hh">背の高い順</option><option value="hl">背の低い順</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select></div><div class="fs"><div id="f-cat"></div><div id="f-pn"></div><p class="cnt"><span id="hit"></span>点を表示（全147点のうち見本は8点）</p></div></div></header>
+<main><div class="in"><div id="list"></div><div class="lock"><div class="dummy" id="dm" aria-hidden="true"></div><div class="lockmsg"></div></div><footer>植物の絵は高さと幅だけを合わせた目印で、枝ぶりや葉の形は実物と異なります。価格は植物のみの税込価格。鉢は別の価格です。</footer></div></main>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=147,CATLABEL="大きさ";
+const OPEN=[{"name": "カシワバゴム", "price": 29106, "category": "床に置く大きさ", "feature": "高さ195cm。見上げる大きさ。", "attrs": {"高さ": "195cm", "幅": "75cm", "鉢": "ウッドポット", "鉢の価格": "14,300円", "植物と鉢の合計": "43,406円"}, "h": 195, "w": 75, "pp": 14300, "set": 43406, "pn": "ウッドポット", "k": "tree"}, {"name": "サンスベリアゼラニカ", "price": 19305, "category": "床に置く大きさ", "feature": "高さ180cmで幅は33cm。細い場所に。", "attrs": {"高さ": "180cm", "幅": "33cm", "鉢": "ウッドスクエアトール", "鉢の価格": "11,000円", "植物と鉢の合計": "30,305円"}, "h": 180, "w": 33, "pp": 11000, "set": 30305, "pn": "ウッドスクエアトール", "k": "blade"}, {"name": "アマゾンオリーブ", "price": 12771, "category": "床に置く大きさ", "feature": "幅90cm。横に広がる場所がいる。", "attrs": {"高さ": "160cm", "幅": "90cm", "鉢": "樹脂鉢", "鉢の価格": "5,280円", "植物と鉢の合計": "18,051円"}, "h": 160, "w": 90, "pp": 5280, "set": 18051, "pn": "樹脂鉢", "k": "tree"}, {"name": "フランスゴム", "price": 14850, "category": "床に置く大きさ", "feature": "高さ155cm、幅65cm。", "attrs": {"高さ": "155cm", "幅": "65cm", "鉢": "樹脂鉢", "鉢の価格": "9,900円", "植物と鉢の合計": "24,750円"}, "h": 155, "w": 65, "pp": 9900, "set": 24750, "pn": "樹脂鉢", "k": "tree"}, {"name": "フィカスバーガンディー", "price": 7722, "category": "台に乗る大きさ", "feature": "高さ80cm。同じ品種に185cmの株もある。", "attrs": {"高さ": "80cm", "幅": "40cm", "鉢": "樹脂鉢", "鉢の価格": "6,600円", "植物と鉢の合計": "14,322円"}, "h": 80, "w": 40, "pp": 6600, "set": 14322, "pn": "樹脂鉢", "k": "tree"}, {"name": "カラテア マコヤナ", "price": 7425, "category": "台に乗る大きさ", "feature": "高さ72cm、幅55cm。", "attrs": {"高さ": "72cm", "幅": "55cm", "鉢": "バーナクルポットＬ", "鉢の価格": "6,655円", "植物と鉢の合計": "14,080円"}, "h": 72, "w": 55, "pp": 6655, "set": 14080, "pn": "バーナクルポットＬ", "k": "leaf"}, {"name": "ザミオクルカス ザミフォーリア", "price": 2530, "category": "台に乗る大きさ", "feature": "高さ54cm、幅28cm。", "attrs": {"高さ": "54cm", "幅": "28cm", "鉢": "トゥーボ", "鉢の価格": "3,300円", "植物と鉢の合計": "5,830円"}, "h": 54, "w": 28, "pp": 3300, "set": 5830, "pn": "トゥーボ", "k": "fine"}, {"name": "マドカズラ", "price": 2079, "category": "台に乗る大きさ", "feature": "高さ40cm。鉢と合わせても5,000円以内。", "attrs": {"高さ": "40cm", "幅": "35cm", "鉢": "陶器鉢", "鉢の価格": "1,980円", "植物と鉢の合計": "4,059円"}, "h": 40, "w": 35, "pp": 1980, "set": 4059, "pn": "陶器鉢", "k": "leaf"}];
+
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price,hh:(a,b)=>b.h-a.h,hl:(a,b)=>a.h-b.h};
+const FACETS=[{key:'cat',get:p=>p.category},{key:'pn',get:p=>p.pn}];
+const K=1.68,plant=(h,w,k)=>{const H=h*K,W=w*K,ph=Math.min(H*.2,46),pw=Math.min(W*.5,44),c=W/2,top=H-ph;let s=`<path d="M${c-pw/2} ${top}h${pw}l${-pw*.1} ${ph}h${-pw*.8}z" fill="#292929"/>`;const G=['#365f17','#5b743c','#4a6a2a'];
+const leaf=(x,y,a,l,b,i)=>`<path transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a.toFixed(0)})" d="M0 0Q${l*.5} ${-b} ${l} 0Q${l*.5} ${b} 0 0" fill="${G[i%3]}"/>`;
+if(k==='blade'){for(let i=0;i<7;i++){const x=c+(i-3)*W*.13,tx=c+(i-3)*W*.155,t=[.22,.1,.04,0,.06,.12,.2][i]*top;s+=`<path d="M${x-4} ${top}L${tx} ${t}L${x+5} ${top}z" fill="${G[i%3]}"/>`}}
+else if(k==='leaf'){for(let i=0;i<9;i++){const a=-170+i*20,r=a*Math.PI/180,L=Math.min(Math.abs(c/Math.cos(r)||1e9),Math.abs(top/Math.sin(r)||1e9))*.98;s+=leaf(c,top,a,L,Math.min(W,top)*.13,i)}}
+else{const n=k==='fine'?13:11;s+=`<path d="M${c} ${top}V${top*.12}" stroke="#7a6a4c" stroke-width="4"/>`;for(let i=0;i<n;i++){const y=top*(.72-.6*i/n),d=i%2?1:-1,l=c*(1-.35*Math.abs(i/n-.4)*2);s+=leaf(c,y,d>0?-18:198,l*.98,k==='fine'?H*.022:H*.055,i)}s+=leaf(c,top*.16,-90,top*.16,k==='fine'?5:H*.03,1)}
+return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" aria-hidden="true">${s}</svg>`};
+const row=(h,w,k,ht,n,d,o,p,b)=>`<article class="i"><div class="v"><b style="bottom:${h*K+5}px">${ht}</b>${plant(h,w,k)}</div><div class="x"><h3>${n}</h3><p class="d">${d}</p><p class="o">${o}</p><p class="pr">${p}</p>${b}</div></article>`;
+const draw=a=>a.map(p=>row(p.h,p.w,p.k,p.h+'cm',p.name,p.feature,p.pn+' '+yen(p.pp)+'<br>合わせて '+yen(p.set),yp(p),cmpBtn(p))).join('');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const yp=p=>p.pt||(p.price==null?'公式サイトに掲載なし':yen(p.price));
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',p.price==null?yp(p):yp(p)+'（税込）','0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+$('#dm').innerHTML=[120,90,170,60,140,100,80,150].map((h,i)=>row(h,55,i%2?'leaf':'tree','000cm','商品名','商品の説明','鉢 0,000円','0,000円','')).join('');
+</script></body></html>
