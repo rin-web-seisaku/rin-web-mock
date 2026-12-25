@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>【提案用見本・鍵付き】ニコンの中古をさがす｜カメラのいわもと</title>
+<style>*{box-sizing:border-box}body{margin:0;-webkit-text-size-adjust:100%}button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
+.wm{position:fixed;inset:0;z-index:50;pointer-events:none;display:grid;place-items:center;overflow:hidden}
+.wm span{font-size:min(38vw,400px);font-weight:700;transform:rotate(-30deg);opacity:.065;white-space:nowrap;letter-spacing:.1em}
+.bl{filter:blur(7px);user-select:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+label.pick{cursor:pointer;display:inline-flex;gap:.5em;align-items:center;min-height:36px;white-space:nowrap}
+input[type=checkbox]{width:18px;height:18px;margin:0}
+#cmp{overflow-x:auto}#cmp table{border-collapse:collapse;width:100%;min-width:320px;table-layout:fixed}#cmp th,#cmp td{text-align:left;vertical-align:top;padding:10px 12px;overflow-wrap:anywhere}#cmp th{width:27%;font-weight:500}
+#bar{position:sticky;bottom:0;z-index:40;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 16px}
+#bar button{padding:8px 16px;cursor:pointer;min-height:40px}#bar button:disabled{opacity:.45;cursor:default}
+.lockmsg{display:flex;gap:12px;align-items:center}
+.lockmsg svg{flex-shrink:0}@media(max-width:760px){#cmp th{width:25%}#cmp th,#cmp td{padding:9px 7px;font-size:13.5px}#cmp tr:first-child td:nth-child(2){width:45%}}
+
+body{background:#fff;color:#303030;font:14.5px/1.7 Verdana,"Hiragino Kaku Gothic ProN",Meiryo,"Noto Sans CJK JP",sans-serif}
+.notice{margin:0;background:#ffffd8;border-bottom:1px solid #edcc26;padding:8px 18px;font-size:12.5px}.notice b{margin-right:1em}
+header{background:#010101;color:#fff;padding:20px 24px 22px}header p{margin:0;font-size:13px}h1{font-size:clamp(21px,3vw,30px);margin:0 0 2px;line-height:1.4}
+.lay{display:grid;grid-template-columns:270px minmax(0,1fr);gap:26px;padding:22px 24px;max-width:1280px}
+aside h2{font-size:14.5px;margin:0 0 6px;padding-bottom:4px;border-bottom:2px solid #aa5555}aside section{margin-bottom:24px}
+aside input,aside select{width:100%;border:1px solid #909090;background:#fff;padding:8px;min-height:42px;border-radius:0}
+.cats button{display:flex;justify-content:space-between;width:100%;background:none;border:0;border-bottom:1px dotted #909090;padding:9px 6px;text-align:left;cursor:pointer;color:#c21212}.cats button[aria-pressed=true]{background:#aa5555;color:#fff}
+.gr{display:grid;grid-template-columns:repeat(10,1fr);border:1px solid #909090}.gr button{border:0;border-right:1px solid #909090;background:#fff;padding:9px 0;cursor:pointer;font-size:13px}.gr button:last-child{border:0}.gr button.in{background:#303030;color:#fff}.gr button[aria-pressed=true]{background:#c21212;color:#fff}
+#gtext{margin:8px 0 0;font-size:13px;min-height:3.4em}
+#count{margin:0 0 8px}#msg{font-weight:700}#msg:empty{display:none}
+table.g{border-collapse:collapse;width:100%}table.g th,table.g td{border:1px solid #909090;padding:10px 12px;text-align:left;vertical-align:middle}table.g thead th{background:#ecc9c9;font-size:13px;white-space:nowrap}
+table.g tbody tr:nth-child(even){background:#f4f4f4}table.g h3{font-size:15px;margin:0;line-height:1.5}table.g .n{margin:3px 0 0;font-size:13px}.pz{white-space:nowrap;text-align:right!important;font-size:16px}.dn{display:block;font-size:12px;color:#c21212}
+.m{display:flex;gap:2px;margin-top:4px}.m i{width:7px;height:15px;border:1px solid #909090}.m i.o{background:#303030;border-color:#303030}.ev,.ty{white-space:nowrap}
+input[type=checkbox]{accent-color:#c21212}
+.locked{position:relative}.locked .lockmsg{position:absolute;inset:0;justify-content:center}.locked .lockmsg div{background:#ffffd8;border:1px solid #edcc26;padding:14px 22px;display:flex;gap:14px;align-items:center;font-weight:700}
+#cmp{margin:20px 0}#cmp h2{font-size:17px;margin:0 0 8px}#cmp th,#cmp td{border:1px solid #909090}#cmp th{background:#f4f4f4}
+#bar{background:#303030;color:#fff}#bar button{background:#c21212;color:#fff;border:0}#bar #clear{background:#808080}
+footer{padding:16px 24px 40px;font-size:12.5px;border-top:1px solid #c0c0c0}
+:focus-visible{outline:2px solid #003584;outline-offset:2px}
+@media(max-width:820px){.lay{grid-template-columns:minmax(0,1fr);padding:16px;gap:6px}aside section{margin-bottom:16px}.cats{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}#gtext{min-height:0}
+header,footer{padding-left:16px;padding-right:16px}table.g thead{display:none}table.g,table.g tbody{display:block}table.g tr{display:grid;grid-template-columns:minmax(0,1fr) auto;border:1px solid #909090;margin-bottom:-1px;padding:12px;gap:6px 12px}table.g td{border:0;padding:0}table.g .nm{grid-column:1/-1}table.g .ty{display:none}table.g .pz{grid-column:2;grid-row:2}table.g .ck{grid-column:1/-1}}
+</style></head><body>
+<div class="wm" aria-hidden="true"><span>見本</span></div>
+<p class="notice"><b>提案用の見本です。公式サイトではありません。</b><span>カメラのいわもと様の公式サイト（iwamoto-camera.com）の掲載内容から転記・要約（2026年12月26日時点）</span></p>
+<header><h1>カメラのいわもと ニコン在庫</h1><p>在庫ありの35点から、評価と値段でさがせます</p></header>
+<div class="lay"><aside><section><h2>評価</h2><div class="gr" id="gr" role="group" aria-label="この評価以上"></div><p id="gtext" aria-live="polite"></p></section>
+<section><h2>種類</h2><div class="cats" id="cats"></div></section><section><h2><label for="q">キーワード</label></h2><input id="q" type="search" placeholder="例: 50mm、元箱"></section>
+<section><h2><label for="sort">並び順</label></h2><select id="sort"><option value="">掲載順</option><option value="pa">価格の安い順</option><option value="pd">価格の高い順</option><option value="g">評価の高い順</option></select></section></aside>
+<main><p id="count" aria-live="polite"></p><table class="g"><thead><tr><th>商品名</th><th>種類</th><th>評価</th><th>価格</th><th>比較</th></tr></thead><tbody id="list"></tbody></table><section id="cmp" hidden aria-label="比較表"><h2>比較表</h2><table><tbody id="cmpT"></tbody></table><p class="lockmsg"><svg viewBox="0 0 20 24" width="20" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>この見本では1点だけ表示しています。残りは購入後に比較できます</p></section>
+<div class="locked"><table class="g bl" aria-hidden="true"><tbody id="dummy"></tbody></table><div class="lockmsg"><div><svg viewBox="0 0 20 24" width="20" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg><span>残り27点（全35点）<br>購入後に全商品を表示</span></div></div></div></main></div><div id="bar" hidden><span id="barText"></span><span id="msg" role="alert"></span><button id="openCmp">比較表を開く</button><button id="clear">選択を外す</button></div>
+<footer>価格は公式サイトの表示価格（内税）です。評価は公式サイトの10段階で、説明は要約です。種類の区分は見本用に付けました。中古品のため、実際の在庫は公式サイトでご確認ください。</footer>
+<script>const OPEN=[{"name": "NEW NIKON D850 with MB-D18", "price": 209500, "category": "カメラボディ", "feature": "実用品。外観に多少の使用感がある。撮影回数は約18,700回。充電器付き。", "attrs": {"評価": "5", "在庫": "有り"}}, {"name": "NIKON AF-S NIKKOR 50mm f1.4G", "price": 25000, "category": "レンズ", "feature": "フード、未記入の保証書、ポーチ付き。元箱入り。使用品のため多少のチリの混入がある。", "attrs": {"評価": "7", "在庫": "有り", "表示": "緊急値下げ品"}}, {"name": "NIKON A-NIKKOR-Q 135mm f3.5 (N.K.J)", "price": 6500, "category": "レンズ", "feature": "", "attrs": {"評価": "6", "在庫": "有り", "表示": "緊急値下げ品"}}, {"name": "NIKON A-NIKKOR 28mm f3.5 (N.K.J)", "price": 6500, "category": "レンズ", "feature": "実用品。", "attrs": {"評価": "5", "在庫": "有り", "表示": "緊急値下げ品"}}, {"name": "NIKON MICRO-NIKKOR-P Auto 55mm f3.5", "price": 4400, "category": "レンズ", "feature": "実用品。", "attrs": {"評価": "6", "在庫": "有り"}}, {"name": "NIKON Teleconverter TC-200 2X", "price": 3300, "category": "レンズ", "feature": "外観に多少の使用感があるが、光学系はきれい。前後のキャップ付き。", "attrs": {"評価": "6", "在庫": "有り"}}, {"name": "NIKON NIKONOS Ⅰ型 /w W-NIKKOR 35mm f2.5", "price": 19800, "category": "カメラボディ", "feature": "水中テストをしていないため、ジャンク扱い。", "attrs": {"評価": "1", "在庫": "有り"}}, {"name": "Nikon Gun Coupler AS-1 FOR F2", "price": 3630, "category": "アクセサリー", "feature": "新品のデッドストック。", "attrs": {"評価": "10", "在庫": "有り"}}];
+const $=s=>document.querySelector(s),yen=n=>n.toLocaleString('ja-JP');
+const LOCK='<svg viewBox="0 0 20 24" width="18" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>';
+const picked=[];
+function togglePick(i){const k=picked.indexOf(i);if(k>=0)picked.splice(k,1);else{if(picked.length>=3){$('#msg').textContent='比較できるのは3点までです。どれかを外してください。';return render()}picked.push(i)}
+ $('#msg').textContent='';render();bar()}
+function bar(){$('#bar').hidden=!picked.length;$('#barText').textContent=picked.length<2?`1点を選択中。あと1点選ぶと比べられます`:`${picked.length}点を選択中`;$('#openCmp').disabled=picked.length<2;if(picked.length<2)$('#cmp').hidden=true;else if(!$('#cmp').hidden)drawCmp()}
+function drawCmp(){const a=OPEN[picked[0]],n=picked.length-1;
+ const cell='<td class="lk"><span class="bl" aria-hidden="true">—</span></td>'.repeat(n);
+ $('#cmpT').innerHTML=`<tr><th scope="row">商品名</th><td><b>${a.name}</b></td>${'<td class="lk"><span class="bl" aria-hidden="true">商品名</span></td>'.repeat(n)}</tr><tr><th scope="row">価格</th><td>${yen(a.price)}円</td>${'<td class="lk"><span class="bl" aria-hidden="true">0,000円</span></td>'.repeat(n)}</tr>`+cmpRows(a).map(([k,v])=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${cell}</tr>`).join('')}
+document.addEventListener('change',e=>{const c=e.target.closest('[data-pick]');if(c)togglePick(+c.dataset.pick)});
+$('#openCmp').onclick=()=>{$('#msg').textContent='';drawCmp();$('#cmp').hidden=false;$('#cmp').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('#clear').onclick=()=>{picked.length=0;$('#msg').textContent='';render();bar()};
+const hit=(p,q)=>{const t=JSON.stringify(p).normalize('NFKC').toLowerCase();return q.normalize('NFKC').toLowerCase().split(/\s+/).every(w=>t.includes(w))};
+
+const G={1:'ジャンク品',2:'かなり使用感のある作動品',3:'使用感の多い完動品',4:'使用感の少ない完動品',5:'キズやスレが多少ある完動品',6:'美品',7:'新同品',8:'数回使った程度',9:'保証書なし、または日付記入あり',10:'完全新品'};
+let g=1,c='';const ev=p=>+p.attrs['評価'];const cats=['カメラボディ','レンズ','アクセサリー'];
+const m=n=>`<div class="m" aria-hidden="true">${Array.from({length:10},(_,k)=>`<i class="${k<n?'o':''}"></i>`).join('')}</div>`;
+function render(){const q=$('#q').value.trim(),s=$('#sort').value,base=OPEN.map((p,i)=>i).filter(i=>(!q||hit(OPEN[i],q))&&ev(OPEN[i])>=g);
+ $('#gr').innerHTML=Object.keys(G).map(k=>`<button class="${+k>g?'in':''}" aria-pressed="${+k===g}" data-g="${k}" aria-label="評価${k}以上">${k}</button>`).join('');
+ $('#gtext').textContent=g===1?'数字を押すと、その評価以上にしぼれます。1はジャンク品、10は完全新品です。':`評価${g}以上。${g}は「${G[g]}」です。`;
+ $('#cats').innerHTML=['',...cats].map(k=>`<button aria-pressed="${k===c}" data-c="${k}"><span>${k||'すべて'}</span><span>${base.filter(i=>!k||OPEN[i].category===k).length}</span></button>`).join('');
+ const v=base.filter(i=>!c||OPEN[i].category===c),f={pa:(a,b)=>OPEN[a].price-OPEN[b].price,pd:(a,b)=>OPEN[b].price-OPEN[a].price,g:(a,b)=>ev(OPEN[b])-ev(OPEN[a])}[s];if(f)v.sort(f);
+ $('#count').textContent=`見本の8点のうち${v.length}点を表示`;
+ $('#list').innerHTML=v.map(i=>{const p=OPEN[i],a=p.attrs;return `<tr><td class="nm"><h3>${p.name}</h3>${p.feature?`<p class="n">${p.feature}</p>`:''}</td><td class="ty">${p.category}</td><td class="ev">${a['評価']}　${G[ev(p)]}${m(ev(p))}</td><td class="pz">${a['表示']?`<span class="dn">${a['表示']}</span>`:''}${yen(p.price)}円</td><td class="ck"><label class="pick"><input type="checkbox" data-pick="${i}" ${picked.includes(i)?'checked':''}>比べる</label></td></tr>`}).join('')||'<tr><td class="nm">見本の8点には見つかりませんでした。評価を下げるか、種類を「すべて」に戻してください。</td></tr>'}
+const cmpRows=p=>[['種類',p.category],['評価',p.attrs['評価']+'（'+G[ev(p)]+'）'],['備考',p.feature],['在庫',p.attrs['在庫']]];
+$('#gr').onclick=e=>{const b=e.target.closest('button');if(b){g=+b.dataset.g;render();$(`[data-g="${g}"]`).focus()}};
+$('#cats').onclick=e=>{const b=e.target.closest('button');if(b){c=b.dataset.c;render();$(`[data-c="${c}"]`).focus()}};
+$('#q').oninput=$('#sort').onchange=()=>render();
+$('#dummy').innerHTML=`<tr><td class="nm"><h3>商品名</h3><p class="n">商品の説明がここに入ります</p></td><td class="ty">—</td><td class="ev">0${m(5)}</td><td class="pz">0,000円</td><td class="ck">比べる</td></tr>`.repeat(5);
+
+render();</script></body></html>

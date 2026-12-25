@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>【提案用見本・鍵付き】25cmからの靴を足幅で選ぶ｜Shoe maison -Real Walk-</title>
+<style>*{box-sizing:border-box}body{margin:0;-webkit-text-size-adjust:100%}button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
+.wm{position:fixed;inset:0;z-index:50;pointer-events:none;display:grid;place-items:center;overflow:hidden}.wm span{font-size:min(38vw,400px);font-weight:700;transform:rotate(-30deg);opacity:.06;white-space:nowrap;letter-spacing:.1em}
+.bl{filter:blur(7px);user-select:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+label.pick{cursor:pointer;display:inline-flex;gap:.5em;align-items:center;min-height:36px;white-space:nowrap}input[type=checkbox]{width:18px;height:18px;margin:0}
+#cmp{overflow-x:auto}#cmp table{border-collapse:collapse;width:100%;min-width:320px;table-layout:fixed}#cmp th,#cmp td{text-align:left;vertical-align:top;padding:10px 12px;overflow-wrap:anywhere}#cmp th{width:27%;font-weight:500}
+#bar{position:sticky;bottom:0;z-index:40;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 16px}#bar button{padding:8px 16px;cursor:pointer;min-height:40px}#bar button:disabled{opacity:.45;cursor:default}
+.lockmsg{display:flex;gap:12px;align-items:center}.lockmsg svg{flex-shrink:0}
+
+body{background:#f6f1e9;color:#2e2620;font:15px/1.75 "Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}
+.notice{margin:0;background:#3a2d24;color:#f6f1e9;padding:9px 20px;font-size:13px;display:flex;flex-wrap:wrap;gap:0 18px}
+header{border-bottom:1px solid #d8cbb8;padding:30px 20px 18px;max-width:1120px;margin:0 auto}
+.shop{margin:0;font-size:13px;letter-spacing:.18em;color:#8a6d4f}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(24px,4vw,34px);font-weight:600;margin:4px 0 8px;line-height:1.45}
+.lead{margin:0;max-width:38em}
+.ruler{display:flex;gap:0;margin-top:18px;border-top:2px solid #3a2d24;max-width:560px}
+.ruler span{flex:1;font-size:12.5px;padding-top:5px;border-left:1px solid #b39b7d;padding-left:6px}
+main{max-width:1120px;margin:0 auto;padding:22px 20px 10px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;align-items:start}
+aside{position:sticky;top:16px}
+aside label{display:block;margin-bottom:14px;font-size:13px}
+aside input,aside select{width:100%;margin-top:4px;padding:9px 10px;border:1px solid #b39b7d;background:#fff;border-radius:2px;min-height:44px}
+#chips{display:flex;flex-direction:column;gap:2px}
+#chips button{text-align:left;background:none;border:0;border-left:3px solid transparent;padding:8px 10px;cursor:pointer;min-height:42px}
+#chips button[aria-pressed=true]{border-left-color:#8a6d4f;background:#fff;font-weight:700}
+#chips b{float:right;font-weight:500;color:#8a6d4f}
+#count{margin:0 0 12px;font-size:13.5px;color:#6b5844}
+#list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:#fff;border:1px solid #e0d3bf;padding:18px}
+.card .cat{margin:0;font-size:12px;letter-spacing:.12em;color:#8a6d4f}
+.card h3{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:17px;line-height:1.55;margin:4px 0 6px;font-weight:600}
+.card p{margin:0 0 10px;font-size:14px}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin:0 0 12px;font-size:13px;border-top:1px solid #eee3d2;padding-top:10px}
+.card dt{color:#8a6d4f}.card dd{margin:0}
+.card .foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #eee3d2;padding-top:10px}
+.pr{font-size:19px;font-weight:700}
+input[type=checkbox]{accent-color:#8a6d4f}
+#cmp{grid-column:1/-1;background:#fff;border:1px solid #e0d3bf;padding:20px}
+#cmp h2{font-family:"Hiragino Mincho ProN",serif;margin:0 0 8px;font-size:20px}
+#cmp tr{border-top:1px solid #eee3d2}
+.locked{grid-column:1/-1;position:relative}
+.locked .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.locked .card{min-height:150px}
+.locked>.lockmsg{position:absolute;inset:0;justify-content:center;z-index:2}
+.locked>.lockmsg div{background:#fff;border:2px solid #3a2d24;padding:16px 24px;display:flex;gap:14px;align-items:center;font-weight:700}
+#bar{background:#3a2d24;color:#f6f1e9}#bar button{background:#8a6d4f;color:#fff;border:0;border-radius:2px}#bar #clear{background:none;text-decoration:underline}
+footer{max-width:1120px;margin:0 auto;padding:18px 20px 40px;font-size:13px;color:#6b5844}
+:focus-visible{outline:2px solid #8a6d4f;outline-offset:2px}
+@media(max-width:760px){main{grid-template-columns:1fr;padding:18px 16px}aside{position:static}#chips{flex-direction:row;flex-wrap:wrap}#chips button{border-left:0;border-bottom:3px solid transparent;padding:8px 10px}#chips button[aria-pressed=true]{border-bottom-color:#8a6d4f}#chips b{float:none;margin-left:6px}#list,.locked .grid{grid-template-columns:1fr}header{padding:24px 16px 14px}}
+</style></head><body>
+<div class="wm" aria-hidden="true"><span>見本</span></div>
+<p class="notice"><b>提案用の見本です。公式サイトではありません。</b><span>Shoe maison様の公式サイト・オンラインストア（shoemaison.stores.jp）の掲載内容から転記・要約（2026年12月26日時点）</span></p>
+<header><p class="shop">SHOE MAISON -REAL WALK-　広島市中区本川町</p><h1>25cmからの靴を、足幅で選ぶ</h1>
+<p class="lead">大きいサイズ（25〜27.5cm）の婦人靴専門店の商品を、種類・足幅・価格で絞り込める見本です。細足向けから3E幅ゆったりまで、足に合う一足を探せます。</p>
+<div class="ruler" aria-hidden="true"><span>25.0</span><span>25.5</span><span>26.0</span><span>26.5</span><span>27.0</span><span>27.5cm</span></div></header>
+<main><aside><label>キーワード<input id="q" type="search" placeholder="例: パンプス 3E"></label>
+<label>並び替え<select id="sort"><option value="">掲載順</option><option value="pa">価格の安い順</option><option value="pd">価格の高い順</option></select></label>
+<div id="chips" role="group" aria-label="種類でしぼる"></div></aside>
+<div><p id="count" aria-live="polite"></p><div id="list"></div></div>
+<section id="cmp" hidden aria-label="比較表"><h2>比較表</h2><table><tbody id="cmpT"></tbody></table><p class="lockmsg"><svg viewBox="0 0 20 24" width="20" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>この見本では1点だけ表示しています。残りは購入後に比較できます</p></section>
+<div class="locked"><div class="grid bl" aria-hidden="true"><div class="card"><p class="cat">種類</p><h3>商品名がここに入ります</h3><p>商品の説明がここに入ります</p><div class="foot"><span class="pr">00,000円</span></div></div><div class="card"><p class="cat">種類</p><h3>商品名がここに入ります</h3><p>商品の説明がここに入ります</p><div class="foot"><span class="pr">00,000円</span></div></div><div class="card"><p class="cat">種類</p><h3>商品名がここに入ります</h3><p>商品の説明がここに入ります</p><div class="foot"><span class="pr">00,000円</span></div></div><div class="card"><p class="cat">種類</p><h3>商品名がここに入ります</h3><p>商品の説明がここに入ります</p><div class="foot"><span class="pr">00,000円</span></div></div></div><div class="lockmsg"><div><svg viewBox="0 0 20 24" width="22" height="26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg><span>残り82点（全90点）<br>購入後に全商品を表示</span></div></div></div>
+</main><div id="bar" hidden><span id="barText"></span><span id="msg" role="alert"></span><button id="openCmp">比較表を開く</button><button id="clear">選択を外す</button></div>
+<footer>価格はオンラインストア掲載価格です。空欄の「—」は、掲載ページに記載が見つからなかった項目です。サイズ・在庫は変動します。</footer>
+<script>const OPEN=[{"name": "超絶フィット細足スニーカー ホワイト/シルバー", "price": 31900, "category": "スニーカー・カジュアル", "feature": "細身の足の方向けのスニーカー。クッション性インソールで、細足・幅狭でも靴の中で足が動きにくい木型です。", "attrs": {"サイズ展開": "25〜27.5cm", "足幅の目安": "細足・幅狭向け", "生産地": ""}}, {"name": "スクエアトゥ ベルトパンプス ブラック", "price": 25300, "category": "パンプス", "feature": "つま先がスクエアタイプで指先が楽なベルトパンプス。ヒール2cmのウェッジソールで、ソールは軽量タイプです。", "attrs": {"サイズ展開": "25〜26.5cm", "ヒール": "2cm（ウェッジ）", "生産地": ""}}, {"name": "つま先楽ちん ベルトパンプス", "price": 26400, "category": "パンプス", "feature": "オーバル型でつま先が楽な、ブラックのベルトパンプス。取り外せるシルバーのアクセント付きで、靴幅は普通です。", "attrs": {"サイズ展開": "25〜26.5cm", "足幅の目安": "普通（幅広はワンサイズ上）", "生産地": "ポルトガル製"}}, {"name": "滑りにくいスリッポンシューズ", "price": 18700, "category": "スニーカー・カジュアル", "feature": "柔らかいレザーで足なじみの良い靴。グリップ力が高く、濡れた路面でも大丈夫な日本製です。", "attrs": {"サイズ展開": "25〜26cm", "足幅の目安": "", "生産地": "日本製"}}, {"name": "3E幅ゆったりウェッジソールパンプス ブラック", "price": 19800, "category": "パンプス", "feature": "ウェッジソールで安定感のあるパンプス。3Eで幅もゆったりした日本製です。", "attrs": {"サイズ展開": "25〜27.5cm", "足幅の目安": "3E", "ヒール": "3cm", "生産地": "日本製"}}, {"name": "バレエシューズ ブラックレザー", "price": 15400, "category": "パンプス", "feature": "日本製のバレエシューズ。シンプルなデザインでリピーターが多い人気のパンプスです。", "attrs": {"サイズ展開": "25〜27.5cm", "足幅の目安": "3E", "ヒール": "0.5cm", "生産地": "日本製"}}, {"name": "バックファスナー ミドルブーツ ブラック", "price": 38500, "category": "ブーツ", "feature": "ファスナーが特徴的なミドルブーツ。ブルー味の強いブラックで、ヒールは低め、レザーは柔らかめです。", "attrs": {"サイズ展開": "25〜26cm", "ヒール": "低め", "生産地": ""}}, {"name": "レザースニーカー ホワイト", "price": 34100, "category": "スニーカー・カジュアル", "feature": "ソフトレザーで足へのフィット感が高い人気のスニーカーです。", "attrs": {"サイズ展開": "25〜26.5cm", "足幅の目安": "", "生産地": ""}}];const CATS=["パンプス", "スニーカー・カジュアル", "ブーツ", "靴下", "お手入れ用品"];
+
+function card(p,i){return '<article class="card"><p class="cat">'+p.category+'</p><h3>'+p.name+'</h3><p>'+p.feature+'</p><dl>'+Object.entries(p.attrs).map(([k,v])=>'<dt>'+k+'</dt><dd>'+(v||'—')+'</dd>').join('')+'</dl><div class="foot"><span class="pr">'+yen(p.price)+'</span><label class="pick"><input type="checkbox" data-pick="'+i+'" '+(picked.includes(i)?'checked':'')+'>比べる</label></div></article>'}
+
+
+const $=s=>document.querySelector(s),yen=n=>n==null?'—':n.toLocaleString('ja-JP')+'円';
+const LOCK='<svg viewBox="0 0 20 24" width="18" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>';
+const picked=[];let cat='';
+function togglePick(i){const k=picked.indexOf(i);if(k>=0)picked.splice(k,1);else{if(picked.length>=3){$('#msg').textContent='比較できるのは3点までです。どれかを外してください。';return render()}picked.push(i)}$('#msg').textContent='';render();bar()}
+function bar(){$('#bar').hidden=!picked.length;$('#barText').textContent=picked.length<2?'1点を選択中。あと1点選ぶと比べられます':picked.length+'点を選択中';$('#openCmp').disabled=picked.length<2;if(picked.length<2)$('#cmp').hidden=true;else if(!$('#cmp').hidden)drawCmp()}
+function drawCmp(){const a=OPEN[picked[0]],n=picked.length-1;const dummy='<td><span class="bl" aria-hidden="true">———</span></td>'.repeat(n);
+ $('#cmpT').innerHTML='<tr><th scope="row">商品名</th><td><b>'+a.name+'</b></td>'+'<td><span class="bl" aria-hidden="true">商品名が入ります</span></td>'.repeat(n)+'</tr><tr><th scope="row">価格</th><td>'+yen(a.price)+'</td>'+'<td><span class="bl" aria-hidden="true">0,000円</span></td>'.repeat(n)+'</tr><tr><th scope="row">種類</th><td>'+a.category+'</td>'+dummy+'</tr>'+Object.entries(a.attrs).map(([k,v])=>'<tr><th scope="row">'+k+'</th><td>'+(v||'—')+'</td>'+dummy+'</tr>').join('')}
+document.addEventListener('change',e=>{const c=e.target.closest('[data-pick]');if(c)togglePick(+c.dataset.pick)});
+$('#openCmp').onclick=()=>{$('#msg').textContent='';drawCmp();$('#cmp').hidden=false;$('#cmp').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('#clear').onclick=()=>{picked.length=0;$('#msg').textContent='';render();bar()};
+const hit=(p,q)=>{const t=JSON.stringify(p).normalize('NFKC').toLowerCase();return q.normalize('NFKC').toLowerCase().split(/\s+/).filter(Boolean).every(w=>t.includes(w))};
+function render(){const q=$('#q').value.trim(),s=$('#sort').value;const base=OPEN.map((p,i)=>i).filter(i=>!q||hit(OPEN[i],q));
+ $('#chips').innerHTML=['',...CATS].map(c=>'<button aria-pressed="'+(c===cat)+'" data-c="'+c+'">'+(c||'すべて')+'<b>'+base.filter(i=>!c||OPEN[i].category===c).length+'</b></button>').join('');
+ let vis=base.filter(i=>!cat||OPEN[i].category===cat);
+ if(s==='pa')vis.sort((a,b)=>(OPEN[a].price??1e12)-(OPEN[b].price??1e12));if(s==='pd')vis.sort((a,b)=>(OPEN[b].price??-1)-(OPEN[a].price??-1));
+ $('#count').textContent='見本の8点のうち'+vis.length+'点を表示';
+ $('#list').innerHTML=vis.map(i=>card(OPEN[i],i)).join('')||'<p class="none">見本の8点には見つかりませんでした。言葉を短くするか、「すべて」に戻してください。</p>'}
+$('#q').oninput=$('#sort').onchange=()=>render();
+$('#chips').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;render();document.querySelector('[data-c="'+cat+'"]').focus()}};
+render();
+</script></body></html>

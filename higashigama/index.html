@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>【提案用見本・鍵付き】絵柄と口径で選ぶ砥部焼｜東窯 HIGASHIGAMA</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1ea;color:#22252a;font:15px/1.75 "Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;-webkit-text-size-adjust:100%}
+button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
+.wm{position:fixed;inset:0;z-index:50;pointer-events:none;display:grid;place-items:center;overflow:hidden}
+.wm span{font-size:min(38vw,380px);font-weight:700;transform:rotate(-30deg);opacity:.06;white-space:nowrap;letter-spacing:.12em;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+.bl{filter:blur(7px);user-select:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.notice{margin:0;background:#1d3557;color:#fff;padding:9px 20px;font-size:13px;display:flex;flex-wrap:wrap;gap:0 18px}
+.w{max-width:1020px;margin:0 auto;padding:0 20px}
+header{background:#fdfcf8;border-bottom:3px double #1d3557;padding:30px 0 22px}
+.shop{margin:0;letter-spacing:.35em;font-size:13px;color:#1d3557}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:600;font-size:clamp(24px,4vw,36px);line-height:1.45;margin:6px 0 8px}
+.lead{max-width:38em;margin:0;color:#3c4148}
+.lead b{color:#8a6d1f}
+.tools{display:grid;grid-template-columns:1fr auto;gap:12px 18px;padding:22px 0 12px}
+.tools input,.tools select{background:#fff;border:1px solid #9aa3ad;padding:9px 12px;width:100%;min-height:44px;border-radius:2px}
+.chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0;border-top:1px solid #c9c2b2;border-bottom:1px solid #c9c2b2}
+.chips button{background:none;border:0;border-right:1px solid #ddd6c6;padding:9px 16px;cursor:pointer;min-height:42px}
+.chips button[aria-pressed=true]{background:#1d3557;color:#fff;font-weight:700}
+.chips b{font-weight:500;margin-left:6px;font-size:13px}
+#count{margin:0 0 8px;color:#3c4148}#msg{font-weight:700;color:#8a2b2b}#msg:empty{display:none}
+.row{display:grid;grid-template-columns:118px minmax(0,1fr) 230px 118px;gap:20px;background:#fdfcf8;border:1px solid #ddd6c6;border-left:4px solid #1d3557;padding:18px 20px;margin-bottom:10px;align-items:center}
+.rim{text-align:center;color:#1d3557;font-size:12.5px}
+.rim svg{display:block;margin:0 auto 4px;max-width:100%;height:auto}
+.row h3{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:17px;margin:0;line-height:1.5}
+.row p{margin:3px 0 0}
+.ser{font-size:13px;color:#5a6068;letter-spacing:.08em}
+.row dl{display:grid;grid-template-columns:auto 1fr;gap:0 12px;margin:0;font-size:13.5px}
+.row dt{color:#5a6068}.row dd{margin:0}
+.pr{text-align:right;font-size:21px;font-weight:700;white-space:nowrap}
+.pr small{font-size:12px;font-weight:400;color:#5a6068}
+label.pick{cursor:pointer;display:flex;gap:.45em;align-items:center;justify-content:flex-end;min-height:36px;font-size:13.5px;font-weight:400}
+input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:#1d3557}
+.locked{position:relative;margin-top:10px}
+.locked .row{border-left-color:#b8b0a0}
+.lockmsg{display:flex;gap:12px;align-items:center}
+.locked .lockmsg{position:absolute;inset:0;justify-content:center;z-index:2;margin:0;padding:12px}
+.locked .lockmsg div{background:#fdfcf8;border:2px solid #1d3557;padding:16px 24px;display:flex;gap:14px;align-items:center;font-weight:700;text-align:left}
+#cmp{background:#fdfcf8;border:1px solid #ddd6c6;padding:20px 24px;margin:20px 0;overflow-x:auto}
+#cmp h2{margin:0 0 8px;font-size:19px;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+#cmp table{border-collapse:collapse;width:100%;min-width:320px;table-layout:fixed}
+#cmp th,#cmp td{text-align:left;vertical-align:top;padding:9px 12px;border-top:1px solid #e3ddce;overflow-wrap:anywhere}
+#cmp th{width:26%;font-weight:500;color:#5a6068}
+#bar{position:sticky;bottom:0;z-index:40;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 16px;background:#1d3557;color:#fff}
+#bar button{padding:8px 16px;cursor:pointer;min-height:40px;background:#c9a227;color:#1d1d1d;border:0;border-radius:2px;font-weight:700}
+#bar button:disabled{opacity:.45;cursor:default}
+#bar #clear{background:none;color:#fff;text-decoration:underline;font-weight:400}
+footer{padding:24px 0 40px;font-size:13px;color:#5a6068}
+:focus-visible{outline:2px solid #c9a227;outline-offset:2px}
+@media(max-width:760px){.w{padding:0 14px}.tools{grid-template-columns:1fr}.row{grid-template-columns:76px minmax(0,1fr);gap:8px 14px;padding:15px 14px}.row dl,.pr{grid-column:2}.pr{text-align:left;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}.chips button{padding:8px 11px}#cmp{padding:16px 12px}#cmp th,#cmp td{padding:8px 6px;font-size:13.5px}}
+</style></head><body>
+<div class="wm" aria-hidden="true"><span>見本</span></div>
+<p class="notice"><b>提案用の見本です。公式サイトではありません。</b><span>東窯 HIGASHIGAMA様の公式オンラインストア（higashigama.stores.jp）の掲載内容から転記・要約（2026年12月26日時点）</span></p>
+<header><div class="w"><p class="shop">東窯　HIGASHIGAMA</p><h1>絵柄で選んで、口径で確かめる</h1>
+<p class="lead">砥部焼のうつわを、器の形と絵柄、口径の大きさで比べられる見本です。左の丸は<b>口径を実寸比で描いたもの</b>で、食卓に置いたときの大きさの目安になります。価格は税込表示です。</p></div></header>
+<main class="w">
+<div class="tools"><label><span class="sr">キーワードで探す</span><input id="q" type="search" placeholder="絵柄・器の形で探す（例：花小鉢）"></label>
+<label><span class="sr">並び替え</span><select id="sort"><option value="">掲載順</option><option value="pa">価格の安い順</option><option value="pd">価格の高い順</option><option value="dia">口径の大きい順</option></select></label>
+<div class="chips" id="chips" role="group" aria-label="器の形でしぼる"></div></div>
+<p id="count" aria-live="polite"></p><p id="msg" role="alert"></p><div id="list"></div>
+<section id="cmp" hidden aria-label="比較表"><h2>比較表</h2><table><tbody id="cmpT"></tbody></table>
+<p class="lockmsg"><svg viewBox="0 0 20 24" width="18" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>この見本では1点だけ表示しています。残りは購入後に比較できます</p></section>
+<div class="locked" id="locked"></div></main>
+<div id="bar" hidden><span id="barText"></span><button id="openCmp">比較表を開く</button><button id="clear">選択を外す</button></div>
+<footer class="w">「—」は公式ページに記載が見つからなかった項目です。手描きのため個体差があると公式ページに案内されています。在庫・価格は確認時点の表示で、変わる場合があります。</footer>
+<script>
+const OPEN=[{"name": "P.S.ブルー/サラダボウルS", "price": 2970, "category": "サラダボウルS", "feature": "デザートやミニサラダ、取り皿に。底が平たく倒れにくく、両手に収まる大きさで子どものご飯用にも勧められています。", "attrs": {"シリーズ／絵柄": "P.S.ブルー", "口径": "12.4cm", "高さ": "5cm", "容量": "", "素材": "磁器", "食洗機": "○", "電子レンジ": "×（金彩）", "状態": "販売中（残り2点表示）"}}, {"name": "ハシビロコウ/マグカップM", "price": 3850, "category": "マグカップM", "feature": "「動かない鳥」ハシビロコウを描いたシリーズ。指四本で握れる大きめのハンドルで、お茶やコーヒー向けです。", "attrs": {"シリーズ／絵柄": "ハシビロコウ", "口径": "8.5cm", "高さ": "9.5cm", "容量": "300ml（すり切り）", "素材": "磁器", "食洗機": "○", "電子レンジ": "×（金彩）", "状態": "販売中"}}, {"name": "レモン/花小鉢", "price": 3960, "category": "花小鉢", "feature": "汁気のある料理やサラダ、おかず、デザートまで使える取り皿。直径16cmで取り分けやすい大きさです。", "attrs": {"シリーズ／絵柄": "レモン", "口径": "16cm", "高さ": "4.5cm", "容量": "", "素材": "磁器", "食洗機": "○", "電子レンジ": "×（金彩）", "状態": "販売中（残り2点表示）"}}, {"name": "PSブルー/ビアカップ・タンブラー", "price": 3300, "category": "ビアカップ・タンブラー", "feature": "コップとしてはもちろん、ビアカップや焼酎コップにも勧められている磁器のタンブラーです。", "attrs": {"シリーズ／絵柄": "PSブルー", "口径": "8cm", "高さ": "11cm", "容量": "300ml（すり切り）", "素材": "磁器", "食洗機": "○", "電子レンジ": "×", "状態": "販売中（残り3点表示）"}}, {"name": "ライトフルール/茶碗", "price": 3630, "category": "茶碗", "feature": "口径12cm・高さ6.5cmで手に馴染む大きさの茶碗。柄を選んで食卓を彩る一品として紹介されています。", "attrs": {"シリーズ／絵柄": "ライトフルール", "口径": "12cm", "高さ": "6.5cm", "容量": "", "素材": "磁器", "食洗機": "○", "電子レンジ": "×", "状態": "販売中"}}, {"name": "Blue Opium/コーヒードリッパー", "price": 6800, "category": "コーヒードリッパー", "feature": "東窯オリジナルの磁器ドリッパー。ポットやマグカップ、カップとソーサーに対応し、市販の紙フィルターを使います（ドリッパー単体販売）。", "attrs": {"シリーズ／絵柄": "Blue Opium", "口径": "S 約9.5cm／L 11cm", "高さ": "S 約6.5cm／L 約7.5cm", "容量": "対応口径 S 6〜9cm／L 6〜10cm", "素材": "磁器", "食洗機": "○", "電子レンジ": "×（金彩）", "状態": "販売中（L残り2点表示）", "価格帯": "S ¥6,800／L ¥9,350"}}, {"name": "ワイルドストロベリー/花小鉢", "price": 3960, "category": "花小鉢", "feature": "サラダやおかず、デザートに使える直径16cmの取り皿。手描きのため個体差があり、一点ものの魅力がうたわれています。", "attrs": {"シリーズ／絵柄": "ワイルドストロベリー", "口径": "16cm", "高さ": "4.5cm", "容量": "", "素材": "磁器", "食洗機": "○", "電子レンジ": "×（金彩）", "状態": "販売中（残り2点表示）"}}, {"name": "ミモザ/ビアカップ・タンブラー", "price": 3300, "category": "ビアカップ・タンブラー", "feature": "コップ、ビアカップ、焼酎コップに使える磁器のタンブラー。容量300mlで日常の飲みものに合わせやすい大きさです。", "attrs": {"シリーズ／絵柄": "ミモザ", "口径": "8cm", "高さ": "11cm", "容量": "300ml（すり切り）", "素材": "磁器", "食洗機": "○", "電子レンジ": "×", "状態": "販売中（残り3点表示）"}}];
+const TOTAL=99;
+const $=s=>document.querySelector(s),yen=n=>n.toLocaleString('ja-JP');
+const LOCK='<svg viewBox="0 0 20 24" width="18" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>';
+const dia=p=>{const m=(p.attrs['口径']||'').match(/[\d.]+/);return m?parseFloat(m[0]):0};
+const rim=p=>{const d=dia(p),r=Math.max(14,Math.min(52,d*3.4));return `<svg width="112" height="112" viewBox="0 0 112 112" aria-hidden="true"><circle cx="56" cy="56" r="${r}" fill="#fff" stroke="#1d3557" stroke-width="1.6"/><circle cx="56" cy="56" r="${r*0.72}" fill="none" stroke="#7d9bbd" stroke-width="1.2" stroke-dasharray="3 4"/></svg>口径 ${p.attrs['口径']||'—'}`};
+const picked=[];let cat='';
+const hit=(p,q)=>{const t=JSON.stringify(p).normalize('NFKC').toLowerCase();return q.normalize('NFKC').toLowerCase().split(/\s+/).every(w=>t.includes(w))};
+function togglePick(i){const k=picked.indexOf(i);if(k>=0)picked.splice(k,1);else{if(picked.length>=3){$('#msg').textContent='比較できるのは3点までです。どれかを外してください。';render();return}picked.push(i)}$('#msg').textContent='';render();bar()}
+function bar(){$('#bar').hidden=!picked.length;$('#barText').textContent=picked.length<2?'1点を選択中。あと1点選ぶと比べられます':picked.length+'点を選択中';$('#openCmp').disabled=picked.length<2;if(picked.length<2)$('#cmp').hidden=true;else if(!$('#cmp').hidden)drawCmp()}
+const cmpRows=p=>[['器の形',p.category],...Object.entries(p.attrs)];
+function drawCmp(){const a=OPEN[picked[0]],n=picked.length-1;
+ const cell='<td><span class="bl" aria-hidden="true">—</span></td>'.repeat(n);
+ $('#cmpT').innerHTML=`<tr><th scope="row">商品名</th><td><b>${a.name}</b></td>${'<td><span class="bl" aria-hidden="true">商品名</span></td>'.repeat(n)}</tr><tr><th scope="row">価格</th><td>${yen(a.price)}円${a.attrs['価格帯']?'〜':''}</td>${'<td><span class="bl" aria-hidden="true">0,000円</span></td>'.repeat(n)}</tr>`+cmpRows(a).map(([k,v])=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${cell}</tr>`).join('')}
+document.addEventListener('change',e=>{const c=e.target.closest('[data-pick]');if(c)togglePick(+c.dataset.pick)});
+$('#openCmp').onclick=()=>{$('#msg').textContent='';drawCmp();$('#cmp').hidden=false;$('#cmp').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('#clear').onclick=()=>{picked.length=0;$('#msg').textContent='';render();bar()};
+function render(){const q=$('#q').value.trim(),s=$('#sort').value;
+ const base=OPEN.map((p,i)=>i).filter(i=>!q||hit(OPEN[i],q));
+ const cats=[...new Set(OPEN.map(p=>p.category))];
+ $('#chips').innerHTML=['',...cats].map(c=>`<button aria-pressed="${c===cat}" data-c="${c}">${c||'すべて'}<b>${base.filter(i=>!c||OPEN[i].category===c).length}</b></button>`).join('');
+ let vis=base.filter(i=>!cat||OPEN[i].category===cat);
+ const f={pa:(a,b)=>OPEN[a].price-OPEN[b].price,pd:(a,b)=>OPEN[b].price-OPEN[a].price,dia:(a,b)=>dia(OPEN[b])-dia(OPEN[a])}[s];if(f)vis=[...vis].sort(f);
+ $('#count').textContent=`見本の8点のうち${vis.length}点を表示（全${TOTAL}点）`;
+ $('#list').innerHTML=vis.map(i=>{const p=OPEN[i],a=p.attrs;return `<article class="row"><div class="rim">${rim(p)}</div><div><p class="ser">${a['シリーズ／絵柄']}</p><h3>${p.name}</h3><p>${p.feature}</p></div><dl><dt>器の形</dt><dd>${p.category}</dd><dt>高さ</dt><dd>${a['高さ']||'—'}</dd><dt>容量</dt><dd>${a['容量']||'—'}</dd><dt>食洗機</dt><dd>${a['食洗機']||'—'}</dd><dt>電子レンジ</dt><dd>${a['電子レンジ']||'—'}</dd></dl><div class="pr"><span>${yen(p.price)}<small> 円${a['価格帯']?'〜（'+a['価格帯']+'）':''}</small></span><label class="pick"><input type="checkbox" data-pick="${i}" ${picked.includes(i)?'checked':''}>比べる</label></div></article>`}).join('')||'<p>見本の8点には見つかりませんでした。言葉を短くするか、「すべて」に戻してください。</p>'}
+$('#q').oninput=$('#sort').onchange=()=>render();
+$('#chips').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;render();const n=document.querySelector(`[data-c="${cat}"]`);if(n)n.focus()}};
+$('#locked').innerHTML=`<div class="bl" aria-hidden="true">${`<div class="row"><div class="rim">口径 —</div><div><p class="ser">絵柄</p><h3>商品名</h3><p>商品の説明がここに入ります</p></div><dl><dt>器の形</dt><dd>—</dd><dt>高さ</dt><dd>—</dd></dl><div class="pr">0,000円</div></div>`.repeat(4)}</div><div class="lockmsg"><div>${LOCK}<span>残り${TOTAL-8}点（全${TOTAL}点）<br>購入後に全商品を表示</span></div></div>`;
+render();
+</script></body></html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>【提案用見本・鍵付き】津末サイクル 取扱車種をさがす</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4f2;color:#1c1e20;font:15px/1.7 "Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}
+.wm{position:fixed;inset:0;z-index:50;pointer-events:none;display:grid;place-items:center;overflow:hidden}
+.wm span{font-size:min(36vw,380px);font-weight:700;transform:rotate(-28deg);opacity:.06;letter-spacing:.12em;white-space:nowrap}
+.notice{background:#17191c;color:#fff;padding:8px 18px;font-size:13px}
+header{background:#fff;border-bottom:4px solid #b3232a;padding:26px 18px 18px}
+.wrap{max-width:1040px;margin:0 auto}
+.shop{margin:0;font-size:13px;letter-spacing:.18em;color:#b3232a;font-weight:700}
+h1{margin:4px 0 8px;font-size:clamp(24px,4vw,36px);line-height:1.35}
+.lead{margin:0;max-width:44em;color:#3c4043}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.controls label{font-size:13px;font-weight:700}
+input,select{font:inherit;padding:7px 9px;border:1px solid #9aa0a3;border-radius:2px;background:#fff;min-height:38px}
+#q{min-width:min(280px,80vw)}
+.count{font-size:13px;color:#555;margin:6px 0 12px}
+.row{display:grid;grid-template-columns:52px 1fr 170px;gap:14px;background:#fff;border:1px solid #d8d8d2;border-left:5px solid #17191c;padding:14px 16px;margin:0 0 10px}
+.num{font-weight:700;color:#b3232a;font-size:20px}
+.row h2{margin:0 0 2px;font-size:18px;line-height:1.45}
+.cat{margin:0;font-size:13px;color:#555}
+.feat{margin:6px 0 0;font-size:14px}
+dl{display:flex;flex-wrap:wrap;gap:4px 18px;margin:8px 0 0;font-size:13px}
+dt{color:#666}dd{margin:0;font-weight:700}
+.side{text-align:right}
+.price{font-size:20px;font-weight:700;white-space:nowrap}
+.price small{display:block;font-size:11px;color:#666;font-weight:400}
+.pick{display:inline-flex;gap:6px;align-items:center;margin-top:10px;font-size:14px;cursor:pointer;min-height:36px}
+.pick input{width:18px;height:18px;min-height:0}
+.locked{position:relative;background:#fff;border:1px dashed #9aa0a3;padding:18px 16px;margin:0 0 10px}
+.bl{filter:blur(7px);user-select:none}
+.lockmsg{display:flex;gap:10px;align-items:center;font-weight:700;margin-top:8px}
+#cmp{overflow-x:auto;margin:22px 0}
+#cmp table{border-collapse:collapse;width:100%;min-width:340px;background:#fff}
+#cmp th,#cmp td{border:1px solid #d8d8d2;padding:9px 11px;text-align:left;vertical-align:top;font-size:14px}
+#cmp th{background:#17191c;color:#fff;width:24%}
+footer{padding:10px 18px 34px;font-size:13px;color:#555}
+@media(max-width:640px){.row{grid-template-columns:34px 1fr}.side{grid-column:2;text-align:left}.price{font-size:18px}}
+</style></head><body>
+<div class="wm" aria-hidden="true"><span>見本</span></div>
+<p class="notice">提案用の見本です。公式サイトではありません。</p>
+<header><div class="wrap">
+<p class="shop">TSUSUE CYCLE ― 大分市羽田</p>
+<h1>取扱車種を、用途と価格で見比べる</h1>
+<p class="lead">津末サイクルの取扱シリーズから、個別モデル33点のうち最初の8点だけを表示しています。残り25点と比較表の続きは、購入後に全商品を表示します。価格は掲載で確認できた参考価格で、店頭価格・在庫は店舗への確認が必要です。</p>
+<div class="controls">
+<label>検索 <input id="q" type="search" placeholder="車種名・略号"></label>
+<label>区分 <select id="cat"><option value="">すべて</option><option>スポーツ車・ロード</option><option>一般車・通学</option><option>子ども用</option><option>電動アシスト・子ども乗せ</option><option>電動アシスト・買い物</option></select></label>
+<label>並び順 <select id="sort"><option value="id">掲載順</option><option value="asc">価格の安い順</option><option value="desc">価格の高い順</option><option value="name">名前順</option></select></label>
+</div>
+<p class="count" id="count"></p>
+</div></header>
+<main class="wrap" style="padding:18px">
+<section id="list" aria-label="車種一覧"></section>
+<section class="locked" aria-label="鍵付きの続き">
+<div class="bl" aria-hidden="true"><p><strong>■■■■ ■■■■</strong></p><p>■■■■■■■■■■■■■■■■■■■■</p><p>¥■■,■■■</p></div>
+<p class="lockmsg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>残り25点は鍵付きです。購入後に全商品を表示します。</p>
+</section>
+<section id="cmp" aria-label="比較表"></section>
+</main>
+<footer><div class="wrap">提案用の見本です。公式サイトではありません。掲載車種はブリヂストン取扱店掲載の取扱シリーズに基づくもので、在庫を保証するものではありません。</div></footer>
+<script>
+var DATA = [{"id": 1, "name": "アシスタU STD 26インチ", "price": 132000, "category": "電動アシスト・買い物", "feature": "ブリヂストン取扱店掲載で津末サイクルの取扱シリーズに含まれる電動アシスト車です。価格は掲載で確認できた参考価格で、店頭価格と在庫は店舗確認が必要です。", "attrs": {"サイズ": "26インチ", "変速": "内装3段", "車種略号": "A6SC25", "価格区分": "参考価格（掲載確認）"}}, {"id": 2, "name": "ビッケ モブ dd 前24/後20インチ", "price": 196800, "category": "電動アシスト・子ども乗せ", "feature": "ブリヂストン取扱店掲載で津末サイクルの取扱シリーズに含まれる電動アシスト車です。価格は掲載で確認できた参考価格で、店頭価格と在庫は店舗確認が必要です。", "attrs": {"サイズ": "前24/後20インチ", "変速": "内装3段", "車種略号": "BM0B37", "価格区分": "参考価格（掲載確認）"}}, {"id": 3, "name": "アルベルト ロイヤル L型 27インチ", "price": 109800, "category": "一般車・通学", "feature": "ブリヂストン取扱店掲載で津末サイクルの取扱シリーズに含まれる一般車です。価格は掲載で確認できた参考価格で、店頭価格と在庫は店舗確認が必要です。", "attrs": {"サイズ": "27インチ", "変速": "—", "車種略号": "ABR7L7", "価格区分": "参考価格（掲載確認）"}}, {"id": 4, "name": "アンカー RL3 CLARIS（DROP）490mm", "price": 112000, "category": "スポーツ車・ロード", "feature": "ブリヂストン取扱店掲載で津末サイクルの取扱シリーズに含まれるスポーツ車です。価格は掲載で確認できた参考価格で、店頭価格と在庫は店舗確認が必要です。", "attrs": {"サイズ": "490mm", "変速": "—", "車種略号": "L3DC49", "価格区分": "参考価格（掲載確認）"}}, {"id": 5, "name": "シュライン 26インチ", "price": 43800, "category": "子ども用", "feature": "ブリヂストン取扱店掲載で津末サイクルの取扱シリーズに含まれる子ども用自転車です。価格は掲載で確認できた参考価格で、店頭価格と在庫は店舗確認が必要です。", "attrs": {"サイズ": "26インチ", "変速": "外装7段", "車種略号": "SHL65", "価格区分": "参考価格（掲載確認）"}}, {"id": 6, "name": "フロンティア DX 26インチ", "price": 169000, "category": "電動アシスト・買い物", "feature": "ブリヂストン取扱店掲載で津末サイクルの取扱シリーズに含まれる電動アシスト車です。価格は掲載で確認できた参考価格で、店頭価格と在庫は店舗確認が必要です。", "attrs": {"サイズ": "26インチ", "変速": "内装3段", "車種略号": "F6DB37", "価格区分": "参考価格（掲載確認）"}}, {"id": 7, "name": "ロングティーン スタンダード 26インチ", "price": 62800, "category": "一般車・通学", "feature": "ブリヂストン取扱店掲載で津末サイクルの取扱シリーズに含まれる一般車です。価格は掲載で確認できた参考価格で、店頭価格と在庫は店舗確認が必要です。", "attrs": {"サイズ": "26インチ", "変速": "内装3段", "車種略号": "L63ST7", "価格区分": "参考価格（掲載確認）"}}, {"id": 8, "name": "クロスファイヤー ジュニア SPEC-F 24インチ", "price": 45800, "category": "子ども用", "feature": "ブリヂストン取扱店掲載で津末サイクルの取扱シリーズに含まれる子ども用自転車です。価格は掲載で確認できた参考価格で、店頭価格と在庫は店舗確認が必要です。", "attrs": {"サイズ": "24インチ", "変速": "外装6段", "車種略号": "CFJ4T7", "価格区分": "参考価格（掲載確認）"}}];
+var picked = [];
+function yen(n){return "¥"+n.toLocaleString("ja-JP");}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function render(){
+  var q=document.getElementById("q").value.trim(), cat=document.getElementById("cat").value, sort=document.getElementById("sort").value;
+  var rows=DATA.filter(function(p){return (!cat||p.category===cat)&&(!q||(p.name+p.attrs["車種略号"]).indexOf(q)>=0);});
+  if(sort==="asc")rows.sort(function(a,b){return a.price-b.price;});
+  if(sort==="desc")rows.sort(function(a,b){return b.price-a.price;});
+  if(sort==="name")rows.sort(function(a,b){return a.name.localeCompare(b.name,"ja");});
+  document.getElementById("count").textContent="表示中 "+rows.length+" 点（見本公開分 8 点／全 33 点）";
+  document.getElementById("list").innerHTML=rows.map(function(p){
+    var attrs=Object.keys(p.attrs).map(function(k){return "<div><dt>"+esc(k)+"</dt><dd>"+esc(p.attrs[k])+"</dd></div>";}).join("");
+    var checked=picked.indexOf(p.id)>=0?" checked":"";
+    return '<article class="row"><div class="num">'+p.id+'</div><div><h2>'+esc(p.name)+'</h2><p class="cat">'+esc(p.category)+'</p><p class="feat">'+esc(p.feature)+'</p><dl>'+attrs+'</dl></div><div class="side"><div class="price">'+yen(p.price)+'<small>参考価格（税込）</small></div><label class="pick"><input type="checkbox" data-id="'+p.id+'"'+checked+'>比較する</label></div></article>';
+  }).join("")||"<p>条件に合う車種がありません。</p>";
+  var boxes=document.querySelectorAll(".pick input");
+  boxes.forEach(function(b){b.addEventListener("change",function(){
+    var id=Number(b.getAttribute("data-id"));
+    if(b.checked){if(picked.length>=3){b.checked=false;alert("比較は最大3点までです。");return;}picked.push(id);}
+    else{picked=picked.filter(function(x){return x!==id;});}
+    renderCmp();
+  });});
+  renderCmp();
+}
+function renderCmp(){
+  var el=document.getElementById("cmp");
+  if(!picked.length){el.innerHTML="<h2>比較表</h2><p>車種の「比較する」を選ぶと、ここに1点だけ表示され、残りは鍵付きになります（最大3点）。</p>";return;}
+  var first=DATA.filter(function(p){return p.id===picked[0];})[0];
+  var lockCols=picked.slice(1).map(function(){return '<td><span class="bl">■■■■<br>¥■■,■■■</span><br>鍵付き</td>';}).join("");
+  el.innerHTML="<h2>比較表（表示1点＋鍵）</h2><table><tr><th>車種</th><td>"+esc(first.name)+"</td>"+lockCols+"</tr>"
+    +"<tr><th>区分</th><td>"+esc(first.category)+"</td>"+picked.slice(1).map(function(){return '<td><span class="bl">■■■■</span></td>';}).join("")+"</tr>"
+    +"<tr><th>参考価格</th><td>"+yen(first.price)+"</td>"+picked.slice(1).map(function(){return '<td><span class="bl">¥■■,■■■</span></td>';}).join("")+"</tr>"
+    +"<tr><th>サイズ／変速</th><td>"+esc(first.attrs["サイズ"])+"／"+esc(first.attrs["変速"])+"</td>"+picked.slice(1).map(function(){return '<td><span class="bl">■■■■</span></td>';}).join("")+"</tr></table>"
+    +"<p>比較の残りは購入後に全商品を表示します。</p>";
+}
+["q","cat","sort"].forEach(function(id){document.getElementById(id).addEventListener("input",render);});
+render();
+</script></body></html>

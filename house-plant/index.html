@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】House Plant（ハウスプラント） 商品の検索・比較ページ</title>
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+
+
+:root{--bg:#fff;--ink:#333;--sub:#666;--line:#ccc;--ac:#4a2b04;--wm:#4a2b04;--barbg:#4a2b04;--barink:#fff}
+body{background:#fff5e1;color:#333;font:14px/1.7 "メイリオ",Meiryo,"Hiragino Kaku Gothic Pro","Noto Sans CJK JP",sans-serif}
+.note{background:#4a2b04;color:#fff;padding:8px 24px;font-size:12px}.note span{margin-left:1em}
+header{background:#e2f8a3}.in,.w{max-width:1140px;margin:0 auto;padding:0 24px}.in{padding-top:30px;padding-bottom:28px;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:end}header p{font-size:16px}h1{font-size:33px;line-height:1.45;color:#2c1a02}
+.pk{display:grid;gap:12px}.pk h2{font-size:13px}.sg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border:2px solid #4a2b04;background:#fff}.sg button{border:0;border-left:1px solid #4a2b04;background:#fff;padding:8px 2px;min-height:46px;line-height:1.35;border-radius:0}.sg button:first-child{border-left:0}.sg button[aria-pressed=true]{background:#4a2b04;color:#fff}.sg small{display:block;font-size:11px}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;padding:18px 0;border-bottom:3px solid #aac55e}#q{border:1px solid #767676;padding:10px;width:230px;border-radius:0;font-size:16px;background:#fff}#sort{border:1px solid #767676;background:#fff;padding:10px;border-radius:0;margin-left:auto}.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:0;background:#f0e3c4;padding:8px 12px;min-height:40px;border-radius:0}.chip b{font-weight:400;margin-left:6px;font-size:12px}.chip[aria-pressed=true]{background:#c5e26b;font-weight:700}.chip.zero{color:#75684c}
+.hits{padding:16px 0}.gd{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#fff;border-top:1px solid #d8c9a6;border-left:1px solid #d8c9a6}
+.c{border-right:1px solid #d8c9a6;border-bottom:1px solid #d8c9a6;padding:16px 16px 18px;display:grid;grid-template-columns:44px 1fr;grid-template-rows:1fr auto;gap:12px 14px;min-height:276px}
+.h{position:relative;border-bottom:3px solid #4a2b04;height:170px;align-self:end}.h i{position:absolute;left:0;right:0;border:1px solid #7f9a35;background:#c5e26b}.h i.s{background:#fff}.h em{position:absolute;left:0;width:60px;font-style:normal;font-size:10px;line-height:1.2;color:#333}
+.c h3{font-size:18px;line-height:1.45;color:#2c1a02}.c .f{font-size:12px;color:#555}.c .p{margin-top:10px}.p strong{font-size:23px;line-height:1.2;display:block;color:#4a2b04}.p strong.no{font-size:14px;line-height:1.6}.p small{font-size:12px;color:#555}
+.cmp{grid-column:1/-1;border:1px solid #4a2b04;background:#fff;color:#4a2b04;padding:9px;border-radius:0;font-size:13px}.cmp[aria-pressed=true]{background:#4a2b04;color:#fff}
+#lk{margin-top:-1px}footer{max-width:1140px;margin:0 auto;padding:22px 24px 60px;font-size:12px}
+@media(max-width:960px){.gd{grid-template-columns:1fr 1fr}.in{grid-template-columns:1fr;gap:18px}}
+@media(max-width:560px){.note{padding:8px 16px}.note span{display:block;margin:0}.in,.w{padding-left:14px;padding-right:14px}.in{padding-top:20px;padding-bottom:20px}h1{font-size:25px}#q{width:100%}#sort{margin-left:0}.c{padding:12px 10px 14px;grid-template-columns:34px 1fr;gap:12px 10px}.c h3{font-size:15px}.p strong{font-size:19px}.sg button{font-size:13px}.sg small{font-size:10px}footer{padding:20px 14px 60px}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報はHouse Plant（ハウスプラント）様の公式サイト「観葉植物の販売」「人工観葉植物」の掲載内容から転記・要約（2026年12月26日時点）。</span></div>
+<header><div class="in"><div><p>観葉植物専門店 House Plant</p><h1>置きたい高さと鉢で、値段をそろえて比べる</h1></div><div class="pk"><div><h2>高さ</h2><div class="sg" id="hs"><button type="button" data-k="S">S<small>100〜130cm</small></button><button type="button" data-k="M">M<small>150〜180cm</small></button><button type="button" data-k="L">L<small>180〜220cm</small></button></div></div><div><h2>鉢</h2><div class="sg" id="ps"><button type="button" data-k="育成用鉢">育成用鉢</button><button type="button" data-k="籐カゴ">籐カゴ</button><button type="button" data-k="プラ鉢">プラ鉢</button><button type="button" data-k="陶器鉢">陶器鉢</button></div></div></div></div></header><div class="w"><div class="ctl"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="植物の名前・商品番号" autocomplete="off"><div class="chips" id="f-cat"></div><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">店の並び</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select></div><p class="hits"><strong><span id="hit"></span>件</strong>を表示（全<span id="tot"></span>件のうち見本は8件）</p><main><div id="list"></div><div class="lock" id="lk"><div class="dummy" aria-hidden="true"><div class="gd"><div class="c"><div class="h"><i style="bottom:0;height:60%"></i></div><div><h3>植物の名前</h3><p class="f">商品番号</p><div class="p"><strong>00,000円</strong><small>高さ・鉢</small></div></div></div><div class="c"><div class="h"><i style="bottom:0;height:60%"></i></div><div><h3>植物の名前</h3><p class="f">商品番号</p><div class="p"><strong>00,000円</strong><small>高さ・鉢</small></div></div></div><div class="c"><div class="h"><i style="bottom:0;height:60%"></i></div><div><h3>植物の名前</h3><p class="f">商品番号</p><div class="p"><strong>00,000円</strong><small>高さ・鉢</small></div></div></div><div class="c"><div class="h"><i style="bottom:0;height:60%"></i></div><div><h3>植物の名前</h3><p class="f">商品番号</p><div class="p"><strong>00,000円</strong><small>高さ・鉢</small></div></div></div></div></div><div class="lockmsg"></div></div></main></div>
+<footer>帯の高さは目安です。塗りの部分が最低の高さ、白い部分が高さの幅を表します。観葉植物は季節などによりサイズ・価格・形が変わることがあると公式サイトに記載があります。価格は税込。</footer>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=120,CATLABEL="種類";
+const OPEN=[{"name": "パキラ", "price": 11000, "category": "観葉植物", "feature": "", "attrs": {"商品番号": "FO-13", "S（高さ100〜130cm）": "11,000〜17,600円", "M（150〜180cm）": "16,500〜25,300円", "L（180〜220cm）": "22,000〜33,000円"}}, {"name": "モンステラ", "price": 13200, "category": "観葉植物", "feature": "", "attrs": {"商品番号": "FO-05", "S（高さ100〜130cm）": "13,200〜19,800円", "M（150〜180cm）": "18,700〜27,500円"}}, {"name": "ガジュマル", "price": 12100, "category": "観葉植物", "feature": "", "attrs": {"商品番号": "FO-06", "S（高さ100〜130cm）": "12,100〜18,700円", "M（150〜180cm）": "18,150〜32,450円", "L（180〜220cm）": "22,000〜33,000円"}}, {"name": "ストレチアオーガスタ", "price": 13200, "category": "観葉植物", "feature": "", "attrs": {"商品番号": "FO-16", "S（高さ100〜130cm）": "13,200〜19,800円", "M（150〜180cm）": "18,700〜27,500円", "L（180〜220cm）": "25,000〜36,000円"}}, {"name": "ゴムの木", "price": 11500, "category": "観葉植物", "feature": "", "attrs": {"商品番号": "FO-19", "S（高さ100〜130cm）": "11,500〜18,100円", "M（150〜180cm）": "17,500〜32,450円", "L（180〜220cm）": "25,000〜36,000円"}}, {"name": "アレカヤシ", "price": 11000, "category": "観葉植物", "feature": "", "attrs": {"商品番号": "FO-21", "S（高さ100〜130cm）": "11,000〜17,600円", "M（150〜180cm）": "16,500〜25,300円", "L（180〜220cm）": "22,000〜33,000円"}}, {"name": "レモンの木ポット", "price": 12800, "category": "人工観葉植物", "feature": "", "attrs": {"商品番号": "FG001950", "高さの選択": ""}}, {"name": "アルテシマ", "price": 26900, "category": "光触媒の人工観葉植物", "feature": "", "attrs": {"商品番号": "DT098935", "高さと価格": "120cm 26,900円、150cm 41,000円、180cm 54,400円、200cm 61,200円"}}];
+const MX=[{"S：育成用鉢": "11000", "S：籐カゴ": "12100", "S：プラ鉢": "13200", "S：陶器鉢": "17600", "M：育成用鉢": "16500", "M：籐カゴ": "18150", "M：プラ鉢": "20350", "M：陶器鉢": "25300", "L：育成用鉢": "22000", "L：籐カゴ": "24200", "L：プラ鉢": "27500", "L：陶器鉢": "33000"}, {"S：育成用鉢": "13200", "S：籐カゴ": "14300", "S：プラ鉢": "15400", "S：陶器鉢": "19800", "M：育成用鉢": "18700", "M：籐カゴ": "20350", "M：プラ鉢": "22550", "M：陶器鉢": "27500"}, {"S：育成用鉢": "12100", "S：籐カゴ": "13200", "S：プラ鉢": "14300", "S：陶器鉢": "18700", "M：育成用鉢": "18150", "M：籐カゴ": "25300", "M：プラ鉢": "27500", "M：陶器鉢": "32450", "L：育成用鉢": "22000", "L：籐カゴ": "24200", "L：プラ鉢": "27500", "L：陶器鉢": "33000"}, {"S：育成用鉢": "13200", "S：籐カゴ": "14300", "S：プラ鉢": "15400", "S：陶器鉢": "19800", "M：育成用鉢": "18700", "M：籐カゴ": "20350", "M：プラ鉢": "22550", "M：陶器鉢": "27500", "L：育成用鉢": "25000", "L：籐カゴ": "27200", "L：プラ鉢": "30500", "L：陶器鉢": "36000"}, {"S：育成用鉢": "11500", "S：籐カゴ": "12600", "S：プラ鉢": "13700", "S：陶器鉢": "18100", "M：育成用鉢": "17500", "M：籐カゴ": "18650", "M：プラ鉢": "20850", "M：陶器鉢": "32450", "L：育成用鉢": "25000", "L：籐カゴ": "27200", "L：プラ鉢": "30500", "L：陶器鉢": "36000"}, {"S：育成用鉢": "11000", "S：籐カゴ": "12100", "S：プラ鉢": "13200", "S：陶器鉢": "17600", "M：育成用鉢": "16500", "M：籐カゴ": "18150", "M：プラ鉢": "20350", "M：陶器鉢": "25300", "L：育成用鉢": "22000", "L：籐カゴ": "24200", "L：プラ鉢": "27500", "L：陶器鉢": "33000"}, {}, {"120cm": "26900", "150cm": "41000", "180cm": "54400", "200cm": "61200"}];
+
+const pk={h:'S',p:'育成用鉢'},HT={S:[100,130],M:[150,180],L:[180,220]},ART={S:'120cm',M:'150cm',L:'200cm'};
+function priceOf(p){const m=MX[p.i],k=Object.keys(m);if(!k.length)return p.price;const v=m[/cm$/.test(k[0])?ART[pk.h]:pk.h+'：'+pk.p];return v?+v:null}
+const FACETS=[{key:'cat',get:p=>p.category}];
+const inf=s=>v=>v==null?1e9*s:v;
+const SORTS={lo:(a,b)=>inf(1)(PV(a))-inf(1)(PV(b)),hi:(a,b)=>inf(-1)(PV(b))-inf(-1)(PV(a))};
+const draw=a=>'<div class="gd">'+a.map(p=>{const m=MX[p.i],k=Object.keys(m),v=PV(p),cmk=k.length&&/cm$/.test(k[0]),r=cmk?[0,parseInt(ART[pk.h])]:HT[pk.h],q=x=>x/230*100;
+const fig=!k.length||v==null?'':cmk?`<i style="bottom:0;height:${q(r[1])}%"></i><em style="bottom:calc(${q(r[1])}% + 3px)">${r[1]}cm</em>`:`<i style="bottom:0;height:${q(r[0])}%"></i><i class="s" style="bottom:${q(r[0])}%;height:${q(r[1]-r[0])}%"></i><em style="bottom:calc(${Math.min(q(r[1]),92)}% + 3px)">${r[1]<220?r[1]+'cm':''}</em>`;
+const w=v==null?`<strong class="no">${pk.h}サイズは掲載なし</strong>`:`<strong>${yen(v)}</strong>`,s=!k.length?'高さ・鉢の選択はありません':cmk?ART[pk.h]+'の価格':v==null?'S・Mから選べます':pk.h+'サイズ　'+pk.p;
+return `<article class="c" data-pv="${v??''}"><div class="h" aria-hidden="true">${fig}</div><div><h3>${p.name}</h3><p class="f">${p.category}<br>${p.attrs['商品番号']}</p><div class="p">${w}<small>${s}</small></div></div>${cmpBtn(p)}</article>`}).join('')+'</div>';
+const PRICELABEL='選んだ高さと鉢の価格';
+addEventListener('DOMContentLoaded',()=>{for(const[id,k]of[['hs','h'],['ps','p']]){const e=document.getElementById(id),s=()=>e.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',pk[k]===b.dataset.k));e.onclick=x=>{const b=x.target.closest('button');if(b){pk[k]=b.dataset.k;s();update()}};s()}});
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n==null?'—':n.toLocaleString('ja-JP')+'円';
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const has=(f,p,v)=>{const g=f.get(p);return Array.isArray(g)?g.includes(v):g===v};
+const PV=p=>window.priceOf?priceOf(p):p.price;
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||has(f,p,st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>has(f,p,v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row(window.PRICELABEL||'価格',yen(PV(p)),'0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${p.feature?row('特徴',p.feature,'商品の説明が入ります'):''}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$('#tot').textContent=TOTAL;
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+</script></body></html>

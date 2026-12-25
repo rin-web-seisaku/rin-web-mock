@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】Loop to Loop 商品の検索・比較ページ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&family=Roboto+Condensed:wght@500;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+
+
+:root{--bg:#fff;--ink:#333;--sub:#626262;--line:#dedede;--ac:#194723;--wm:#194723;--barbg:#194723;--barink:#fff;--rc:"Roboto Condensed","Hiragino Kaku Gothic ProN","Noto Sans CJK JP",sans-serif}
+body{background:#80bfae;color:#444;font:14px/1.8 Raleway,"Hiragino Kaku Gothic ProN","Noto Sans CJK JP",sans-serif;font-variant-numeric:lining-nums}
+.note{background:#f7f7f7;padding:9px 24px;font-size:12px}.note span{margin-left:1em}
+.w{max-width:1120px;margin:44px auto 0;display:grid;grid-template-columns:300px 1fr;align-items:start}
+aside{background:#194723;color:#fff;padding:34px 26px 30px;position:sticky;top:0}aside p{font:500 18px var(--rc);color:#fabe28}h1{font:700 31px/1.4 var(--rc);margin-bottom:22px}
+#q{width:100%;border:0;background:#fff;color:#222;padding:11px;border-radius:0;font-size:16px}aside h2{font:500 14px var(--rc);margin:22px 0 4px}
+.chip{display:flex;justify-content:space-between;width:100%;background:none;border:0;border-bottom:1px solid #4d7256;color:#fff;padding:9px 6px;text-align:left}.chip b{font:500 14px var(--rc)}.chip[aria-pressed=true]{background:#fabe28;color:#194723;border-color:#fabe28}.chip.zero{color:#9fb8a5}aside :focus-visible{outline-color:#fabe28}
+.sheet{background:#fff;padding:30px 36px 36px;min-height:640px}.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #dedede;padding-bottom:16px}.hits strong{font:700 20px var(--rc);color:#222}#sort{border:1px solid #999;background:#fff;padding:9px;border-radius:0}
+.gp{position:relative;padding:26px 0 0 34px}.gp::before{content:"";position:absolute;left:7px;top:0;bottom:0;border-left:2px solid #90b695}.gp:first-child::before{top:36px}.gp:last-child::before{bottom:auto;height:36px}.gp:only-child::before{display:none}.gp>h2{font:700 21px/1.4 var(--rc);color:#194723;position:relative}.gp>h2::before{content:"";position:absolute;left:-34px;top:7px;width:12px;height:12px;border:2px solid #194723;border-radius:50%;background:#fff}
+.its{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}.r{border-bottom:1px solid #dedede;padding:14px 0 16px;display:flex;flex-direction:column}.r h3{font:700 18px/1.45 var(--rc);color:#222;overflow-wrap:anywhere}.r small{color:#626262;font-size:13px}.r .f{margin:4px 0 10px}.r .p{margin-top:auto;display:flex;justify-content:space-between;align-items:center}.p strong{font:700 19px var(--rc);color:#194723}
+.cmp{border:1px solid #194723;background:#fff;color:#194723;padding:7px 12px;min-height:38px;border-radius:0;font-size:13px}.cmp[aria-pressed=true]{background:#194723;color:#fff}.flat{padding-top:6px}#lk{margin-top:26px}
+footer{max-width:1120px;margin:0 auto;padding:18px 0 60px;font-size:12px;color:#12301a}
+@media(max-width:1160px){.w,footer{margin-left:24px;margin-right:24px}}
+@media(max-width:820px){.note{padding:9px 16px}.note span{display:block;margin:0}.w{grid-template-columns:minmax(0,1fr);margin:16px 12px 0}aside{position:static;padding:22px 18px}h1{font-size:25px;margin-bottom:14px}.chips{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.sheet{padding:20px 16px 26px}.top{flex-wrap:wrap;gap:10px}.its{grid-template-columns:1fr}.gp{padding-left:28px}.gp>h2::before{left:-28px}footer{margin:0 16px}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報はLoop to Loop様の公式Web Shopの掲載内容から転記・要約（2026年12月26日時点）。</span></div>
+<div class="w"><aside><p>Loop to Loop</p><h1>リールから毛鉤まで順にそろえる</h1><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="商品名・メーカー・用途" autocomplete="off"><h2>道具の種類</h2><div class="chips" id="f-cat"></div><h2>価格</h2><div class="chips" id="f-pr"></div></aside><div class="sheet"><div class="top"><p class="hits"><strong><span id="hit"></span>件</strong>を表示（全<span id="tot"></span>件のうち見本は8件）</p><label class="sr" for="sort">並び順</label><select id="sort"><option value="std">仕掛けの順</option><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select></div><main><div id="list"></div><div class="lock" id="lk"><div class="dummy" aria-hidden="true"><div class="its"><div class="r"><h3>道具の名前が入ります</h3><small>メーカー</small><p class="f">商品の説明が入ります。商品の説明が入ります。</p><div class="p"><strong>0,000円</strong></div></div><div class="r"><h3>道具の名前が入ります</h3><small>メーカー</small><p class="f">商品の説明が入ります。商品の説明が入ります。</p><div class="p"><strong>0,000円</strong></div></div><div class="r"><h3>道具の名前が入ります</h3><small>メーカー</small><p class="f">商品の説明が入ります。商品の説明が入ります。</p><div class="p"><strong>0,000円</strong></div></div><div class="r"><h3>道具の名前が入ります</h3><small>メーカー</small><p class="f">商品の説明が入ります。商品の説明が入ります。</p><div class="p"><strong>0,000円</strong></div></div></div></div><div class="lockmsg"></div></div></main></div></div>
+<footer>価格は税込。「から」は種類によって価格が変わる商品の、いちばん安い価格です。「—」は商品ページに記載がなかった項目です。</footer>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=102,CATLABEL="種類";
+const OPEN=[{"name": "river peak Henrys Fork シリーズ フライリール 7/9", "price": 18040, "category": "リール", "feature": "クリッカーの音が心地よい、クラシックな形のリール。竹竿とも合う。", "attrs": {"メーカー": "river peak", "選べる種類": "", "寸法": "外径87mm、重さ315g、右巻き（左に変更可）", "価格の幅": ""}}, {"name": "Loop / Q Fly Reel", "price": 18810, "category": "リール", "feature": "手に取りやすい価格で質のよいリール。大きさは4種類。", "attrs": {"メーカー": "Loop", "選べる種類": "QR46／QR68／QR79／QR811", "寸法": "外径99〜123mm、重さ164〜267g", "価格の幅": "あり（表示は最安）"}}, {"name": "RIO InTouch Trout Spey Shooting Head", "price": 6600, "category": "フライライン", "feature": "伸びの少ない芯を使ったトラウトスペイ用。短いヘッドで片手竿にも使える。", "attrs": {"メーカー": "RIO", "選べる種類": "230gr／265gr ほか", "寸法": "長さ22ft（6.7m）", "価格の幅": "あり（表示は最安）"}}, {"name": "フィネス・リーダー", "price": 317, "category": "リーダー", "feature": "バット部が細く軽いリーダー。流れに引かれにくく、小渓流から開けた渓流まで使える。", "attrs": {"メーカー": "", "選べる種類": "8ft／11ft、3x〜6x", "寸法": "", "価格の幅": ""}}, {"name": "ANVIL シザーズ 60-A / 60-CA", "price": 2970, "category": "タイイングツール", "feature": "刃先が薄く鋭いアメリカ製のはさみ。小さな毛鉤の細かい作業に向く。", "attrs": {"メーカー": "ANVIL", "選べる種類": "60-A／60-CA（カーブ）", "寸法": "全長110mm、刃長27mm、17g", "価格の幅": ""}}, {"name": "オポッサムゾンカー", "price": 1430, "category": "マテリアル", "feature": "湖でも川でも実績のある素材。ラビットとは違う動きが出る。", "attrs": {"メーカー": "トルネード", "選べる種類": "レギュラー（細め）／ワイド（太め）、8色", "寸法": "", "価格の幅": ""}}, {"name": "Fishent フライマテリアル / LIVELY LEGS crustacean Brush", "price": 1430, "category": "マテリアル", "feature": "エビやカニの形を表しやすい素材。シュリンプやクラブのフライに。", "attrs": {"メーカー": "Fishent", "選べる種類": "5色", "寸法": "", "価格の幅": ""}}, {"name": "Rising ビッグニッパ", "price": 1870, "category": "アクセサリ", "feature": "太い糸も切れる大きめのニッパ。アイクリーナー付き。", "attrs": {"メーカー": "Rising", "選べる種類": "ブラック／レッド／オレンジ", "寸法": "", "価格の幅": ""}}];
+
+
+const T=p=>p.attrs,OR=['リール','フライライン','リーダー','タイイングツール','マテリアル','アクセサリ'],LB={'リール':'リール','フライライン':'フライライン','リーダー':'リーダー','タイイングツール':'毛鉤を巻く道具','マテリアル':'毛鉤の材料','アクセサリ':'釣り場の小物'};
+const FACETS=[{key:'cat',vals:OR,get:p=>p.category},{key:'pr',vals:['1,500円未満','1,500〜9,999円','10,000円以上'],get:p=>p.price<1500?'1,500円未満':p.price<10000?'1,500〜9,999円':'10,000円以上'}];
+const SORTS={lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price};
+const it=p=>{const t=T(p);return `<article class="r" data-pv="${p.price}"><h3>${p.name}</h3><small>${[t['選べる種類'],t['寸法']].filter(Boolean).join('　')}</small><p class="f">${p.feature}</p><div class="p"><strong>${yen(p.price)}${t['価格の幅']?'から':''}</strong>${cmpBtn(p)}</div></article>`};
+const draw=a=>st.sort!=='std'?`<div class="its flat">${a.map(it).join('')}</div>`:OR.filter(k=>a.some(p=>p.category===k)).map(k=>`<section class="gp"><h2>${LB[k]}</h2><div class="its">${a.filter(p=>p.category===k).map(it).join('')}</div></section>`).join('');
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n==null?'—':n.toLocaleString('ja-JP')+'円';
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const has=(f,p,v)=>{const g=f.get(p);return Array.isArray(g)?g.includes(v):g===v};
+const PV=p=>window.priceOf?priceOf(p):p.price;
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||has(f,p,st.f[f.key]));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>has(f,p,v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row(window.PRICELABEL||'価格',yen(PV(p)),'0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${p.feature?row('特徴',p.feature,'商品の説明が入ります'):''}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$('#tot').textContent=TOTAL;
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+</script></body></html>

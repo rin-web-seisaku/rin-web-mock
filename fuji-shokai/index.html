@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>【提案用見本・鍵付き】自転車をさがす｜サイクルショップ富士商会</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&family=Space+Grotesk:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap"><style>*{box-sizing:border-box}body{margin:0;-webkit-text-size-adjust:100%}button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
+.wm{position:fixed;inset:0;z-index:50;pointer-events:none;display:grid;place-items:center;overflow:hidden}
+.wm span{font-size:min(38vw,400px);font-weight:700;transform:rotate(-30deg);opacity:.065;white-space:nowrap;letter-spacing:.1em}
+.bl{filter:blur(7px);user-select:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+label.pick{cursor:pointer;display:inline-flex;gap:.5em;align-items:center;min-height:36px;white-space:nowrap}
+input[type=checkbox]{width:18px;height:18px;margin:0}
+#cmp{overflow-x:auto}#cmp table{border-collapse:collapse;width:100%;min-width:320px;table-layout:fixed}#cmp th,#cmp td{text-align:left;vertical-align:top;padding:10px 12px;overflow-wrap:anywhere}#cmp th{width:27%;font-weight:500}
+#bar{position:sticky;bottom:0;z-index:40;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 16px}
+#bar button{padding:8px 16px;cursor:pointer;min-height:40px}#bar button:disabled{opacity:.45;cursor:default}
+.lockmsg{display:flex;gap:12px;align-items:center}
+.lockmsg svg{flex-shrink:0}@media(max-width:760px){#cmp th{width:25%}#cmp th,#cmp td{padding:9px 7px;font-size:13.5px}#cmp tr:first-child td:nth-child(2){width:45%}}
+
+body{background:#f6f9f5;color:#091405;font:15.5px/1.8 Poppins,"Noto Sans JP",sans-serif}
+.notice{margin:0;padding:10px 5vw;font-size:13px;border-bottom:1px solid #c5c7c4}.notice b{color:#035772;margin-right:1em}
+.top{padding:44px 5vw 40px;background:#009dbf;color:#000}
+.top p{margin:0}.shop{font:600 16px "Space Grotesk","Noto Sans JP",sans-serif}
+h1{font:400 clamp(27px,4.6vw,54px)/1.65 "Space Grotesk","Noto Sans JP",sans-serif;margin:14px 0 6px}
+h1 select{font:inherit;font-weight:600;color:#fff;background:#035772;border:0;border-radius:0;padding:0 .3em;max-width:100%;cursor:pointer;height:1.5em;line-height:1.4}
+h1 .p{display:inline-block}
+.sub{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;margin-top:18px}
+.sub label{display:grid;font-size:13.5px;flex:0 1 330px}.sub input,.sub select{border:0;background:#fff;padding:9px 12px;min-height:44px;border-radius:0;width:100%}
+#count{padding:22px 5vw 0;margin:0;font-weight:500}#msg{font-weight:700}#msg:empty{display:none}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 5vw;padding:10px 5vw 20px}
+.bike{border-top:4px solid #035772;padding:16px 0 34px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;align-content:start}
+.bike h3{font:600 23px/1.35 "Space Grotesk","Noto Sans JP",sans-serif;margin:0}.bike .k{grid-column:1/-1;margin:0;font-size:13.5px;color:#035772}
+.price{text-align:right;font:400 27px/1.2 "Space Grotesk","Noto Sans JP",sans-serif;white-space:nowrap}.price s{display:block;font-size:14px;color:#626462}.price small{font-size:14px}
+.bike .f{grid-column:1/-1;margin:8px 0 6px;max-width:34em}
+.col{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 16px;margin:4px 0 8px;padding:0;list-style:none;font-size:13.5px}.col li{display:flex;align-items:center;gap:7px}.col i{width:26px;height:14px;border:1px solid #626462}
+.bike dl{grid-column:1/-1;margin:0;display:grid;grid-template-columns:6em 1fr;font-size:14px}.bike dt{color:#626462}.bike dd{margin:0}
+.bike .pick{margin-top:8px}input[type=checkbox]{accent-color:#035772}
+.locked{position:relative;border-top:1px solid #c5c7c4}.locked .grid{padding-bottom:0}
+.locked .lockmsg{position:absolute;inset:0;justify-content:center;font:600 22px/1.6 "Space Grotesk","Noto Sans JP",sans-serif;color:#035772}.locked .lockmsg div{display:flex;gap:16px;align-items:center;background:#f6f9f5;padding:18px 26px}
+#cmp{margin:0 5vw 34px;background:#fff;padding:22px 24px}#cmp h2{font:600 24px "Space Grotesk","Noto Sans JP";margin:0 0 8px}#cmp th{color:#035772}#cmp tr+tr{border-top:1px solid #c5c7c4}
+#bar{background:#035772;color:#fff;padding-left:5vw}#bar button{background:#fff;color:#035772;border:0}#bar #clear{background:none;color:#fff;text-decoration:underline}
+footer{padding:24px 5vw 40px;font-size:13px;color:#626462}
+:focus-visible{outline:3px solid #000;outline-offset:2px}
+.none{grid-column:1/-1}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.top{padding:30px 5vw}.sub label{flex:1 1 100%}.bike h3{font-size:20px}.price{font-size:23px}h1{font-size:min(5.6vw,24px)}h1 .p{display:flex;align-items:center;white-space:nowrap;margin-bottom:8px}h1 select{flex:1;min-width:0;height:2em}}
+</style></head><body>
+<div class="wm" aria-hidden="true"><span>見本</span></div>
+<p class="notice"><b>提案用の見本です。公式サイトではありません。</b><span>サイクルショップ富士商会様の公式サイト（www.fujishoukai.com）の掲載内容から転記・要約（2026年12月26日時点）</span></p>
+<header class="top"><p class="shop">サイクルショップ富士商会（旭川市）</p>
+<h1><span class="p"><select id="cat" aria-label="車種"></select>を、</span><span class="p"><select id="bud" aria-label="予算"></select>でさがす</span></h1>
+<div class="sub"><label>キーワード<input id="q" type="search" placeholder="例: 通勤、MERIDA、試乗"></label><label>並び順<select id="sort"><option value="">掲載順</option><option value="pa">価格の安い順</option><option value="pd">価格の高い順</option><option value="off">値引き額の大きい順</option></select></label></div></header>
+<main><p id="count" aria-live="polite"></p><div class="grid" id="list"></div><section id="cmp" hidden aria-label="比較表"><h2>比較表</h2><table><tbody id="cmpT"></tbody></table><p class="lockmsg"><svg viewBox="0 0 20 24" width="20" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>この見本では1点だけ表示しています。残りは購入後に比較できます</p></section>
+<div class="locked"><div class="grid bl" id="dummy" aria-hidden="true"></div><div class="lockmsg"><div><svg viewBox="0 0 20 24" width="20" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg><span>残り29台（全37台）<br>購入後に全商品を表示</span></div></div></div></main><div id="bar" hidden><span id="barText"></span><span id="msg" role="alert"></span><button id="openCmp">比較表を開く</button><button id="clear">選択を外す</button></div>
+<footer>価格は公式サイトの表示価格、取り消し線は通常価格です。車種の区分は公式サイトのページ分けによります。色の見本は公式サイトの色設定を参考にした目安です。色やサイズによって在庫がない場合があります。空欄の「—」は公式サイトに記載が見つからなかった項目です。</footer>
+<script>const OPEN=[{"name": "ARAYA MFX Muddy Fox Xross", "price": 65120, "regular_price": 81400, "category": "クロスバイク", "feature": "軽いアルミ合金のフレームとフォークに、油圧ディスクブレーキを備えたクロスバイク。", "attrs": {"ブランド": "ARAYA", "適応身長": "145〜180cm（3サイズ）", "変速": "", "ブレーキ": "油圧ディスク"}, "colors": [["マットカーキ", "#4C6D45"], ["パールホワイト", "#FFFFFF"], ["セピアグリーン", "#9CE9AF"], ["マットブラック", "#332B2B"]]}, {"name": "XDS T050", "price": 49800, "regular_price": 55000, "category": "クロスバイク", "feature": "シマノのパーツを中心に組んだ、通勤・通学向けの入門クロスバイク。スタンド付き。", "attrs": {"ブランド": "XDS", "適応身長": "", "変速": "", "ブレーキ": ""}, "colors": [["レッド", "#d70b0b"], ["オリーブ", "#BEFFCA"], ["G.ブルー", "#AABFF5"]]}, {"name": "maruishi ミース", "price": 40480, "regular_price": 40480, "category": "シティサイクル", "feature": "通勤・通学向けのシティサイクル。常時点灯ライト付き。", "attrs": {"ブランド": "丸石", "適応身長": "26型 140cm〜／27型 146cm〜", "変速": "外装6段", "ブレーキ": ""}, "colors": [["マットブラック", "#000000"], ["マットミント", "#6CA878"], ["ブルーグレー", "#3b6a94"]]}, {"name": "TOKYOBIKE LEGER", "price": 59400, "regular_price": 59400, "category": "tokyobike", "feature": "またぎやすいフレームと、ゆったりした姿勢。軽いこぎ心地で街を走る一台。", "attrs": {"ブランド": "tokyobike", "適応身長": "S 145〜165cm／M 160cm〜", "変速": "", "ブレーキ": ""}, "colors": [["アイボリー", "#d7d0d0"], ["ブルージェイド", "#92d2bd"], ["ベージュレッド", "#F5A9A9"], ["ブルーグレー", "#3B6A94"]]}, {"name": "MERIDA SCULTURA RIM 400", "price": 146300, "regular_price": 209000, "category": "ロードバイク", "feature": "リア11速のシマノ105を載せたアルミロード。ヒルクライムやロングツーリングにも使える。", "attrs": {"ブランド": "MERIDA", "適応身長": "", "変速": "リア11速（シマノ105）", "ブレーキ": "キャリパーブレーキ"}, "colors": [["シルクブラック", ""], ["ティールブルー", ""]]}, {"name": "XDS FAT BIKE", "price": 118800, "regular_price": 132000, "category": "MTB・ファットバイク", "feature": "26×4.0の太いタイヤと油圧ディスクブレーキのファットバイク。試乗できる。", "attrs": {"ブランド": "XDS", "適応身長": "165cm以上（目安）", "変速": "シマノ・ディオーレ10速", "ブレーキ": "油圧ディスク"}, "colors": [["グリーン", "#006107"], ["グレー", "#5f5f5f"]]}, {"name": "maruishi グラウス", "price": 39800, "regular_price": 43780, "category": "シティサイクル", "feature": "通勤・通学向けの26インチ。LEDのオートライト付き。", "attrs": {"ブランド": "丸石", "適応身長": "", "変速": "外装6段", "ブレーキ": "ローラーブレーキ"}, "colors": [["ネイビー", "#052780"], ["マットブラック", "#000000"], ["カーキ", "#07510c"], ["グレー", "#5f5f5f"]]}, {"name": "TOKYOBIKE Jr. Comfy", "price": 40700, "regular_price": 40700, "category": "子ども用", "feature": "変速のないシンプルな20インチの子ども用。子どもの力でもこぎ出しが軽い。", "attrs": {"ブランド": "tokyobike", "適応身長": "", "変速": "変速なし", "ブレーキ": ""}, "colors": [["ブルージェイド", "#92d2bd"], ["アイボリー", "#d7d0d0"], ["ヴィンセントブルー", "#145ba2"], ["モスグリーン", "#365748"]]}];
+const $=s=>document.querySelector(s),yen=n=>n.toLocaleString('ja-JP');
+const LOCK='<svg viewBox="0 0 20 24" width="18" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>';
+const picked=[];
+function togglePick(i){const k=picked.indexOf(i);if(k>=0)picked.splice(k,1);else{if(picked.length>=3){$('#msg').textContent='比較できるのは3点までです。どれかを外してください。';return render()}picked.push(i)}
+ $('#msg').textContent='';render();bar()}
+function bar(){$('#bar').hidden=!picked.length;$('#barText').textContent=picked.length<2?`1点を選択中。あと1点選ぶと比べられます`:`${picked.length}点を選択中`;$('#openCmp').disabled=picked.length<2;if(picked.length<2)$('#cmp').hidden=true;else if(!$('#cmp').hidden)drawCmp()}
+function drawCmp(){const a=OPEN[picked[0]],n=picked.length-1;
+ const cell='<td class="lk"><span class="bl" aria-hidden="true">—</span></td>'.repeat(n);
+ $('#cmpT').innerHTML=`<tr><th scope="row">商品名</th><td><b>${a.name}</b></td>${'<td class="lk"><span class="bl" aria-hidden="true">商品名</span></td>'.repeat(n)}</tr><tr><th scope="row">価格</th><td>${yen(a.price)}円</td>${'<td class="lk"><span class="bl" aria-hidden="true">0,000円</span></td>'.repeat(n)}</tr>`+cmpRows(a).map(([k,v])=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${cell}</tr>`).join('')}
+document.addEventListener('change',e=>{const c=e.target.closest('[data-pick]');if(c)togglePick(+c.dataset.pick)});
+$('#openCmp').onclick=()=>{$('#msg').textContent='';drawCmp();$('#cmp').hidden=false;$('#cmp').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('#clear').onclick=()=>{picked.length=0;$('#msg').textContent='';render();bar()};
+const hit=(p,q)=>{const t=JSON.stringify(p).normalize('NFKC').toLowerCase();return q.normalize('NFKC').toLowerCase().split(/\s+/).every(w=>t.includes(w))};
+
+const BUD=[['0','予算を決めずに',1e9],['5','5万円まで',50000],['10','10万円まで',100000],['15','15万円まで',150000]];let c='',b='0';
+const cats=[...new Set(OPEN.map(p=>p.category))];
+function render(){const q=$('#q').value.trim(),s=$('#sort').value,lim=BUD.find(x=>x[0]===b)[2],base=OPEN.map((p,i)=>i).filter(i=>!q||hit(OPEN[i],q));
+ const inC=(i,k)=>!k||OPEN[i].category===k,inB=(i,l)=>OPEN[i].price<=l;
+ $('#cat').innerHTML=['',...cats].map(k=>`<option value="${k}" ${k===c?'selected':''}>${k||'すべての車種'}（${base.filter(i=>inC(i,k)&&inB(i,lim)).length}）</option>`).join('');
+ $('#bud').innerHTML=BUD.map(([k,t,l])=>`<option value="${k}" ${k===b?'selected':''}>${t}（${base.filter(i=>inC(i,c)&&inB(i,l)).length}）</option>`).join('');
+ const v=base.filter(i=>inC(i,c)&&inB(i,lim)),off=i=>OPEN[i].regular_price-OPEN[i].price;const f={pa:(x,y)=>OPEN[x].price-OPEN[y].price,pd:(x,y)=>OPEN[y].price-OPEN[x].price,off:(x,y)=>off(y)-off(x)}[s];if(f)v.sort(f);
+ $('#count').textContent=`見本の8台のうち${v.length}台が合いました`;
+ $('#list').innerHTML=v.map(i=>{const p=OPEN[i],a=p.attrs;return `<article class="bike"><h3>${p.name}</h3><div class="price">${off(i)?`<s>${yen(p.regular_price)}円</s>`:''}${yen(p.price)}<small>円</small></div><p class="k">${p.category}</p><p class="f">${p.feature}</p><ul class="col">${p.colors.map(([n,h])=>`<li>${h?`<i style="background:${h}"></i>`:''}${n}</li>`).join('')}</ul><dl>${['適応身長','変速','ブレーキ'].map(k=>`<dt>${k}</dt><dd>${a[k]||'—'}</dd>`).join('')}</dl><label class="pick"><input type="checkbox" data-pick="${i}" ${picked.includes(i)?'checked':''}>比べる</label></article>`}).join('')||'<p class="none">見本の8台には合うものがありません。予算を上げるか、車種を「すべての車種」に戻してください。</p>'}
+const cmpRows=p=>[['車種',p.category],['通常価格',yen(p.regular_price)+'円'],['色',p.colors.map(x=>x[0]).join('、')],...Object.entries(p.attrs)];
+$('#cat').onchange=e=>{c=e.target.value;render()};$('#bud').onchange=e=>{b=e.target.value;render()};$('#q').oninput=$('#sort').onchange=()=>render();
+$('#dummy').innerHTML='<article class="bike"><h3>商品名</h3><div class="price">0,000円</div><p class="f">商品の説明がここに入ります</p><dl><dt>項目</dt><dd>—</dd><dt>項目</dt><dd>—</dd></dl></article>'.repeat(4);
+
+render();</script></body></html>

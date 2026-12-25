@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】ワインカーヴ根木 商品の検索・比較ページ</title>
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wm{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+.wm div{position:absolute;left:-40%;top:-40%;width:180%;height:180%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;gap:90px 130px;align-content:flex-start;font-size:44px;font-weight:700;letter-spacing:.2em;color:var(--wm);opacity:.07}
+.bl,.dummy{filter:blur(7px);user-select:none}
+.lock{position:relative;overflow:hidden}.lockmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--ink)}
+.lockmsg strong{font-size:18px;background:var(--bg);padding:4px 14px}.lockmsg span{font-size:13px;background:var(--bg);padding:1px 8px}.lk{display:block}
+.none{padding:40px 0;line-height:1.9}.none button{display:block;margin-top:10px;background:none;border:0;border-bottom:1px solid;padding:4px 0}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px;background:var(--barbg);color:var(--barink);font-size:14px}#bar[hidden]{display:none}
+#bar button{border:1px solid currentColor;background:none;padding:8px 16px;min-height:40px;border-radius:0}#bar #bo{background:var(--barink);color:var(--barbg)}#bar #bo:disabled{opacity:.45;cursor:default}
+body.hasbar{padding-bottom:76px}
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);--k:112px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:18px}.dh button{background:none;border:0;border-bottom:1px solid;padding:6px 0}
+#ct{position:relative;margin:0 20px 20px}#ct table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.7}#ct th,#ct td{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}#ct tr>:first-child{width:var(--k);color:var(--sub);padding-left:0}#ct thead th{font-weight:700;font-size:15px}
+.cl{position:absolute;top:0;bottom:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cl>div{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);padding:10px 12px;font-size:14px;font-weight:700}
+.ck2{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){dialog{--k:74px}#ct{margin:0 12px 14px}#ct table{font-size:13px}#ct th,#ct td{padding:9px 6px}.cl>div{font-size:12px;padding:8px 6px}#bar{gap:8px;padding:10px;font-size:13px}#bar button{padding:8px 10px;white-space:nowrap}.wm div{font-size:32px;gap:70px 80px}}
+@media(prefers-reduced-motion:no-preference){.chip,.cmp{transition:background-color .12s,color .12s}}
+
+:root{--bg:#fff;--ink:#333;--line:#ccc;--ac:#660033;--wm:#660033;--barbg:#660033;--barink:#fff;--sub:#666}
+body{background:#fff;color:#333;font:15px/1.75 "Open Sans","ヒラギノ角ゴ ProN W3","Hiragino Kaku Gothic ProN",Meiryo,"Noto Sans CJK JP",sans-serif}
+.note{padding:9px 28px;font-size:12px}.note span{margin-left:1em;color:#666}
+.w{max-width:1080px;margin:0 auto;padding:0 28px}
+.hero{background:#ebd6eb;color:#660033;padding:30px 0 26px}.shop{font-weight:700}h1{font-size:22px;font-weight:700;line-height:1.5}
+.bd{display:flex;align-items:baseline;gap:14px;margin:12px 0 2px}.bd output{font-size:88px;line-height:1;font-weight:300;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.bd span{font-size:24px}
+.rl{position:relative;padding-top:44px}.rl i{position:absolute;top:10px;width:2px;height:28px;margin-left:-1px;background:#660033}.rl i.off{height:12px;top:26px;opacity:.45}
+#yo{display:block;width:100%;margin:0;height:32px;-webkit-appearance:none;appearance:none;background:none;cursor:pointer}#yo::-webkit-slider-runnable-track{height:4px;background:#660033}#yo::-moz-range-track{height:4px;background:#660033}#yo::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:32px;margin-top:-14px;background:#660033;border:0;border-radius:0}#yo::-moz-range-thumb{width:22px;height:32px;background:#660033;border:0;border-radius:0}
+.sc{display:flex;justify-content:space-between;font-size:13px}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:10px 16px;padding:20px 0 4px}#q,#sort{width:100%;border:1px solid #660033;background:#fff;padding:9px 10px;border-radius:0;font-size:16px}
+#f-land{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px}.chip{border:0;background:none;padding:6px 10px;color:#660033}.chip b{font-weight:400;font-size:12px;margin-left:4px}.chip[aria-pressed=true]{background:#660033;color:#fff}.chip.zero{color:#767676}.cnt{font-size:14px;padding-bottom:10px}
+.it{display:grid;grid-template-columns:210px minmax(0,1fr) 150px;gap:24px;align-items:center;border-top:1px solid #ccc;padding:20px 0}.it .p{font-size:38px;line-height:1;font-weight:300;color:#660033;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.it .p small{font-size:16px}.it h3{font-size:18px;line-height:1.5}.it .k{font-size:13px;color:#666}.it.on{background:#f7eef7}
+.cmp{border:1px solid #660033;color:#660033;background:#fff;border-radius:0;padding:9px 8px;font-size:13px}.cmp[aria-pressed=true]{background:#660033;color:#fff}
+.lock{margin-bottom:40px}footer{background:#d8caca;padding:18px 0 34px;font-size:13px;color:#333}
+@media(max-width:640px){.w{padding:0 16px}.note{padding:9px 16px}.note span{display:block;margin:0}.hero{padding:20px 0 16px}h1{font-size:19px}.bd output{font-size:62px}.ctl{grid-template-columns:1fr}.it{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;padding:16px 0}.it .p{text-align:left;font-size:31px}.it>div{grid-column:1/-1;grid-row:2}.cmp{grid-row:1;grid-column:2}}
+</style></head><body>
+<div class="note"><strong>提案用の見本です。公式サイトではありません。</strong><span>商品情報はワインカーヴ根木様の公式オンラインショップの掲載内容から転記・要約（2026年12月26日時点）。</span></div>
+<div class="hero"><div class="w"><p class="shop">ワインカーヴ根木</p><h1><label for="yo">泡のワイン、1本いくらまでにしますか</label></h1><p class="bd"><output id="yv" for="yo"></output><span>円まで</span></p><div class="rl"><div id="tk"></div><input type="range" id="yo" min="500" max="9000" step="500" value="9000"></div><p class="sc"><span>500円</span><span>縦の線がワイン1本ずつの価格です</span><span>9,000円</span></p></div></div>
+<main class="w"><div class="ctl"><label class="sr" for="q">キーワードで探す</label><input id="q" type="search" placeholder="名前・国・種類" autocomplete="off"><label class="sr" for="sort">並び順</label><select id="sort"><option value="lo">価格の安い順</option><option value="hi">価格の高い順</option></select><div id="f-land"></div></div><p class="cnt"><span id="hit"></span>点を表示（全50点のうち見本は8点）</p><div id="list"></div><div class="lock"><div id="dm" class="dummy" aria-hidden="true"></div><div class="lockmsg"></div></div></main>
+<footer><div class="w">スパークリングワインの一覧から作った見本です。価格は公式オンラインショップの表示どおり。容量や産地は、一覧に記載がある商品だけ載せています。</div></footer>
+<div id="bar" role="status" hidden><span id="bn"></span><button type="button" id="bo">比較表を見る</button><button type="button" id="bc">選び直す</button></div>
+<dialog id="dlg" aria-label="比較表"><div class="dh"><h2>比較表</h2><button type="button" id="dx">閉じる</button></div><div id="ct"></div><div class="wm" aria-hidden="true"></div></dialog>
+<div class="wm" aria-hidden="true"></div>
+<script>
+const TOTAL=50,CATLABEL="国";
+const OPEN=[{"name": "サンテロ・ピノ・シャルドネ スプマンテ ブリュット", "price": 990, "category": "イタリア", "feature": "ちょっと一杯にちょうどいいベビーボトル。爽やかでやさしい辛口。", "attrs": {"種類": "スプマンテ", "産地": "", "容量": "200ml"}}, {"name": "バルディビエソ ブリュット", "price": 1045, "category": "チリ", "feature": "日々の食卓で気軽に開けられる、値ごろなハーフボトル。", "attrs": {"種類": "スパークリング", "産地": "", "容量": "375ml"}}, {"name": "カバ・ブルット トッレ・オリア", "price": 2200, "category": "スペイン", "feature": "ふだん使いで本格的な泡を楽しめる、価格以上の品質のカバ。", "attrs": {"種類": "カバ", "産地": "", "容量": ""}}, {"name": "ボルリード・ブラン・ド・ブラン・ブルット", "price": 2640, "category": "ポルトガル", "feature": "ポルトガルの産地バイラーダの、質の高いスパークリング。", "attrs": {"種類": "スパークリング", "産地": "バイラーダ", "容量": ""}}, {"name": "ロータリ タレント・ブリュット NV", "price": 2970, "category": "イタリア", "feature": "瓶内二次発酵の大手ロータリの定番。味と値ごろ感の両立が魅力。", "attrs": {"種類": "スプマンテ", "産地": "トレントDOC", "容量": ""}}, {"name": "クレマン・ド・ロワール・ブリュット・プラチーヌ", "price": 3960, "category": "フランス", "feature": "泡が細かくクリーミー。果実味とミネラルのバランスがよい辛口。", "attrs": {"種類": "クレマン", "産地": "ロワール", "容量": ""}}, {"name": "グラハムベック・ブリュット", "price": 4620, "category": "南アフリカ", "feature": "オバマ氏の大統領就任祝いで飲まれたと紹介されている一本。", "attrs": {"種類": "スパークリング", "産地": "ウエスタンケープ", "容量": ""}}, {"name": "ハッティングレイ・ヴァレー クラシック・レゼルヴ・ブリュット", "price": 8800, "category": "イギリス", "feature": "上級シャンパーニュに並ぶ風味と評される、イギリスの泡。", "attrs": {"種類": "スパークリング", "産地": "PDOイングリッシュ", "容量": ""}}];
+st0=9000;let yo=9000;const FACETS=[{key:'land',get:p=>p.category}];
+const SORTS={std:(a,b)=>a.price-b.price,lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price};
+function extra(p){return p.price<=yo}function extraReset(){yo=9000;document.querySelector('#yo').value=yo}
+const draw=a=>a.map(p=>`<article class="it${st.sel.includes(p.i)?' on':''}" data-p="${p.price}"><p class="p">${p.price.toLocaleString('ja-JP')}<small>円</small></p><div><h3>${p.name}</h3><p class="k">${[p.category,p.attrs['産地'],p.attrs['種類'],p.attrs['容量']].filter(Boolean).join('　')}</p><p>${p.feature}</p></div>${cmpBtn(p)}</article>`).join('');
+function after(){document.querySelector('#yv').textContent=yo.toLocaleString('ja-JP');document.querySelector('#tk').innerHTML=OPEN.map(p=>`<i class="${p.price<=yo?'':'off'}" style="left:calc(11px + (100% - 22px)*${(p.price-500)/8500})"></i>`).join('')}
+document.querySelector('#yo').oninput=e=>{yo=+e.target.value;update()};
+document.querySelector('#dm').innerHTML='<article class="it"><p class="p">0,000<small>円</small></p><div><h3>商品名が入ります</h3><p class="k">国　産地　種類</p><p>商品の説明が入ります。商品の説明が入ります。</p></div></article>'.repeat(3);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const LOCK='<svg class="lk" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14v2.6"/></svg>';
+const st={q:'',f:{},sort:'std',sel:[]};
+OPEN.forEach((p,i)=>{p.i=i;p.t=norm([p.name,p.category,p.feature,...Object.values(p.attrs)].join(' '))});
+const pass=(p,skip)=>st.q.split(/\s+/).filter(Boolean).every(w=>p.t.includes(norm(w)))&&FACETS.every(f=>f.key===skip||!st.f[f.key]||[].concat(f.get(p)).includes(st.f[f.key]))&&(!window.extra||extra(p));
+const list=()=>{const a=OPEN.filter(p=>pass(p)),s=SORTS[st.sort];return s?a.sort((x,y)=>s(x,y)||x.i-y.i):a};
+function buildChips(){for(const f of FACETS){const el=$('#f-'+f.key),vs=f.vals||[...new Set(OPEN.flatMap(f.get))].filter(Boolean);
+el.innerHTML=['',...vs].map(v=>`<button type="button" class="chip" data-v="${v}">${v||'すべて'}<b></b></button>`).join('');
+el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;st.f[f.key]=b.dataset.v===st.f[f.key]?'':b.dataset.v;update()}}}
+function syncChips(){for(const f of FACETS){const base=OPEN.filter(p=>pass(p,f.key));$$('#f-'+f.key+' .chip').forEach(b=>{const v=b.dataset.v,n=v?base.filter(p=>[].concat(f.get(p)).includes(v)).length:base.length;
+b.querySelector('b').textContent=n;b.setAttribute('aria-pressed',(st.f[f.key]||'')===v);b.classList.toggle('zero',!n)})}}
+const cmpBtn=p=>{const on=st.sel.includes(p.i);return `<button type="button" class="cmp" data-c="${p.i}" aria-pressed="${on}">${on?'比較から外す':'比較に入れる'}</button>`};
+function update(){const a=list(),fc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.c:null;syncChips();
+$('#hit').textContent=a.length;$('#list').innerHTML=a.length?draw(a):'<p class="none">条件に合う商品がありません。絞り込みをひとつ外すか、別の言葉で探してください。<button type="button" id="clr">条件をすべて外す</button></p>';
+const c=$('#clr');if(c)c.onclick=()=>{st.q='';st.f={};if(window.extraReset)extraReset();$('#q').value='';update()};
+if(fc!=null){const b=$(`[data-c="${fc}"]`);if(b)b.focus({preventScroll:true})}
+if(window.after)after(a);bar()}
+function bar(msg){const n=st.sel.length;$('#bar').hidden=!n;document.body.classList.toggle('hasbar',!!n);$('#bn').textContent=msg||(n<2?'比較に1点。もう1点選ぶと比べられます':`比較に${n}点`);$('#bo').disabled=n<2}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,k=st.sel.indexOf(i);
+if(k>=0)st.sel.splice(k,1);else if(st.sel.length>=3){bar('比較は3点まで。どれかを外してください');return}else st.sel.push(i);update()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();update()};
+if($('#sort'))$('#sort').onchange=e=>{st.sort=e.target.value;update()};
+$('#bc').onclick=()=>{st.sel=[];update()};
+$('#bo').onclick=()=>{const p=OPEN[st.sel[0]],n=st.sel.length-1,ks=Object.keys(p.attrs);
+const d=t=>`<td class="bl" aria-hidden="true">${t}</td>`.repeat(n),row=(k,v,t)=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${d(t)}</tr>`;
+$('#ct').innerHTML=`<table><thead><tr><th></th><th scope="col">${p.name}</th>${'<th class="bl" aria-hidden="true">商品名</th>'.repeat(n)}</tr></thead><tbody>${row('価格',yen(p.price),'0,000円')}${row(CATLABEL,p.category,'種類')}${ks.map(k=>row(k,p.attrs[k],'—　—')).join('')}${row('特徴',p.feature,'商品の説明が入ります')}</tbody></table><div class="cl" style="left:calc(var(--k) + (100% - var(--k))/${n+1})"><div>${LOCK}<span class="ck2">購入後に比較できます</span></div></div>`;
+$('#dlg').showModal()};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+$$('.wm').forEach(w=>w.innerHTML='<div>'+'<span>見本</span>'.repeat(420)+'</div>');
+$$('.lockmsg').forEach(e=>e.innerHTML=LOCK+'<strong>購入後に全商品を表示</strong><span>ほか'+(TOTAL-OPEN.length)+'件</span>');
+buildChips();update();
+
+</script></body></html>
