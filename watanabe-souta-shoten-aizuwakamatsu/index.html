@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>【提案用見本・鍵付き】会津の地酒を容量と種類でさがす｜渡辺宗太商店</title>
+<style>
+*{box-sizing:border-box}body{margin:0;-webkit-text-size-adjust:100%;background:#f4efe3;color:#26221a;font:15px/1.75 "Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}
+button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
+.wm{position:fixed;inset:0;z-index:50;pointer-events:none;display:grid;place-items:center;overflow:hidden}
+.wm span{font-size:min(38vw,400px);font-weight:700;transform:rotate(-30deg);opacity:.06;white-space:nowrap;letter-spacing:.1em;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+.bl{filter:blur(7px);user-select:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.notice{margin:0;background:#234236;color:#f4efe3;padding:9px 20px;font-size:13px;display:flex;flex-wrap:wrap;gap:0 18px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{border-bottom:3px double #234236;padding:30px 0 22px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end}
+.shop{margin:0;color:#8a5a1e;font-weight:700;letter-spacing:.14em;font-size:13px}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(26px,4.4vw,40px);line-height:1.35;margin:4px 0 8px;color:#234236;font-weight:600}
+.lead{margin:0;max-width:38em}
+.vtext{writing-mode:vertical-rl;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;letter-spacing:.35em;color:#8a5a1e;border-right:1px solid #c9b98f;padding-right:10px;height:150px}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:34px;padding:26px 0 10px;align-items:start}
+aside{position:sticky;top:16px;border-top:2px solid #234236;padding-top:14px}
+aside h2{font-size:14px;margin:0 0 10px;letter-spacing:.12em;color:#234236}
+aside label{display:block;font-size:13px;margin:14px 0 4px;color:#5c5546}
+aside input[type=search],aside select{width:100%;background:#fffdf6;border:1px solid #b8ab8c;border-radius:2px;padding:9px 10px;min-height:44px}
+.catbtn{display:flex;justify-content:space-between;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #ddd2b8;padding:10px 4px;cursor:pointer;min-height:44px}
+.catbtn[aria-pressed=true]{font-weight:700;color:#234236;box-shadow:inset 3px 0 0 #b33a2b}
+.catbtn b{font-weight:500;color:#8a5a1e}
+#count{margin:0 0 12px;color:#5c5546;font-size:13.5px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:#fffdf6;border:1px solid #ddd2b8;border-left:4px solid #234236;padding:16px 18px 14px;display:flex;flex-direction:column;gap:6px;scroll-margin:20px}
+.card h3{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:17px;line-height:1.5;margin:0;color:#1e2b23}
+.card p{margin:0;font-size:13.5px;color:#4c4638}
+.meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:#5c5546;border-top:1px dotted #c9b98f;padding-top:8px;margin-top:auto}
+.meta b{color:#234236;font-weight:600}
+.volbar{height:6px;background:#e7dec8;position:relative}
+.volbar i{position:absolute;left:0;top:0;bottom:0;background:#a67c37}
+.price{font-size:21px;font-weight:700;color:#234236}.price small{font-size:12px;font-weight:400;color:#5c5546}
+.pick{display:inline-flex;gap:7px;align-items:center;cursor:pointer;min-height:36px;font-size:13.5px}
+input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:#b33a2b}
+.locked{position:relative;margin-top:14px}
+.locked .grid{pointer-events:none}
+.lockmsg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:2}
+.lockmsg>div{background:#fffdf6;border:2px solid #234236;padding:16px 26px;display:flex;gap:14px;align-items:center;font-weight:700;color:#234236;text-align:left}
+#cmp{background:#fffdf6;border:1px solid #ddd2b8;padding:20px 22px;margin:22px 0;overflow-x:auto}
+#cmp h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;margin:0 0 8px;font-size:20px;color:#234236}
+#cmp table{border-collapse:collapse;width:100%;min-width:320px;table-layout:fixed}
+#cmp th,#cmp td{text-align:left;vertical-align:top;padding:9px 10px;overflow-wrap:anywhere;border-top:1px solid #e3d9c0}
+#cmp th{width:24%;font-weight:500;color:#5c5546}
+#cmp .locknote{display:flex;gap:10px;align-items:center;font-weight:700;color:#234236}
+#bar{position:sticky;bottom:0;z-index:40;background:#234236;color:#f4efe3;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 20px}
+#bar button{background:#b33a2b;color:#fff;border:0;border-radius:2px;padding:8px 18px;cursor:pointer;min-height:40px}
+#bar button:disabled{opacity:.45;cursor:default}
+#bar #clear{background:none;text-decoration:underline}
+#msg{font-weight:700}#msg:empty{display:none}
+footer{padding:24px 0 44px;font-size:13px;color:#5c5546}
+:focus-visible{outline:2px solid #b33a2b;outline-offset:2px}
+@media(max-width:760px){
+ .wrap{padding:0 16px}header{grid-template-columns:1fr}.vtext{display:none}
+ .layout{grid-template-columns:1fr;gap:18px}aside{position:static}
+ .grid{grid-template-columns:1fr}
+ #cmp{padding:16px 14px}#cmp th,#cmp td{padding:8px 6px;font-size:13.5px}
+ .notice{padding:9px 16px}
+}
+</style></head><body>
+<div class="wm" aria-hidden="true"><span>見本</span></div>
+<p class="notice"><b>提案用の見本です。公式サイトではありません。</b><span>渡辺宗太商店様の公式オンラインストア（souta-shoten.shop）の掲載内容から転記（2026年12月26日時点）</span></p>
+<div class="wrap">
+<header>
+<div><p class="shop">會津酒楽館 渡辺宗太商店（会津若松）</p>
+<h1>今夜の量で選ぶ、会津の地酒</h1>
+<p class="lead">しぼりたての新酒から、飲み切りサイズの小容量まで。容量の目盛りと種類で絞って、飲む場面に合う一本を探せる見本です。</p></div>
+<p class="vtext" aria-hidden="true">会津の地酒</p>
+</header>
+<div class="layout">
+<aside>
+<h2>探し方</h2>
+<div id="cats" role="group" aria-label="掲載区分でしぼる"></div>
+<label for="q">キーワード</label>
+<input id="q" type="search" placeholder="銘柄・種類で探す">
+<label for="vol">内容量</label>
+<select id="vol"><option value="">すべての容量</option><option value="180ml">180ml</option><option value="300ml">300ml</option><option value="720ml">720ml</option></select>
+<label for="sort">並び替え</label>
+<select id="sort"><option value="">掲載順</option><option value="pa">価格の安い順</option><option value="pd">価格の高い順</option><option value="va">容量の小さい順</option><option value="vd">容量の大きい順</option></select>
+</aside>
+<main>
+<p id="count" aria-live="polite"></p>
+<div class="grid" id="list"></div>
+<section id="cmp" hidden aria-label="比較表"><h2>比較表</h2><table><tbody id="cmpT"></tbody></table>
+<p class="locknote"><svg viewBox="0 0 20 24" width="18" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>この見本では1点だけ表示しています。残りは購入後に比較できます</p></section>
+<div class="locked" id="locked"></div>
+</main>
+</div>
+<footer>価格は税込です。「—」は、公式オンラインストアの商品名からは分からなかった項目です。種類の区分は商品名の表記によります。お酒は20歳になってから。</footer>
+</div>
+<div id="bar" hidden><span id="barText"></span><span id="msg" role="alert"></span><button id="openCmp">比較表を開く</button><button id="clear">選択を外す</button></div>
+<script>
+const OPEN=[{"name": "国権 春一番 本醸造生原酒【720ml】", "price": 1760, "category": "しぼりたて新酒", "description": "公式オンラインストアの「しぼりたて新酒」に掲載されている720mlの一本です。商品名の表記では本醸造生原酒にあたります。", "attrs": {"内容量": "720ml", "種類": "本醸造生原酒"}, "source_url": "https://souta-shoten.shop/?mode=grp&gid=14138"}, {"name": "会津娘 純米酒【300ml】", "price": 798, "category": "お試しサイズ！小容量", "description": "公式オンラインストアの「お試しサイズ！小容量」に掲載されている300mlの一本です。商品名の表記では純米酒にあたります。", "attrs": {"内容量": "300ml", "種類": "純米酒"}, "source_url": "https://souta-shoten.shop/?mode=grp&gid=3212761"}, {"name": "奈良萬 純米吟醸 酒未来 生【720ml】", "price": 2530, "category": "しぼりたて新酒", "description": "公式オンラインストアの「しぼりたて新酒」に掲載されている720mlの一本です。商品名の表記では純米吟醸にあたります。", "attrs": {"内容量": "720ml", "種類": "純米吟醸"}, "source_url": "https://souta-shoten.shop/?mode=grp&gid=14138"}, {"name": "天明 純米カップ【180ml】", "price": 495, "category": "お試しサイズ！小容量", "description": "公式オンラインストアの「お試しサイズ！小容量」に掲載されている180mlの一本です。商品名の表記では純米カップにあたります。", "attrs": {"内容量": "180ml", "種類": "純米カップ"}, "source_url": "https://souta-shoten.shop/?mode=grp&gid=3212761"}, {"name": "天明 冬迎え、ゆきとはつひ。 貴醸酒【720ml】", "price": 2475, "category": "しぼりたて新酒", "description": "公式オンラインストアの「しぼりたて新酒」に掲載されている720mlの一本です。商品名の表記では貴醸酒にあたります。", "attrs": {"内容量": "720ml", "種類": "貴醸酒"}, "source_url": "https://souta-shoten.shop/?mode=grp&gid=14138"}, {"name": "会津中将 大吟醸【300ml】", "price": 1320, "category": "お試しサイズ！小容量", "description": "公式オンラインストアの「お試しサイズ！小容量」に掲載されている300mlの一本です。商品名の表記では大吟醸にあたります。", "attrs": {"内容量": "300ml", "種類": "大吟醸"}, "source_url": "https://souta-shoten.shop/?mode=grp&gid=3212761"}, {"name": "會津宮泉 純米にごり 生【720ml】", "price": 2000, "category": "しぼりたて新酒", "description": "公式オンラインストアの「しぼりたて新酒」に掲載されている720mlの一本です。商品名の表記では純米にごり生にあたります。", "attrs": {"内容量": "720ml", "種類": "純米にごり生"}, "source_url": "https://souta-shoten.shop/?mode=grp&gid=14138"}, {"name": "てふ 白 純米酒【300ml】", "price": 880, "category": "お試しサイズ！小容量", "description": "公式オンラインストアの「お試しサイズ！小容量」に掲載されている300mlの一本です。商品名の表記では純米酒にあたります。", "attrs": {"内容量": "300ml", "種類": "純米酒"}, "source_url": "https://souta-shoten.shop/?mode=grp&gid=3212761"}];
+const $=s=>document.querySelector(s),yen=n=>n.toLocaleString('ja-JP');
+const LOCK='<svg viewBox="0 0 20 24" width="18" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>';
+const cats=[...new Set(OPEN.map(p=>p.category))];
+const volMl=v=>parseFloat(v)*(v.includes('L')?1000:1);
+let cat='';const picked=[];
+function togglePick(i){const k=picked.indexOf(i);
+ if(k>=0)picked.splice(k,1);
+ else{if(picked.length>=3){$('#msg').textContent='比較できるのは3点までです。どれかを外してください。';render();return}picked.push(i)}
+ $('#msg').textContent='';render();bar()}
+function bar(){$('#bar').hidden=!picked.length;
+ $('#barText').textContent=picked.length<2?'1点を選択中。あと1点選ぶと比べられます':picked.length+'点を選択中';
+ $('#openCmp').disabled=picked.length<2;
+ if(picked.length<2)$('#cmp').hidden=true;else if(!$('#cmp').hidden)drawCmp()}
+function drawCmp(){const a=OPEN[picked[0]],n=picked.length-1;
+ const cell='<td><span class="bl" aria-hidden="true">—</span></td>'.repeat(n);
+ const rows=[['掲載区分',a.category],['内容量',a.attrs['内容量']],['種類',a.attrs['種類']||'—'],['説明',a.description]];
+ $('#cmpT').innerHTML='<tr><th scope="row">商品名</th><td><b>'+a.name+'</b></td>'+'<td><span class="bl" aria-hidden="true">商品名</span></td>'.repeat(n)+'</tr>'
+ +'<tr><th scope="row">価格</th><td>'+yen(a.price)+'円（税込）</td>'+'<td><span class="bl" aria-hidden="true">0,000円</span></td>'.repeat(n)+'</tr>'
+ +rows.map(([k,v])=>'<tr><th scope="row">'+k+'</th><td>'+v+'</td>'+cell+'</tr>').join('')}
+document.addEventListener('change',e=>{const c=e.target.closest('[data-pick]');if(c)togglePick(+c.dataset.pick)});
+$('#openCmp').onclick=()=>{$('#msg').textContent='';drawCmp();$('#cmp').hidden=false;$('#cmp').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('#clear').onclick=()=>{picked.length=0;$('#msg').textContent='';render();bar()};
+const hit=(p,q)=>{const t=(p.name+' '+p.category+' '+p.attrs['種類']+' '+p.attrs['内容量']).normalize('NFKC').toLowerCase();
+ return q.normalize('NFKC').toLowerCase().split(/\s+/).every(w=>t.includes(w))};
+function render(){const q=$('#q').value.trim(),s=$('#sort').value,v=$('#vol').value;
+ const base=OPEN.map((p,i)=>i).filter(i=>(!q||hit(OPEN[i],q))&&(!v||OPEN[i].attrs['内容量']===v));
+ $('#cats').innerHTML=['',...cats].map(c=>'<button class="catbtn" aria-pressed="'+(c===cat)+'" data-c="'+c+'"><span>'+(c||'すべて')+'</span><b>'+base.filter(i=>!c||OPEN[i].category===c).length+'</b></button>').join('');
+ let vis=base.filter(i=>!cat||OPEN[i].category===cat);
+ const f={pa:(a,b)=>OPEN[a].price-OPEN[b].price,pd:(a,b)=>OPEN[b].price-OPEN[a].price,
+  va:(a,b)=>volMl(OPEN[a].attrs['内容量'])-volMl(OPEN[b].attrs['内容量']),
+  vd:(a,b)=>volMl(OPEN[b].attrs['内容量'])-volMl(OPEN[a].attrs['内容量'])}[s];
+ if(f)vis=[...vis].sort(f);
+ $('#count').textContent='見本の8点のうち'+vis.length+'点を表示';
+ $('#list').innerHTML=vis.map(i=>{const p=OPEN[i];
+  const pct=Math.max(8,Math.round(volMl(p.attrs['内容量'])/1800*100));
+  return '<article class="card"><h3>'+p.name+'</h3><p>'+p.description+'</p>'
+  +'<div class="volbar" aria-hidden="true"><i style="width:'+pct+'%"></i></div>'
+  +'<div class="meta"><span>区分 <b>'+p.category+'</b></span><span>種類 <b>'+(p.attrs['種類']||'—')+'</b></span><span>内容量 <b>'+p.attrs['内容量']+'</b></span></div>'
+  +'<div class="price">'+yen(p.price)+'<small> 円（税込）</small></div>'
+  +'<label class="pick"><input type="checkbox" data-pick="'+i+'" '+(picked.includes(i)?'checked':'')+'>比べる</label></article>'}).join('')
+  ||'<p>見本の8点には見つかりませんでした。言葉を短くするか、「すべて」に戻してください。</p>'}
+$('#q').oninput=$('#sort').onchange=$('#vol').onchange=()=>render();
+$('#cats').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;render();const n=document.querySelector('[data-c="'+cat+'"]');if(n)n.focus()}};
+$('#locked').innerHTML='<div class="grid bl" aria-hidden="true">'
+ +('<article class="card"><h3>商品名</h3><p>商品の説明がここに入ります</p><div class="meta"><span>区分 <b>—</b></span><span>内容量 <b>—</b></span></div><div class="price">0,000<small> 円（税込）</small></div></article>').repeat(4)
+ +'</div><div class="lockmsg"><div>'+LOCK+'<span>残り32点（全40点）<br>購入後に全商品を表示</span></div></div>';
+render();
+</script></body></html>

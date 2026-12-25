@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>【提案用見本・鍵付き】藍菖窯のうつわをさがす</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1ea;color:#2b2721;font:15px/1.75 "Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;-webkit-text-size-adjust:100%}
+button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
+.wm{position:fixed;inset:0;z-index:50;pointer-events:none;display:grid;place-items:center;overflow:hidden}
+.wm span{font-size:min(38vw,380px);font-weight:700;transform:rotate(-30deg);opacity:.06;white-space:nowrap;letter-spacing:.12em;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+.bl{filter:blur(7px);user-select:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.notice{margin:0;background:#33413a;color:#fff;padding:9px 20px;font-size:13px;display:flex;flex-wrap:wrap;gap:0 18px}
+.w{max-width:1020px;margin:0 auto;padding:0 20px}
+header{border-bottom:2px solid #33413a;padding:36px 0 26px}
+.shop{margin:0;color:#5c665e;font-size:13.5px;letter-spacing:.08em}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:600;font-size:clamp(26px,4.4vw,38px);line-height:1.45;margin:4px 0 10px;color:#26332c}
+.lead{max-width:38em;margin:0;color:#4a443a}
+.tools{display:grid;grid-template-columns:1fr auto;gap:12px 20px;padding:24px 0 12px}
+.tools input,.tools select{background:#fff;border:1px solid #b9b2a4;padding:9px 12px;width:100%;min-height:44px;border-radius:2px}
+.chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
+.chips button{background:#e9e4d8;border:0;border-bottom:3px solid transparent;padding:8px 14px;cursor:pointer;min-height:42px}
+.chips button[aria-pressed=true]{background:#fff;border-color:#7a4a2b;font-weight:700;color:#26332c}
+.chips b{margin-left:6px;font-weight:500}
+#count{margin:0 0 8px}#msg{font-weight:700}#msg:empty{display:none}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 240px 118px;gap:22px;background:#fff;border:1px solid #ddd6c8;padding:20px 22px;margin-bottom:10px;align-items:start;scroll-margin:20px}
+.row h3{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:18px;line-height:1.5;margin:0;font-weight:600}
+.row p{margin:4px 0 0}.cat{font-size:13px;color:#7a4a2b;letter-spacing:.06em}
+.row dl{display:grid;grid-template-columns:auto 1fr;gap:0 14px;margin:2px 0 0;font-size:13.5px}
+.row dt{color:#6b6455}.row dd{margin:0}
+.pr{text-align:right;white-space:nowrap}.pr .yen{font-size:21px;font-weight:600}.pr small{font-size:12px;color:#6b6455}
+label.pick{cursor:pointer;display:inline-flex;gap:.5em;align-items:center;min-height:36px;white-space:nowrap;font-size:13.5px}
+input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:#7a4a2b}
+.pr .pick{margin-top:6px;display:flex;justify-content:flex-end}
+.locked{position:relative;margin-top:10px}
+.lockmsg{display:flex;gap:12px;align-items:center}
+.locked .lockmsg{position:absolute;inset:0;justify-content:center;z-index:2;margin:0;padding:16px}
+.locked .lockmsg div{background:#fff;border:2px solid #33413a;padding:16px 24px;display:flex;gap:14px;align-items:center;font-weight:700;text-align:center}
+#cmp{background:#fff;border:1px solid #ddd6c8;padding:20px 22px;margin:20px 0;overflow-x:auto}
+#cmp h2{margin:0 0 8px;font-size:20px;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:600}
+#cmp table{border-collapse:collapse;width:100%;min-width:320px;table-layout:fixed}
+#cmp th,#cmp td{text-align:left;vertical-align:top;padding:10px 12px;overflow-wrap:anywhere;border-top:1px solid #e3ddcf}
+#cmp th{width:24%;font-weight:500;color:#6b6455}
+#bar{position:sticky;bottom:0;z-index:40;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 16px;background:#33413a;color:#fff}
+#bar button{padding:8px 16px;cursor:pointer;min-height:40px;background:#7a4a2b;color:#fff;border:0;border-radius:2px}
+#bar button:disabled{opacity:.45;cursor:default}
+#bar #clear{background:none;text-decoration:underline}
+footer{padding:26px 0 40px;font-size:13px;color:#6b6455}
+:focus-visible{outline:2px solid #7a4a2b;outline-offset:2px}
+@media(max-width:760px){.w{padding:0 16px}.tools{grid-template-columns:1fr}.row{grid-template-columns:minmax(0,1fr);gap:8px;padding:16px}.pr{text-align:left;display:flex;justify-content:space-between;align-items:center}.pr .pick{margin:0}#cmp th,#cmp td{padding:9px 7px;font-size:13.5px}.notice{padding:9px 16px}header{padding:28px 0 20px}}
+</style></head><body>
+<div class="wm" aria-hidden="true"><span>見本</span></div>
+<p class="notice"><b>提案用の見本です。公式サイトではありません。</b><span>藍菖窯様のオンラインショップ掲載内容から転記・要約（2026年12月26日時点）</span></p>
+<header><div class="w"><p class="shop">藍菖窯（らんしょうがま）　三重県いなべ市藤原町</p><h1>薪窯の景色と、絵付けのうつわ</h1>
+<p class="lead">父娘ふたりで作る、薪窯のうつわと手描きの絵付けのうつわ。大きさ・重さ・容量で比べながら、暮らしに合う一点を探せます。</p></div></header>
+<main class="w">
+<div class="tools"><label><span class="sr">キーワードで探す</span><input id="q" type="search" placeholder="名前や特徴で探す（例: 絵付け）"></label>
+<label><span class="sr">並び替え</span><select id="sort"><option value="">掲載順</option><option value="pa">価格の安い順</option><option value="pd">価格の高い順</option><option value="wa">軽い順</option></select></label>
+<div class="chips" id="chips" role="group" aria-label="種類でしぼる"></div></div>
+<p id="count" aria-live="polite"></p><div id="list"></div>
+<section id="cmp" hidden aria-label="比較表"><h2>比較表</h2><table><tbody id="cmpT"></tbody></table>
+<p class="lockmsg"><svg viewBox="0 0 20 24" width="20" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>この見本では1点だけ表示しています。残りは購入後に比較できます</p></section>
+<div class="locked" id="locked"></div>
+</main>
+<div id="bar" hidden><span id="barText"></span><span id="msg" role="alert"></span><button id="openCmp">比較表を開く</button><button id="clear">選択を外す</button></div>
+<footer class="w">価格はオンラインショップの掲載価格（円）です。空欄の「—」は、掲載ページに記載が見つからなかった項目です。一点ものが多く、売り切れの場合は掲載が変わります。</footer>
+<script>
+const OPEN=[{"name":"ドウダンツツジのタンブラー","category":"タンブラー","price":4500,"description":"薪窯で焼いた器に釉薬と絵付けを施して再焼成した一点もの。乳白色の地に炎の色が見える。","size":"直径約8cm、高さ約9.3cm","weight":"約140g","capacity":"約200ml","material":"陶器"},{"name":"シェパードの湯呑み（高さ約7.5cm）","category":"湯呑み","price":2530,"description":"シェパードの顔のレリーフ付き。父がブレンドしたラベンダー色の釉薬を使う。","size":"直径約9cm、高さ約7.5cm","weight":"約181g","capacity":"約200ml","material":"陶器"},{"name":"セイタカシギの豆皿","category":"豆皿・ミニ皿","price":1760,"description":"浅い水辺で見られるセイタカシギを描いた豆皿。薬味や小さな惣菜、アクセサリー置きにも使える。","size":"直径約9.5cm、高さ約2.5cm","weight":"約86g","capacity":"","material":"陶器"},{"name":"釉薬の花器","category":"花器","price":4400,"description":"艶のある黒い釉薬の花器で、徳利としても使える。緩やかな削りの手仕事が入る。","size":"直径約6.5cm、高さ約11cm","weight":"約161g","capacity":"8分目でおよそ150ml","material":"陶器"},{"name":"備前のタンブラー（直径約7.8cm）","category":"タンブラー","price":4000,"description":"備前の土を使い薪窯で焼いた一点もの。内側に自然釉の「胡麻」と呼ばれる景色が見える。","size":"直径約7.8cm、高さ約10.8cm","weight":"約158g","capacity":"約200ml","material":"陶器"},{"name":"野花の湯呑み","category":"湯呑み","price":2800,"description":"身近な植物をスケッチして絵付けした小ぶりの湯呑み。360度どこから見ても花の絵付けが楽しめる。","size":"直径約8cm、高さ約7cm","weight":"約157g","capacity":"約150ml","material":"陶器"},{"name":"アカゲラのミニ皿","category":"豆皿・ミニ皿","price":1320,"description":"手びねりの最も小さいサイズのミニ皿にアカゲラを絵付けした。指輪やピアスの置き場にも使える。","size":"直径約7cm、高さ約1cm","weight":"約34g","capacity":"","material":"陶器"},{"name":"薪窯の花器（高さ約17.5cm）","category":"花器","price":10000,"description":"すらりとした筒状で花をたくさん活けられる一点もの。明るいグレーの諧調と模様が楽しめる。","size":"直径約8cm、高さ約17.5cm","weight":"約544g","capacity":"","material":"陶器"}];
+const $=s=>document.querySelector(s),yen=n=>n.toLocaleString('ja-JP');
+const LOCK='<svg viewBox="0 0 20 24" width="18" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>';
+const picked=[];let cat='';
+const hit=(p,q)=>{const t=JSON.stringify(p).normalize('NFKC').toLowerCase();return q.normalize('NFKC').toLowerCase().split(/\s+/).every(w=>t.includes(w))};
+function togglePick(i){const k=picked.indexOf(i);if(k>=0)picked.splice(k,1);else{if(picked.length>=3){$('#msg').textContent='比較できるのは3点までです。どれかを外してください。';render();return}picked.push(i)}$('#msg').textContent='';render();bar()}
+function bar(){$('#bar').hidden=!picked.length;$('#barText').textContent=picked.length<2?'1点を選択中。あと1点選ぶと比べられます':picked.length+'点を選択中';$('#openCmp').disabled=picked.length<2;if(picked.length<2)$('#cmp').hidden=true;else if(!$('#cmp').hidden)drawCmp()}
+const rows=p=>[['種類',p.category],['大きさ',p.size],['重さ',p.weight],['容量',p.capacity],['素材',p.material]];
+function drawCmp(){const a=OPEN[picked[0]],n=picked.length-1;
+ const cell='<td><span class="bl" aria-hidden="true">—</span></td>'.repeat(n);
+ $('#cmpT').innerHTML='<tr><th scope="row">商品名</th><td><b>'+a.name+'</b></td>'+'<td><span class="bl" aria-hidden="true">商品名</span></td>'.repeat(n)+'</tr>'
+ +'<tr><th scope="row">価格</th><td>'+yen(a.price)+'円</td>'+'<td><span class="bl" aria-hidden="true">0,000円</span></td>'.repeat(n)+'</tr>'
+ +rows(a).map(function(r){return '<tr><th scope="row">'+r[0]+'</th><td>'+(r[1]||'—')+'</td>'+cell+'</tr>'}).join('')}
+document.addEventListener('change',e=>{const c=e.target.closest('[data-pick]');if(c)togglePick(+c.dataset.pick)});
+$('#openCmp').onclick=()=>{$('#msg').textContent='';drawCmp();$('#cmp').hidden=false;$('#cmp').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('#clear').onclick=()=>{picked.length=0;$('#msg').textContent='';render();bar()};
+const cats=['タンブラー','湯呑み','豆皿・ミニ皿','花器'];
+function render(){const q=$('#q').value.trim(),s=$('#sort').value;
+ const base=OPEN.map((p,i)=>i).filter(i=>!q||hit(OPEN[i],q));
+ $('#chips').innerHTML=['',...cats].map(c=>'<button aria-pressed="'+(c===cat)+'" data-c="'+c+'">'+(c||'すべて')+'<b>'+base.filter(i=>!c||OPEN[i].category===c).length+'</b></button>').join('');
+ let vis=base.filter(i=>!cat||OPEN[i].category===cat);
+ const f={pa:(a,b)=>OPEN[a].price-OPEN[b].price,pd:(a,b)=>OPEN[b].price-OPEN[a].price,wa:(a,b)=>parseFloat(OPEN[a].weight.replace(/[^0-9.]/g,''))-parseFloat(OPEN[b].weight.replace(/[^0-9.]/g,''))}[s];
+ if(f)vis=vis.slice().sort(f);
+ $('#count').textContent='見本の8点のうち'+vis.length+'点を表示';
+ $('#list').innerHTML=vis.map(i=>{const p=OPEN[i];return '<article class="row" id="p'+i+'"><div><p class="cat">'+p.category+'</p><h3>'+p.name+'</h3><p>'+p.description+'</p></div>'
+ +'<dl><dt>大きさ</dt><dd>'+(p.size||'—')+'</dd><dt>重さ</dt><dd>'+(p.weight||'—')+'</dd><dt>容量</dt><dd>'+(p.capacity||'—')+'</dd><dt>素材</dt><dd>'+(p.material||'—')+'</dd></dl>'
+ +'<div class="pr"><span><span class="yen">'+yen(p.price)+'</span> <small>円</small></span><label class="pick"><input type="checkbox" data-pick="'+i+'" '+(picked.includes(i)?'checked':'')+'>比べる</label></div></article>'}).join('')
+ ||'<p>見本の8点には見つかりませんでした。言葉を短くするか、「すべて」に戻してください。</p>'}
+$('#q').oninput=$('#sort').onchange=()=>render();
+$('#chips').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;render();const n=document.querySelector('[data-c="'+cat+'"]');if(n)n.focus()}};
+$('#locked').innerHTML='<div class="bl" aria-hidden="true">'
+ +('<div class="row"><div><p class="cat">種類</p><h3>商品名</h3><p>商品の説明がここに入ります</p></div><dl><dt>大きさ</dt><dd>—</dd><dt>重さ</dt><dd>—</dd></dl><div class="pr"><span class="yen">0,000</span> <small>円</small></div></div>').repeat(4)
+ +'</div><div class="lockmsg"><div>'+LOCK+'<span>残り32点（全40点）<br>購入後に全商品を表示</span></div></div>';
+render();
+</script></body></html>

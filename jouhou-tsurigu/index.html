@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>【提案用見本・鍵付き】フックをサイズでさがす｜城峰釣具店</title>
+<style>
+*{box-sizing:border-box}body{margin:0;-webkit-text-size-adjust:100%;background:#f4f3ee;color:#1c2420;font:15px/1.75 "Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
+.wm{position:fixed;inset:0;z-index:50;pointer-events:none;display:grid;place-items:center;overflow:hidden}
+.wm span{font-size:min(38vw,400px);font-weight:700;transform:rotate(-30deg);opacity:.06;white-space:nowrap;letter-spacing:.1em}
+.bl{filter:blur(7px);user-select:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.notice{margin:0;background:#17352a;color:#fff;padding:9px 20px;font-size:13px;display:flex;flex-wrap:wrap;gap:0 18px}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+header{border-bottom:3px solid #17352a;padding:30px 0 22px;background:#e9e7db}
+.shop{margin:0;font-weight:700;color:#17352a;letter-spacing:.06em}
+h1{font-size:clamp(24px,4vw,36px);line-height:1.4;margin:4px 0 8px;color:#17352a}
+.lead{max-width:38em;margin:0}
+.tools{display:grid;grid-template-columns:1fr 220px;gap:12px 20px;padding:22px 0 12px}
+.tools input,.tools select{background:#fff;border:1px solid #9aa39c;padding:9px 12px;width:100%;min-height:44px;border-radius:2px}
+.chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
+.chips button{background:#e3e1d4;border:0;border-bottom:3px solid transparent;padding:8px 14px;cursor:pointer;min-height:42px}
+.chips button[aria-pressed=true]{background:#fff;border-color:#c2571b;font-weight:700;color:#17352a}
+.chips b{margin-left:6px;font-weight:500}
+#count{margin:0 0 8px}#msg{font-weight:700;color:#a33c0d}#msg:empty{display:none}
+.row{display:grid;grid-template-columns:92px minmax(0,1fr) 210px 118px;gap:20px;background:#fff;border-left:4px solid #17352a;padding:16px 20px 16px 14px;margin-bottom:8px;align-items:center;scroll-margin:20px}
+.row.hl{outline:2px solid #c2571b}
+.size{text-align:center;color:#17352a;font-weight:700;font-size:19px;line-height:1.25}
+.size svg{display:block;margin:0 auto 4px}
+.size small{display:block;font-size:11.5px;font-weight:400;color:#555}
+.row h3{font-size:16.5px;line-height:1.55;margin:0}
+.row p{margin:2px 0 0}
+.maker{font-size:13px;color:#555}
+.row dl{display:grid;grid-template-columns:auto 1fr;gap:0 12px;margin:0;font-size:13.5px}
+.row dt{color:#555}.row dd{margin:0}
+.pr{text-align:right;font-size:20px;font-weight:700;white-space:nowrap}
+.pr small{font-size:12px;font-weight:400}
+.pick{cursor:pointer;display:flex;gap:6px;align-items:center;justify-content:flex-end;min-height:36px;font-size:13.5px;font-weight:400;margin-top:4px}
+input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:#c2571b}
+.locked{position:relative;margin-top:8px}
+.locked .lockmsg{position:absolute;inset:0;display:flex;justify-content:center;align-items:center;z-index:2;margin:0}
+.locked .lockmsg div{background:#fff;border:2px solid #17352a;padding:14px 22px;display:flex;gap:12px;align-items:center;font-weight:700;color:#17352a}
+#cmp{background:#fff;padding:18px 22px;margin:18px 0;overflow-x:auto}
+#cmp h2{margin:0 0 8px;font-size:19px;color:#17352a}
+#cmp table{border-collapse:collapse;width:100%;min-width:320px;table-layout:fixed}
+#cmp th,#cmp td{text-align:left;vertical-align:top;padding:9px 12px;overflow-wrap:anywhere;border-top:1px solid #ddd}
+#cmp th{width:24%;font-weight:500;color:#555}
+#cmp .lockmsg{display:flex;gap:10px;align-items:center;color:#17352a;font-weight:700}
+#bar{position:sticky;bottom:0;z-index:40;background:#17352a;color:#fff;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 16px}
+#bar button{background:#c2571b;color:#fff;border:0;border-radius:2px;padding:8px 16px;cursor:pointer;min-height:40px}
+#bar button:disabled{opacity:.45;cursor:default}
+#bar #clear{background:none;text-decoration:underline}
+footer{padding:24px 0 40px;font-size:13px;color:#555}
+:focus-visible{outline:2px solid #c2571b;outline-offset:2px}
+@media(max-width:760px){.w{padding:0 14px}.tools{grid-template-columns:1fr}.row{grid-template-columns:64px minmax(0,1fr);gap:6px 14px;padding:14px}.row dl,.pr{grid-column:2}.pr{text-align:left;display:flex;justify-content:space-between;align-items:center}.pick{margin:0}#cmp th,#cmp td{padding:8px 7px;font-size:13.5px}.notice{padding:9px 14px}}
+</style></head><body>
+<div class="wm" aria-hidden="true"><span>見本</span></div>
+<p class="notice"><b>提案用の見本です。公式サイトではありません。</b><span>城峰釣具店様の公式通販サイト（fishing-shop-jh.com）の「フック」カテゴリ掲載内容から転記（2026年12月26日時点）</span></p>
+<header><div class="w"><p class="shop">城峰釣具店　秩父の釣り具さん</p><h1>フックをサイズでさがす</h1>
+<p class="lead">エリアトラウト用のフックは、号数と入り数で値段が変わります。この見本では、公式通販のフックカテゴリに載っている商品のうち最初の8点を、号数・メーカー・価格で比べられる形にしました。</p></div></header>
+<main class="w">
+<div class="tools">
+<label><span class="sr">キーワードで探す</span><input id="q" type="search" placeholder="商品名・メーカー・号数で探す（例: #8）"></label>
+<label><span class="sr">並び替え</span><select id="sort"><option value="">掲載順</option><option value="pa">価格の安い順</option><option value="pd">価格の高い順</option><option value="sa">号数の小さい順</option><option value="sd">号数の大きい順</option></select></label>
+<div class="chips" id="chips" role="group" aria-label="メーカーでしぼる"></div>
+</div>
+<p id="count" aria-live="polite"></p><p id="msg" role="alert"></p>
+<div id="list"></div>
+<section id="cmp" hidden aria-label="比較表"><h2>比較表</h2><table><tbody id="cmpT"></tbody></table>
+<p class="lockmsg"><svg viewBox="0 0 20 24" width="18" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>この見本では1点だけ表示しています。残りは購入後に比較できます</p></section>
+<div class="locked" id="locked"></div>
+</main>
+<div id="bar" hidden><span id="barText"></span><button id="openCmp">比較表を開く</button><button id="clear">選択を外す</button></div>
+<footer class="w">価格は税込です。「—」は、公式通販の商品名に表記がなかった項目です。号数・入り数は商品名の表記によります。</footer>
+<script>
+const OPEN=[{"name": "カルティバ マイクロスプリットリングオープナー #ピンク", "price": 2155, "category": "フック", "maker": "カルティバ", "kind": "オープナー", "size": "", "pack": "", "feature": "マイクロスプリットリング用のオープナー。色はピンクです。"}, {"name": "カルティバ マイクロスプリットリングオープナー #グレー", "price": 2155, "category": "フック", "maker": "カルティバ", "kind": "オープナー", "size": "", "pack": "", "feature": "マイクロスプリットリング用のオープナー。色はグレーです。"}, {"name": "ベルベットアーツ キャンバスフック ボーナスパック #11", "price": 1395, "category": "フック", "maker": "ベルベットアーツ", "kind": "フック", "size": "#11", "pack": "ボーナスパック", "feature": "ベルベットアーツのフックです。サイズは#11です。ボーナスパックの商品です。"}, {"name": "ベルベットアーツ キャンバスフック ボーナスパック #9", "price": 1395, "category": "フック", "maker": "ベルベットアーツ", "kind": "フック", "size": "#9", "pack": "ボーナスパック", "feature": "ベルベットアーツのフックです。サイズは#9です。ボーナスパックの商品です。"}, {"name": "ベルベットアーツ キャンバスフック ボーナスパック #8.6", "price": 1395, "category": "フック", "maker": "ベルベットアーツ", "kind": "フック", "size": "#8.6", "pack": "ボーナスパック", "feature": "ベルベットアーツのフックです。サイズは#8.6です。ボーナスパックの商品です。"}, {"name": "ベルベットアーツ キャンバスフック ボーナスパック #8", "price": 1395, "category": "フック", "maker": "ベルベットアーツ", "kind": "フック", "size": "#8", "pack": "ボーナスパック", "feature": "ベルベットアーツのフックです。サイズは#8です。ボーナスパックの商品です。"}, {"name": "ベルベットアーツ キャンバスフック ボーナスパック #7.5", "price": 1395, "category": "フック", "maker": "ベルベットアーツ", "kind": "フック", "size": "#7.5", "pack": "ボーナスパック", "feature": "ベルベットアーツのフックです。サイズは#7.5です。ボーナスパックの商品です。"}, {"name": "ベルベットアーツ キャンバスフック ボーナスパック #7", "price": 1395, "category": "フック", "maker": "ベルベットアーツ", "kind": "フック", "size": "#7", "pack": "ボーナスパック", "feature": "ベルベットアーツのフックです。サイズは#7です。ボーナスパックの商品です。"}];
+const $=s=>document.querySelector(s),yen=n=>n.toLocaleString('ja-JP');
+const LOCK='<svg viewBox="0 0 20 24" width="18" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>';
+const hookSvg='<svg viewBox="0 0 36 44" width="30" height="37" aria-hidden="true" fill="none" stroke="#17352a" stroke-width="2"><circle cx="18" cy="6" r="3.5"/><path d="M18 10v18c0 7-4 11-10 11-5 0-8-3.5-8-8 0-3 1.8-5.5 4.5-6.5"/></svg>';
+const picked=[];let maker='',vis=[];
+const sizeNum=p=>p.size?parseFloat(p.size.slice(1)):999;
+const hit=(p,q)=>{const t=JSON.stringify(p).normalize('NFKC').toLowerCase();return q.normalize('NFKC').toLowerCase().split(/\s+/).every(w=>t.includes(w))};
+function render(){
+ const q=$('#q').value.trim(),s=$('#sort').value;
+ const base=OPEN.map((p,i)=>i).filter(i=>!q||hit(OPEN[i],q));
+ const makers=[...new Set(OPEN.map(p=>p.maker))];
+ $('#chips').innerHTML=['',...makers].map(c=>`<button aria-pressed="${c===maker}" data-c="${c}">${c||'すべて'}<b>${base.filter(i=>!c||OPEN[i].maker===c).length}</b></button>`).join('');
+ vis=base.filter(i=>!maker||OPEN[i].maker===maker);
+ const f={pa:(a,b)=>OPEN[a].price-OPEN[b].price,pd:(a,b)=>OPEN[b].price-OPEN[a].price,sa:(a,b)=>sizeNum(OPEN[a])-sizeNum(OPEN[b]),sd:(a,b)=>sizeNum(OPEN[b])-sizeNum(OPEN[a])}[s];
+ if(f)vis=[...vis].sort(f);
+ $('#count').textContent=`見本の8点のうち${vis.length}点を表示`;
+ $('#list').innerHTML=vis.map(i=>{const p=OPEN[i];return `<article class="row" id="p${i}"><div class="size">${hookSvg}${p.size||'—'}<small>${p.size?'号数':'号数表記なし'}</small></div><div><h3>${p.name}</h3><p class="maker">${p.maker}／${p.kind}</p><p>${p.feature}</p></div><dl><dt>メーカー</dt><dd>${p.maker}</dd><dt>号数</dt><dd>${p.size||'—'}</dd><dt>入り数・形態</dt><dd>${p.pack||'—'}</dd></dl><div class="pr"><span>${yen(p.price)}<small> 円（税込）</small></span><label class="pick"><input type="checkbox" data-pick="${i}" ${picked.includes(i)?'checked':''}>比べる</label></div></article>`}).join('')||'<p>見本の8点には見つかりませんでした。言葉を短くするか、「すべて」に戻してください。</p>';
+}
+function bar(){$('#bar').hidden=!picked.length;$('#barText').textContent=picked.length<2?'1点を選択中。あと1点選ぶと比べられます':picked.length+'点を選択中';$('#openCmp').disabled=picked.length<2;if(picked.length<2)$('#cmp').hidden=true;else if(!$('#cmp').hidden)drawCmp()}
+function drawCmp(){const a=OPEN[picked[0]],n=picked.length-1;
+ const dummy='<td><span class="bl" aria-hidden="true">—</span></td>'.repeat(n);
+ const rows=[['メーカー',a.maker],['種類',a.kind],['号数',a.size||'—'],['入り数・形態',a.pack||'—'],['説明',a.feature]];
+ $('#cmpT').innerHTML=`<tr><th scope="row">商品名</th><td><b>${a.name}</b></td>${'<td><span class="bl" aria-hidden="true">商品名</span></td>'.repeat(n)}</tr><tr><th scope="row">価格</th><td>${yen(a.price)}円（税込）</td>${'<td><span class="bl" aria-hidden="true">0,000円</span></td>'.repeat(n)}</tr>`+rows.map(([k,v])=>`<tr><th scope="row">${k}</th><td>${v}</td>${dummy}</tr>`).join('')}
+document.addEventListener('change',e=>{const c=e.target.closest('[data-pick]');if(!c)return;const i=+c.dataset.pick,k=picked.indexOf(i);
+ if(k>=0)picked.splice(k,1);else{if(picked.length>=3){$('#msg').textContent='比較できるのは3点までです。どれかを外してください。';render();return}picked.push(i)}
+ $('#msg').textContent='';render();bar()});
+$('#openCmp').onclick=()=>{drawCmp();$('#cmp').hidden=false;$('#cmp').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('#clear').onclick=()=>{picked.length=0;$('#msg').textContent='';render();bar()};
+$('#q').oninput=$('#sort').onchange=()=>render();
+$('#chips').onclick=e=>{const b=e.target.closest('button');if(b){maker=b.dataset.c;render();document.querySelector(`[data-c="${maker}"]`).focus()}};
+$('#locked').innerHTML=`<div class="bl" aria-hidden="true">${`<div class="row"><div class="size">${hookSvg}#0<small>号数</small></div><div><h3>商品名</h3><p>商品の説明がここに入ります</p></div><dl><dt>メーカー</dt><dd>—</dd><dt>号数</dt><dd>—</dd></dl><div class="pr">0,000<small> 円（税込）</small></div></div>`.repeat(4)}</div><div class="lockmsg"><div>${LOCK}<span>残り52点（全60点）<br>購入後に全商品を表示</span></div></div>`;
+render();
+</script></body></html>

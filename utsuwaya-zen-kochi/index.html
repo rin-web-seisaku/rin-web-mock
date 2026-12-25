@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>【提案用見本・鍵付き】うつわ家 膳 商品検索・比較ページ見本</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f1e7;color:#2b2620;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.65}
+.wm{position:fixed;inset:-20%;pointer-events:none;z-index:50;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;transform:rotate(-24deg)}
+.wm span{font-size:64px;letter-spacing:.3em;color:rgba(166,61,42,.10);font-family:"Hiragino Mincho ProN","Yu Mincho",serif;padding:40px}
+header{border-bottom:3px double #33526b;padding:28px 20px 18px;max-width:1060px;margin:auto;display:flex;gap:22px;align-items:flex-start}
+.vname{writing-mode:vertical-rl;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:30px;letter-spacing:.35em;border-left:1px solid #a63d2a;padding-left:10px}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:25px;margin:2px 0 6px;font-weight:600}
+.note{color:#a63d2a;font-weight:700}.sub{color:#5c554b;font-size:14px;max-width:640px}
+main{max-width:1060px;margin:auto;padding:18px 20px 60px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:end;border-top:1px solid #cbbfa8;border-bottom:1px solid #cbbfa8;padding:14px 0}
+label{font-size:13px;color:#5c554b;display:block}input[type=search],select{font:inherit;padding:8px 10px;border:1px solid #8d8271;background:#fffdf7;border-radius:2px;min-height:40px}
+.chips{display:flex;gap:8px}.chips button{font:inherit;padding:8px 14px;border:1px solid #33526b;background:transparent;color:#33526b;border-radius:2px;cursor:pointer;min-height:40px}
+.chips button[aria-pressed=true]{background:#33526b;color:#fffdf7}
+#count{margin-left:auto;font-size:13px;color:#5c554b}
+.row{display:grid;grid-template-columns:86px 1fr 210px 130px;gap:16px;padding:16px 4px;border-bottom:1px solid #ddd2bd;align-items:start}
+.mark{font-family:"Hiragino Mincho ProN",serif;font-size:26px;color:#33526b;border:1px solid #33526b;text-align:center;padding:14px 2px;background:#fffdf7}
+.mark small{display:block;font-size:11px;letter-spacing:.2em;color:#a63d2a}
+h3{margin:0 0 4px;font-size:17px;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+.row p{margin:0;font-size:14px;color:#4c463d}
+dl{margin:0;font-size:13px;display:grid;grid-template-columns:76px 1fr;gap:2px 8px}dt{color:#8a7d68}dd{margin:0}
+.price{font-size:19px;text-align:right}.price small{font-size:12px;color:#5c554b}
+.pick{display:block;text-align:right;margin-top:8px;font-size:13px;color:#33526b;cursor:pointer}
+h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:20px;border-left:4px solid #a63d2a;padding-left:10px;margin:36px 0 10px}
+table{border-collapse:collapse;width:100%;background:#fffdf7;font-size:14px}th,td{border:1px solid #ddd2bd;padding:9px 11px;text-align:left;vertical-align:top}th{background:#efe7d6;width:150px}
+.locked{position:relative;margin-top:8px;border:1px solid #cbbfa8;background:#efe9db;overflow:hidden}
+.blur{filter:blur(7px);opacity:.75;padding:6px 14px;user-select:none}
+.lockmsg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;color:#33526b;background:rgba(246,241,231,.45)}
+.lockmsg svg{display:block;margin:0 auto 6px}
+footer{max-width:1060px;margin:auto;padding:0 20px 40px;color:#5c554b;font-size:13px}
+@media(max-width:640px){header{padding:20px 14px 12px}.vname{font-size:22px}main{padding:14px 14px 48px}.row{grid-template-columns:58px 1fr;gap:10px}.row dl{grid-column:2}.pricebox{grid-column:2;display:flex;justify-content:space-between;align-items:center}.price{text-align:left}.pick{margin:0}#count{margin-left:0;width:100%}th{width:104px}}
+</style></head><body>
+<div class="wm" aria-hidden="true"><span>見本</span><span>見本</span><span>見本</span><span>見本</span><span>見本</span><span>見本</span><span>見本</span><span>見本</span><span>見本</span><span>見本</span><span>見本</span><span>見本</span></div>
+<header><div class="vname">うつわ家 膳</div><div>
+<h1>作家のうつわを、形と価格で比べる</h1>
+<p class="note">提案用の見本です。公式サイトではありません</p>
+<p class="sub">高知市升形のうつわ専門店「うつわ家 膳」の掲載商品から、検索・作家での絞り込み・価格の並び替え・比較ができるページの見本です。見本では最初の8点だけを表示し、残りは鍵付きにしています。</p>
+</div></header>
+<main>
+<div class="tools">
+<div><label for="q">言葉で探す</label><input id="q" type="search" placeholder="例：小皿、飯碗"></div>
+<div><label>作家で絞る</label><div class="chips" id="chips"></div></div>
+<div><label for="sort">並び順</label><select id="sort"><option value="">掲載順</option><option value="asc">価格の安い順</option><option value="desc">価格の高い順</option></select></div>
+<p id="count"></p></div>
+<section id="list" aria-live="polite"></section>
+<h2>選んだうつわを比べる</h2>
+<p class="sub">「比べる」に印を付けると、ここに並べて比べられます。見本では1点だけを表示し、2点目以降は鍵付きです。</p>
+<div id="compare"><p class="sub">まだ選ばれていません。</p></div>
+<h2>残りの商品</h2>
+<div class="locked"><div class="blur" aria-hidden="true"><div class="row"><div class="mark">器<small>作家</small></div><div><h3>商品名がここに入ります</h3><p>商品の説明がここに入ります。</p></div><dl><dt>作家</dt><dd>——</dd><dt>形</dt><dd>——</dd></dl><div class="price">0,000円</div></div><div class="row"><div class="mark">器<small>作家</small></div><div><h3>商品名がここに入ります</h3><p>商品の説明がここに入ります。</p></div><dl><dt>作家</dt><dd>——</dd><dt>形</dt><dd>——</dd></dl><div class="price">0,000円</div></div><div class="row"><div class="mark">器<small>作家</small></div><div><h3>商品名がここに入ります</h3><p>商品の説明がここに入ります。</p></div><dl><dt>作家</dt><dd>——</dd><dt>形</dt><dd>——</dd></dl><div class="price">0,000円</div></div><div class="row"><div class="mark">器<small>作家</small></div><div><h3>商品名がここに入ります</h3><p>商品の説明がここに入ります。</p></div><dl><dt>作家</dt><dd>——</dd><dt>形</dt><dd>——</dd></dl><div class="price">0,000円</div></div></div>
+<div class="lockmsg"><div><svg width="34" height="40" viewBox="0 0 34 40" fill="none" stroke="#33526b" stroke-width="3"><rect x="4" y="17" width="26" height="19" fill="#fffdf7"/><path d="M10 17v-5a7 7 0 0 1 14 0v5"/><circle cx="17" cy="26" r="3" fill="#a63d2a" stroke="none"/></svg>
+残り40点（全48点）<br>購入後に全商品を表示</div></div></div>
+</main>
+<footer>このページは提案用の見本です。公式サイトではありません。商品名・価格は、見本作成時に店のオンラインショップ掲載内容から写したものです。</footer>
+<script>
+const OPEN=[{"name": "滋賀 稲村真耶 作 湖水釉輪花４寸鉢", "price": 3520, "category": "稲村真耶", "description": "滋賀の作家・稲村真耶の湖水釉輪花４寸鉢。うつわ家 膳のオンラインショップに税込3,520円で掲載されています。", "attrs": {"作家": "稲村真耶", "産地・種類": "滋賀", "形": "鉢", "サイズ・形の表記": "4寸"}}, {"name": "滋賀 稲村真耶 作 ひょうたんから駒小皿", "price": 3080, "category": "稲村真耶", "description": "滋賀の作家・稲村真耶のひょうたんから駒小皿。うつわ家 膳のオンラインショップに税込3,080円で掲載されています。", "attrs": {"作家": "稲村真耶", "産地・種類": "滋賀", "形": "小皿", "サイズ・形の表記": ""}}, {"name": "滋賀 稲村真耶 作 ラベンダーマグカップ", "price": 3850, "category": "稲村真耶", "description": "滋賀の作家・稲村真耶のラベンダーマグカップ。うつわ家 膳のオンラインショップに税込3,850円で掲載されています。", "attrs": {"作家": "稲村真耶", "産地・種類": "滋賀", "形": "マグカップ", "サイズ・形の表記": ""}}, {"name": "滋賀 稲村真耶 作 鳥と秋草文そば猪口", "price": 3960, "category": "稲村真耶", "description": "滋賀の作家・稲村真耶の鳥と秋草文そば猪口。うつわ家 膳のオンラインショップに税込3,960円で掲載されています。", "attrs": {"作家": "稲村真耶", "産地・種類": "滋賀", "形": "そば猪口", "サイズ・形の表記": ""}}, {"name": "九谷焼 樋山真弓 作 色絵野菊花文4寸皿", "price": 4400, "category": "樋山真弓", "description": "九谷焼の作家・樋山真弓の色絵野菊花文4寸皿。うつわ家 膳のオンラインショップに税込4,400円で掲載されています。", "attrs": {"作家": "樋山真弓", "産地・種類": "九谷焼", "形": "皿", "サイズ・形の表記": "4寸"}}, {"name": "九谷焼 樋山真弓 作 染付牡丹文八角小皿", "price": 7150, "category": "樋山真弓", "description": "九谷焼の作家・樋山真弓の染付牡丹文八角小皿。うつわ家 膳のオンラインショップに税込7,150円で掲載されています。", "attrs": {"作家": "樋山真弓", "産地・種類": "九谷焼", "形": "小皿", "サイズ・形の表記": "八角"}}, {"name": "九谷焼 樋山真弓 作 色絵ひょうたん唐草飯碗", "price": 4950, "category": "樋山真弓", "description": "九谷焼の作家・樋山真弓の色絵ひょうたん唐草飯碗。うつわ家 膳のオンラインショップに税込4,950円で掲載されています。", "attrs": {"作家": "樋山真弓", "産地・種類": "九谷焼", "形": "飯碗", "サイズ・形の表記": ""}}, {"name": "九谷焼 樋山真弓 作 赤絵双花箸置きB", "price": 1540, "category": "樋山真弓", "description": "九谷焼の作家・樋山真弓の赤絵双花箸置きB。うつわ家 膳のオンラインショップに税込1,540円で掲載されています。", "attrs": {"作家": "樋山真弓", "産地・種類": "九谷焼", "形": "箸置き", "サイズ・形の表記": ""}}];
+let cat="",picked=[];
+const $=s=>document.querySelector(s);
+const yen=n=>n.toLocaleString("ja-JP")+"円";
+function visible(){let v=OPEN.map((p,i)=>i).filter(i=>(!cat||OPEN[i].category===cat)&&(!$("#q").value||JSON.stringify(OPEN[i]).includes($("#q").value.trim())));
+ const s=$("#sort").value; if(s)v.sort((a,b)=>s==="asc"?OPEN[a].price-OPEN[b].price:OPEN[b].price-OPEN[a].price); return v}
+function render(){const cats=["",...new Set(OPEN.map(p=>p.category))];
+ $("#chips").innerHTML=cats.map(c=>`<button data-c="${c}" aria-pressed="${cat===c}">${c||"すべて"}</button>`).join("");
+ const v=visible();$("#count").textContent=`見本の8点のうち${v.length}点を表示`;
+ $("#list").innerHTML=v.map(i=>{const p=OPEN[i],a=p.attrs;return `<article class="row"><div class="mark">${a["形"].slice(0,2)}<small>${a["産地・種類"]}</small></div><div><h3>${p.name}</h3><p>${p.description}</p></div><dl><dt>作家</dt><dd>${a["作家"]}</dd><dt>産地・種類</dt><dd>${a["産地・種類"]}</dd><dt>形</dt><dd>${a["形"]}</dd><dt>表記</dt><dd>${a["サイズ・形の表記"]||"—"}</dd></dl><div class="pricebox"><div class="price">${yen(p.price)}<small>（税込）</small></div><label class="pick"><input type="checkbox" data-pick="${i}" ${picked.includes(i)?"checked":""}> 比べる</label></div></article>`}).join("")||"<p>見本の8点には見つかりませんでした。言葉を短くするか、「すべて」に戻してください。</p>";
+ renderCompare()}
+function renderCompare(){const el=$("#compare");if(!picked.length){el.innerHTML='<p class="sub">まだ選ばれていません。</p>';return}
+ const p=OPEN[picked[0]],a=p.attrs;let h=`<table><tr><th>商品名</th><td>${p.name}</td>${picked.slice(1).map(()=>'<td aria-hidden="true"><span style="filter:blur(6px)">商品名がここに入ります</span></td>').join("")}</tr>`;
+ h+=`<tr><th>価格（税込）</th><td>${yen(p.price)}</td>${picked.slice(1).map(()=>'<td><span style="filter:blur(6px)">0,000円</span></td>').join("")}</tr>`;
+ for(const k of ["作家","産地・種類","形","サイズ・形の表記"])h+=`<tr><th>${k}</th><td>${a[k]||"—"}</td>${picked.slice(1).map(()=>'<td><span style="filter:blur(6px)">———</span></td>').join("")}</tr>`;
+ h+="</table>";if(picked.length>1)h+='<p class="note">2点目以降は鍵付きです。購入後に全商品を表示します。</p>';el.innerHTML=h}
+$("#q").oninput=$("#sort").onchange=render;
+$("#chips").onclick=e=>{const b=e.target.closest("button");if(b){cat=b.dataset.c;render()}};
+$("#list").onchange=e=>{const i=+e.target.dataset.pick;if(e.target.checked)picked.push(i);else picked=picked.filter(x=>x!==i);renderCompare()};
+render();
+</script></body></html>

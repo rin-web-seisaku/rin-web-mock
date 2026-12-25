@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>【提案用見本・鍵付き】純米酒をさがす｜いそべ酒店</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1ea;color:#222;font:15px/1.75 "Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;-webkit-text-size-adjust:100%}
+button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
+.wm{position:fixed;inset:0;z-index:50;pointer-events:none;display:grid;place-items:center;overflow:hidden}
+.wm span{font-size:min(38vw,380px);font-weight:700;transform:rotate(-30deg);opacity:.06;white-space:nowrap;letter-spacing:.1em}
+.bl{filter:blur(7px);user-select:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.notice{margin:0;background:#26324a;color:#fff;padding:9px 20px;font-size:13px;display:flex;flex-wrap:wrap;gap:0 18px}
+.w{max-width:1020px;margin:0 auto;padding:0 20px}
+header{border-bottom:3px solid #26324a;padding:30px 0 22px;background:#fbf9f4}
+.shop{margin:0;color:#7a3b2e;font-weight:700;letter-spacing:.08em}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(25px,4vw,37px);line-height:1.4;margin:4px 0 8px;color:#26324a}
+.lead{max-width:38em;margin:0}
+.tools{display:grid;grid-template-columns:1fr auto;gap:12px 16px;padding:22px 0 12px}
+.tools input,.tools select{background:#fff;border:1px solid #9a958a;padding:9px 12px;width:100%;min-height:44px;border-radius:2px}
+.chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
+.chips button{background:#e8e2d4;border:1px solid #c9c0ab;border-bottom:3px solid transparent;padding:8px 14px;cursor:pointer;min-height:42px;border-radius:2px}
+.chips button[aria-pressed=true]{background:#fff;border-bottom-color:#7a3b2e;font-weight:700;color:#26324a}
+.chips b{margin-left:6px}
+#count{margin:0 0 8px}#msg{font-weight:700;color:#7a3b2e}#msg:empty{display:none}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 230px 130px;gap:20px;background:#fff;border:1px solid #ddd6c7;padding:18px 20px;margin-bottom:10px;align-items:start}
+.row h3{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:18px;line-height:1.5;margin:0;color:#26324a}
+.row p{margin:4px 0 0}.brew{font-size:13.5px;color:#555}
+.row dl{display:grid;grid-template-columns:auto 1fr;gap:0 14px;margin:0;font-size:13.5px}.row dt{color:#666}.row dd{margin:0}
+.pr{text-align:right;font-size:21px;font-weight:700;color:#26324a;white-space:nowrap}.pr small{font-size:12px;font-weight:400}
+.pick{cursor:pointer;display:flex;gap:6px;align-items:center;justify-content:flex-end;min-height:36px;font-size:13.5px;font-weight:400}
+input[type=checkbox]{width:18px;height:18px;accent-color:#7a3b2e}
+.locked{position:relative;margin-top:10px}
+.lockmsg{display:flex;gap:12px;align-items:center}
+.locked .lockmsg{position:absolute;inset:0;justify-content:center;z-index:2;margin:0}
+.locked .lockmsg div{background:#fff;border:2px solid #26324a;padding:16px 24px;display:flex;gap:14px;align-items:center;font-weight:700;text-align:center}
+#cmp{background:#fff;border:1px solid #ddd6c7;padding:20px;margin:20px 0;overflow-x:auto}
+#cmp h2{margin:0 0 8px;font-size:20px;color:#26324a}
+#cmp table{border-collapse:collapse;width:100%;min-width:320px;table-layout:fixed}
+#cmp th,#cmp td{text-align:left;vertical-align:top;padding:10px 12px;overflow-wrap:anywhere;border-top:1px solid #ddd}
+#cmp th{width:27%;font-weight:500}
+#bar{position:sticky;bottom:0;z-index:40;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 16px;background:#26324a;color:#fff}
+#bar button{padding:8px 16px;cursor:pointer;min-height:40px;background:#7a3b2e;color:#fff;border:0;border-radius:2px}
+#bar button:disabled{opacity:.45;cursor:default}#bar #clear{background:none;text-decoration:underline}
+footer{padding:24px 0 40px;font-size:13px;color:#555}
+:focus-visible{outline:2px solid #7a3b2e;outline-offset:2px}
+@media(max-width:700px){.w{padding:0 14px}.tools{grid-template-columns:1fr}.row{grid-template-columns:minmax(0,1fr);gap:8px;padding:16px 14px}.pr{text-align:left;display:flex;justify-content:space-between;align-items:center}.notice{padding:9px 14px}#cmp th,#cmp td{padding:9px 7px;font-size:13.5px}}
+</style></head><body>
+<div class="wm" aria-hidden="true"><span>見本</span></div>
+<p class="notice"><b>提案用の見本です。公式サイトではありません。</b><span>いそべ酒店様の公式オンラインストア（isobe-sake.com）の掲載内容から転記・要約（2026年12月26日時点）</span></p>
+<header><div class="w"><p class="shop">いそべ酒店　山梨県甲府市</p><h1>純米酒を、種類と蔵で選ぶ</h1>
+<p class="lead">明治18年創業の酒屋が扱う日本酒のうち、純米・特別純米の掲載から40点を集めた見本です。種類でしぼり、蔵元や県で探して、気になる酒を比べられます。</p></div></header>
+<main class="w">
+<div class="tools"><label><span class="sr">キーワードで探す</span><input id="q" type="search" placeholder="銘柄・蔵元・県で探す（例: 山形県）"></label>
+<label><span class="sr">並び替え</span><select id="sort"><option value="">掲載順</option><option value="pa">価格の安い順</option><option value="pd">価格の高い順</option></select></label>
+<div class="chips" id="chips" role="group" aria-label="種類でしぼる"></div></div>
+<p id="count" aria-live="polite"></p><p id="msg" role="alert"></p><div id="list"></div>
+<section id="cmp" hidden aria-label="比較表"><h2>比較表</h2><table><tbody id="cmpT"></tbody></table>
+<p class="lockmsg"><svg viewBox="0 0 20 24" width="20" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>この見本では1点だけ表示しています。残りは購入後に比較できます</p></section>
+<div class="locked" id="locked"></div></main>
+<div id="bar" hidden><span id="barText"></span><button id="openCmp">比較表を開く</button><button id="clear">選択を外す</button></div>
+<footer class="w">価格は公式一覧の表示価格です。「〜」は容量違いがある商品の小さい容量の価格です。在庫状態は変わるため、公式サイトでご確認ください。掲載時点で売り切れ表示の商品も含みます。お酒は20歳になってから。</footer>
+<script>
+const OPEN=[{"name": "杉勇 雄町 生酛山卸 純米原酒", "price": 3531, "priceNote": "", "category": "純米原酒", "feature": "杉勇蕨岡酒造場（山形県）の純米原酒です。内容量は1800mlと公式一覧に掲載されています。", "attrs": {"蔵元": "杉勇蕨岡酒造場", "蔵の所在地": "山形県", "内容量": "1800ml"}}, {"name": "杉勇 純米原酒 秋あがり", "price": 3245, "priceNote": "", "category": "純米原酒", "feature": "杉勇蕨岡酒造場（山形県）の純米原酒です。内容量は1800mlと公式一覧に掲載されています。", "attrs": {"蔵元": "杉勇蕨岡酒造場", "蔵の所在地": "山形県", "内容量": "1800ml"}}, {"name": "志太泉 愛山純米 風神", "price": 1705, "priceNote": "〜", "category": "純米", "feature": "志太泉酒造（静岡県）の純米です。内容量は720ml/1800mlと公式一覧に掲載されています。", "attrs": {"蔵元": "志太泉酒造", "蔵の所在地": "静岡県", "内容量": "720ml/1800ml"}}, {"name": "天吹 秋に恋する純米", "price": 1797, "priceNote": "〜", "category": "純米", "feature": "天吹酒造（佐賀県）の純米です。内容量は720ml/1800mlと公式一覧に掲載されています。", "attrs": {"蔵元": "天吹酒造", "蔵の所在地": "佐賀県", "内容量": "720ml/1800ml"}}, {"name": "つきよしの 月見に一杯 特別純米酒", "price": 1815, "priceNote": "〜", "category": "特別純米", "feature": "若林醸造（長野県）の特別純米です。内容量は720ml/1800mlと公式一覧に掲載されています。", "attrs": {"蔵元": "若林醸造", "蔵の所在地": "長野県", "内容量": "720ml/1800ml"}}, {"name": "秀鳳 特別純米 超辛口＋10", "price": 1755, "priceNote": "〜", "category": "特別純米", "feature": "秀鳳酒造場（山形県）の特別純米です。内容量は720ml/1800mlと公式一覧に掲載されています。", "attrs": {"蔵元": "秀鳳酒造場", "蔵の所在地": "山形県", "内容量": "720ml/1800ml"}}, {"name": "車坂 山廃純米 秋あがり", "price": 2970, "priceNote": "", "category": "山廃純米", "feature": "吉村秀雄商店（和歌山県）の山廃純米です。内容量は1800mlと公式一覧に掲載されています。", "attrs": {"蔵元": "吉村秀雄商店", "蔵の所在地": "和歌山県", "内容量": "1800ml"}}, {"name": "天寶一 超辛口 純米 千本錦 直汲み", "price": 1870, "priceNote": "〜", "category": "純米", "feature": "天寶一（広島県）の純米です。内容量は720ml/1800mlと公式一覧に掲載されています。", "attrs": {"蔵元": "天寶一", "蔵の所在地": "広島県", "内容量": "720ml/1800ml"}}];
+const $=s=>document.querySelector(s),yen=n=>n.toLocaleString('ja-JP');
+const LOCK='<svg viewBox="0 0 20 24" width="18" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>';
+const picked=[];let cat='';
+const hit=(p,q)=>{const t=JSON.stringify(p).normalize('NFKC').toLowerCase();return q.normalize('NFKC').toLowerCase().split(/\s+/).every(w=>t.includes(w))};
+function render(){
+ const q=$('#q').value.trim(),s=$('#sort').value;
+ const base=OPEN.map((p,i)=>i).filter(i=>!q||hit(OPEN[i],q));
+ const cats=[...new Set(OPEN.map(p=>p.category))];
+ $('#chips').innerHTML=['',...cats].map(c=>`<button aria-pressed="${c===cat}" data-c="${c}">${c||'すべて'}<b>${base.filter(i=>!c||OPEN[i].category===c).length}</b></button>`).join('');
+ let vis=base.filter(i=>!cat||OPEN[i].category===cat);
+ if(s==='pa')vis.sort((a,b)=>OPEN[a].price-OPEN[b].price);
+ if(s==='pd')vis.sort((a,b)=>OPEN[b].price-OPEN[a].price);
+ $('#count').textContent=`見本の8点のうち${vis.length}点を表示（全40点）`;
+ $('#list').innerHTML=vis.map(i=>{const p=OPEN[i],a=p.attrs;return `<article class="row"><div><h3>${p.name}</h3><p class="brew">${a['蔵元']}（${a['蔵の所在地']}）</p><p>${p.feature}</p></div><dl><dt>種類</dt><dd>${p.category}</dd><dt>内容量</dt><dd>${a['内容量']}</dd></dl><div class="pr"><span>${yen(p.price)}<small> 円${p.priceNote}</small></span><label class="pick"><input type="checkbox" data-pick="${i}" ${picked.includes(i)?'checked':''}>比べる</label></div></article>`}).join('')||'<p>見本の8点には見つかりませんでした。言葉を短くするか、「すべて」に戻してください。</p>';
+}
+function bar(){$('#bar').hidden=!picked.length;$('#barText').textContent=picked.length<2?'1点を選択中。あと1点選ぶと比べられます':picked.length+'点を選択中';$('#openCmp').disabled=picked.length<2;if(picked.length<2)$('#cmp').hidden=true;else if(!$('#cmp').hidden)drawCmp()}
+function drawCmp(){const a=OPEN[picked[0]],n=picked.length-1;
+ const cell='<td><span class="bl" aria-hidden="true">—</span></td>'.repeat(n);
+ $('#cmpT').innerHTML=`<tr><th scope="row">商品名</th><td><b>${a.name}</b></td>${'<td><span class="bl" aria-hidden="true">商品名</span></td>'.repeat(n)}</tr><tr><th scope="row">価格</th><td>${yen(a.price)}円${a.priceNote}</td>${'<td><span class="bl" aria-hidden="true">0,000円</span></td>'.repeat(n)}</tr><tr><th scope="row">種類</th><td>${a.category}</td>${cell}</tr>`+Object.entries(a.attrs).map(([k,v])=>`<tr><th scope="row">${k}</th><td>${v||'—'}</td>${cell}</tr>`).join('')}
+document.addEventListener('change',e=>{const c=e.target.closest('[data-pick]');if(!c)return;const i=+c.dataset.pick,k=picked.indexOf(i);
+ if(k>=0)picked.splice(k,1);else{if(picked.length>=3){$('#msg').textContent='比較できるのは3点までです。どれかを外してください。';render();return}picked.push(i)}
+ $('#msg').textContent='';render();bar()});
+$('#openCmp').onclick=()=>{drawCmp();$('#cmp').hidden=false;$('#cmp').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('#clear').onclick=()=>{picked.length=0;$('#msg').textContent='';render();bar()};
+$('#q').oninput=$('#sort').onchange=render;
+$('#chips').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;render();document.querySelector(`[data-c="${cat}"]`).focus()}};
+$('#locked').innerHTML=`<div class="bl" aria-hidden="true">${'<div class="row"><div><h3>商品名</h3><p>商品の説明がここに入ります</p></div><dl><dt>種類</dt><dd>—</dd><dt>内容量</dt><dd>—</dd></dl><div class="pr">0,000円</div></div>'.repeat(4)}</div><div class="lockmsg"><div>${LOCK}<span>残り32点（全40点）<br>購入後に全商品を表示</span></div></div>`;
+render();
+</script></body></html>

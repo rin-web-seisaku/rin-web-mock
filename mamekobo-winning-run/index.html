@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>【提案用見本・鍵付き】注文焙煎の珈琲豆をさがす｜豆工房ウイニングラン</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3ecdf;color:#2e1d12;font:15px/1.75 "Hiragino Mincho ProN","Yu Mincho",serif;-webkit-text-size-adjust:100%}
+button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
+.wm{position:fixed;inset:0;z-index:50;pointer-events:none;display:grid;place-items:center;overflow:hidden}
+.wm span{font-size:min(38vw,380px);font-weight:700;transform:rotate(-28deg);opacity:.07;white-space:nowrap;letter-spacing:.12em}
+.bl{filter:blur(7px);user-select:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.notice{margin:0;background:#2e1d12;color:#f3ecdf;padding:9px 18px;font-size:13px;display:flex;flex-wrap:wrap;gap:0 16px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+header{border-bottom:3px double #8a5a33;padding:36px 0 22px}
+.shop{margin:0;letter-spacing:.18em;font-size:13px;color:#8a5a33}
+h1{font-size:clamp(26px,4.4vw,40px);line-height:1.35;margin:6px 0 10px;font-weight:600}
+.lead{max-width:38em;margin:0}
+.note{margin:14px 0 0;font-size:13.5px;color:#5c4632}
+.tools{display:grid;grid-template-columns:1fr 220px;gap:12px 18px;padding:22px 0 10px}
+.tools input,.tools select{width:100%;min-height:44px;padding:9px 12px;background:#fffdf7;border:1px solid #b99b78;border-radius:2px}
+.chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0;border-top:1px solid #cbb493;border-bottom:1px solid #cbb493}
+.chips button{background:none;border:0;border-right:1px solid #cbb493;padding:9px 16px;cursor:pointer;min-height:42px}
+.chips button[aria-pressed=true]{background:#2e1d12;color:#f3ecdf}
+.chips b{margin-left:6px;font-weight:400}
+#count{margin:8px 0}
+.row{display:grid;grid-template-columns:56px minmax(0,1fr) 190px 130px;gap:18px;padding:18px 4px;border-top:1px solid #cbb493;align-items:start}
+.num{font-size:22px;color:#8a5a33;text-align:center;border:1px solid #cbb493;padding:8px 0;background:#fffdf7}
+.row h3{margin:0;font-size:18px;line-height:1.45}
+.row p{margin:4px 0 0}
+dl{display:grid;grid-template-columns:auto 1fr;gap:0 12px;margin:2px 0 0;font-size:13.5px}
+dt{color:#7a5c3e}dd{margin:0}
+.pr{text-align:right;font-size:21px;white-space:nowrap}
+.pr small{font-size:12px;display:block;color:#5c4632}
+.pick{display:inline-flex;gap:6px;align-items:center;cursor:pointer;min-height:36px;font-size:13.5px}
+input[type=checkbox]{width:18px;height:18px;accent-color:#9a4a1f}
+.locked{position:relative;border-top:1px solid #cbb493;margin-bottom:8px}
+.lockmsg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:2}
+.lockmsg div{background:#fffdf7;border:1px solid #2e1d12;padding:16px 22px;display:flex;gap:14px;align-items:center;font-weight:700;text-align:left}
+#cmp{background:#fffdf7;border:1px solid #cbb493;padding:18px 20px;margin:22px 0;overflow-x:auto}
+#cmp h2{margin:0 0 8px;font-size:20px}
+#cmp table{border-collapse:collapse;width:100%;min-width:320px;table-layout:fixed}
+#cmp th,#cmp td{text-align:left;vertical-align:top;padding:9px 10px;border-top:1px solid #e0d2ba;overflow-wrap:anywhere}
+#cmp th{width:24%;color:#7a5c3e;font-weight:400}
+.cmp-lock{display:flex;gap:10px;align-items:center;margin:12px 0 0}
+#bar{position:sticky;bottom:0;z-index:40;background:#2e1d12;color:#f3ecdf;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 18px}
+#bar button{background:#9a4a1f;color:#fff;border:0;border-radius:2px;padding:8px 16px;cursor:pointer;min-height:40px}
+#bar button:disabled{opacity:.45;cursor:default}
+#bar #clear{background:none;text-decoration:underline}
+footer{padding:22px 0 42px;font-size:13px;color:#5c4632}
+:focus-visible{outline:2px solid #9a4a1f;outline-offset:2px}
+@media(max-width:700px){.wrap{padding:0 15px}.tools{grid-template-columns:1fr}.row{grid-template-columns:44px minmax(0,1fr);gap:10px 14px}.row dl,.pr{grid-column:2}.pr{text-align:left;display:flex;justify-content:space-between;align-items:center}.pr small{display:inline;margin-left:6px}.chips button{padding:9px 11px}}
+</style></head><body>
+<div class="wm" aria-hidden="true"><span>見本</span></div>
+<p class="notice"><b>提案用の見本です。公式サイトではありません。</b><span>豆工房ウイニングラン様の公式サイト（mamekobo.ocnk.net）の掲載内容から転記・要約（2026年12月26日時点）</span></p>
+<header><div class="wrap"><p class="shop">豆工房ウイニングラン　岡山・岡山市東区</p><h1>注文を受けてから焙煎する豆を、味の言葉でさがす</h1>
+<p class="lead">公式サイトでは、ご注文を頂いてからその都度、注文の数量ずつ焙煎すると案内されています。まずは見本の8点で、検索・絞り込み・並び替え・比較の動きをお試しください。</p>
+<p class="note">価格は税込で、生豆220gでの焙煎価格です。焙煎後の重さは焙煎度合いにより約180〜190gになると公式サイトに案内されています。</p></div></header>
+<main class="wrap">
+<div class="tools"><label><span class="sr">キーワードで探す</span><input id="q" type="search" placeholder="豆の名前・産地・味の言葉で探す（例：モカ）"></label>
+<label><span class="sr">並び替え</span><select id="sort"><option value="">掲載順</option><option value="pa">価格の安い順</option><option value="pd">価格の高い順</option></select></label>
+<div class="chips" id="chips" role="group" aria-label="区分でしぼる"></div></div>
+<p id="count" aria-live="polite"></p><div id="list"></div>
+<section id="cmp" hidden aria-label="比較表"><h2>比較表</h2><table><tbody id="cmpT"></tbody></table>
+<p class="cmp-lock"><svg viewBox="0 0 20 24" width="18" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>この見本では1点だけ表示しています。残りは購入後に比較できます</p></section>
+<div class="locked" id="locked"></div>
+</main>
+<div id="bar" hidden><span id="barText"></span><span id="msg" role="alert"></span><button id="openCmp">比較表を開く</button><button id="clear">選択を外す</button></div>
+<footer class="wrap">空欄の「—」は、公式サイトの掲載内容から確認できなかった項目です。区分は公式サイトの見出し（おすすめ限定／ストレート／ブレンド）によります。産地は商品名または商品ページに明記されたものだけを載せています。</footer>
+<script>
+const OPEN=[{"name": "デカフェ イルガチャフェ（エチオピア）", "price": 1850, "category": "おすすめ限定", "feature": "エチオピアらしい華やかな香りを楽しめるデカフェ。カフェイン除去率97.16％と案内されています。", "attrs": {"産地": "エチオピア", "内容量": "生豆220gでの焙煎"}}, {"name": "モンテクリスト農園（ニカラグア）", "price": 2000, "category": "おすすめ限定", "feature": "柔らかな酸味とほのかな甘みが特徴。品種はカツーラ、精製はハニーと案内されています。", "attrs": {"産地": "ニカラグア", "内容量": "生豆220gでの焙煎"}}, {"name": "ブラジル サントス", "price": 1550, "category": "ストレート", "feature": "香り豊かでまとまりのある柔らかい味。酸味と苦味のバランスがよいと案内されています。", "attrs": {"産地": "ブラジル", "内容量": "生豆220gでの焙煎"}}, {"name": "コロンビア スプレモ", "price": 1550, "category": "ストレート", "feature": "香り、酸味、甘味がほどよいコーヒー。濃厚な味の中に独特の香味があると案内されています。", "attrs": {"産地": "コロンビア", "内容量": "生豆220gでの焙煎"}}, {"name": "キリマンジャロ", "price": 1550, "category": "ストレート", "feature": "酸味と甘みが調和し、香り高くコクのある風味。焙煎度合いで表情が変わると案内されています。", "attrs": {"産地": "タンザニア", "内容量": "生豆220gでの焙煎"}}, {"name": "モカ イルガチャフ", "price": 1800, "category": "ストレート", "feature": "柑橘系の香りと澄み切った後味。モカの中でもおすすめと案内されています。", "attrs": {"産地": "エチオピア", "内容量": "生豆220gでの焙煎"}}, {"name": "ウイニングランブレンド", "price": 1550, "category": "ブレンド", "feature": "ほどよく調和した風味と上品な味わい。当店のブレンドと案内されています。", "attrs": {"産地": "", "内容量": "生豆220gでの焙煎"}}, {"name": "ヨーロピアンブレンド", "price": 1600, "category": "ブレンド", "feature": "深煎りで香り高く、すっきりした苦味。エスプレッソやカフェオレにも向くと案内されています。", "attrs": {"産地": "", "内容量": "生豆220gでの焙煎"}}];
+const $=s=>document.querySelector(s),yen=n=>n.toLocaleString('ja-JP');
+const LOCK='<svg viewBox="0 0 20 24" width="18" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="16" height="12"/><path d="M5.5 10V6.5a4.5 4.5 0 0 1 9 0V10"/></svg>';
+const picked=[];let cat='';
+const cats=[...new Set(OPEN.map(p=>p.category))];
+function hit(p,q){const t=JSON.stringify(p).normalize('NFKC').toLowerCase();return q.normalize('NFKC').toLowerCase().split(/\s+/).every(w=>t.includes(w))}
+function bar(){$('#bar').hidden=!picked.length;$('#barText').textContent=picked.length<2?'1点を選択中。あと1点選ぶと比べられます':picked.length+'点を選択中';$('#openCmp').disabled=picked.length<2;if(picked.length<2)$('#cmp').hidden=true;else if(!$('#cmp').hidden)drawCmp()}
+function drawCmp(){const a=OPEN[picked[0]],n=picked.length-1;
+ const rows=[['区分',a.category],['産地',a.attrs['産地']||'—'],['内容量',a.attrs['内容量']],['特徴',a.feature]];
+ $('#cmpT').innerHTML='<tr><th scope="row">商品名</th><td><b>'+a.name+'</b></td>'+'<td><span class="bl" aria-hidden="true">商品名</span></td>'.repeat(n)+'</tr>'
+ +'<tr><th scope="row">価格</th><td>'+yen(a.price)+'円</td>'+'<td><span class="bl" aria-hidden="true">0,000円</span></td>'.repeat(n)+'</tr>'
+ +rows.map(r=>'<tr><th scope="row">'+r[0]+'</th><td>'+r[1]+'</td>'+'<td><span class="bl" aria-hidden="true">—</span></td>'.repeat(n)+'</tr>').join('')}
+function render(){const q=$('#q').value.trim(),s=$('#sort').value;
+ const base=OPEN.map((p,i)=>i).filter(i=>!q||hit(OPEN[i],q));
+ $('#chips').innerHTML=['',...cats].map(c=>'<button aria-pressed="'+(c===cat)+'" data-c="'+c+'">'+(c||'すべて')+'<b>'+base.filter(i=>!c||OPEN[i].category===c).length+'</b></button>').join('');
+ let vis=base.filter(i=>!cat||OPEN[i].category===cat);
+ if(s==='pa')vis.sort((a,b)=>OPEN[a].price-OPEN[b].price);
+ if(s==='pd')vis.sort((a,b)=>OPEN[b].price-OPEN[a].price);
+ $('#count').textContent='見本の8点のうち'+vis.length+'点を表示';
+ $('#list').innerHTML=vis.map(i=>{const p=OPEN[i];return '<article class="row"><div class="num">'+(i+1)+'</div><div><h3>'+p.name+'</h3><p>'+p.feature+'</p></div>'
+ +'<dl><dt>区分</dt><dd>'+p.category+'</dd><dt>産地</dt><dd>'+(p.attrs['産地']||'—')+'</dd><dt>内容量</dt><dd>'+p.attrs['内容量']+'</dd></dl>'
+ +'<div class="pr"><span>'+yen(p.price)+'円<small>税込</small></span><label class="pick"><input type="checkbox" data-pick="'+i+'" '+(picked.includes(i)?'checked':'')+'>比べる</label></div></article>'}).join('')
+ ||'<p>見本の8点には見つかりませんでした。言葉を短くするか、「すべて」に戻してください。</p>'}
+document.addEventListener('change',e=>{const c=e.target.closest('[data-pick]');if(!c)return;const i=+c.dataset.pick,k=picked.indexOf(i);
+ if(k>=0)picked.splice(k,1);else{if(picked.length>=3){$('#msg').textContent='比較できるのは3点までです。どれかを外してください。';render();return}picked.push(i)}
+ $('#msg').textContent='';render();bar()});
+$('#openCmp').onclick=()=>{drawCmp();$('#cmp').hidden=false;$('#cmp').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('#clear').onclick=()=>{picked.length=0;$('#msg').textContent='';render();bar()};
+$('#q').oninput=$('#sort').onchange=render;
+$('#chips').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;render();document.querySelector('[data-c="'+cat+'"]').focus()}};
+$('#locked').innerHTML='<div class="bl" aria-hidden="true">'+('<div class="row"><div class="num">0</div><div><h3>商品名</h3><p>商品の説明がここに入ります</p></div><dl><dt>区分</dt><dd>—</dd><dt>産地</dt><dd>—</dd></dl><div class="pr">0,000円</div></div>').repeat(4)+'</div>'
+ +'<div class="lockmsg"><div>'+LOCK+'<span>残り26点（全34点）<br>購入後に全商品を表示</span></div></div>';
+render();
+</script></body></html>
